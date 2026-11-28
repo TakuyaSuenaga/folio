@@ -1,0 +1,446 @@
+{
+  "vol": 111,
+  "genres": [
+    {
+      "genre": "poetry",
+      "candidates": [
+        {
+          "cand_id": "poe-01",
+          "source_api": "ndl+openbd",
+          "source_id": "9784044005023",
+          "title": "角川俳句大歳時記 冬",
+          "creator": "茨木和生、片山由美子、長谷川櫂、宇多喜代子、高野ムツオ 編集委員 / 角川書店 編",
+          "year": 2022,
+          "publisher": "KADOKAWA",
+          "meta": {
+            "ndl_search_query": "角川俳句大歳時記"
+          },
+          "links": [
+            { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I032497234", "kind": "reference" },
+            { "label": "openBDで見る", "url": "https://api.openbd.jp/v1/get?isbn=9784044005023", "kind": "reference" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-11-28T22:06:24+00:00" },
+          "researcher_note": "季語ごとに例句を収めた大型歳時記の冬巻。openBDのsummary.coverは空文字のためimage未付与。『初雪』の項が実際に収録されているかの確認は未実施。"
+        },
+        {
+          "cand_id": "poe-02",
+          "source_api": "ndl+openbd",
+          "source_id": "9784044008031",
+          "title": "角川 季語別俳句集成 冬",
+          "creator": "角川書店 編",
+          "year": null,
+          "publisher": "KADOKAWA",
+          "meta": {
+            "ndl_search_query": "角川季語別俳句集成"
+          },
+          "links": [
+            { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I034281901", "kind": "reference" },
+            { "label": "openBDで見る", "url": "https://api.openbd.jp/v1/get?isbn=9784044008031", "kind": "reference" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-11-28T22:06:24+00:00" },
+          "researcher_note": "季語別に複数の詠み手の句を集成した冬巻。発注の『詠み手の実感』を季語単位で比較できる構成だが、openBDに刊年記載なし・coverも空文字のためimage未付与。"
+        },
+        {
+          "cand_id": "poe-03",
+          "source_api": "ndl+openbd",
+          "source_id": "9784074204526",
+          "title": "いちばんわかりやすい俳句歳時記 秋冬新年",
+          "creator": "辻桃子、安部元気 著",
+          "year": 2017,
+          "publisher": "主婦の友社",
+          "meta": {
+            "ndl_search_query": "いちばんわかりやすい俳句歳時記"
+          },
+          "links": [
+            { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I027849360", "kind": "reference" },
+            { "label": "openBDで見る", "url": "https://api.openbd.jp/v1/get?isbn=9784074204526", "kind": "reference" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-11-28T22:06:24+00:00" },
+          "researcher_note": "入門向け歳時記で秋冬新年の季語と例句を収録。openBDのsummary.coverは空文字のためimage未付与。"
+        },
+        {
+          "cand_id": "poe-04",
+          "source_api": "ndl+openbd",
+          "source_id": "9784046219688",
+          "title": "角川季寄せ",
+          "creator": "KADOKAWA 編",
+          "year": 2014,
+          "publisher": "KADOKAWA",
+          "meta": {
+            "ndl_search_query": "角川季寄せ"
+          },
+          "links": [
+            { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I025134017", "kind": "reference" },
+            { "label": "openBDで見る", "url": "https://api.openbd.jp/v1/get?isbn=9784046219688", "kind": "reference" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-11-28T22:06:24+00:00" },
+          "researcher_note": "携行用の簡便な季寄せ(歳時記の縮約版)。openBDのsummary.coverは空文字のためimage未付与。"
+        },
+        {
+          "cand_id": "poe-05",
+          "source_api": "ndl+openbd",
+          "source_id": "9784781411729",
+          "title": "角川源義の百句",
+          "creator": "角川春樹 著",
+          "year": 2019,
+          "publisher": "ふらんす堂",
+          "meta": {
+            "ndl_search_query": "角川源義の百句"
+          },
+          "image": { "url": "https://cover.openbd.jp/9784781411729.jpg", "source": "openbd" },
+          "links": [
+            { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I029692702", "kind": "reference" },
+            { "label": "openBDで見る", "url": "https://api.openbd.jp/v1/get?isbn=9784781411729", "kind": "reference" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-11-28T22:06:24+00:00" },
+          "researcher_note": "角川書店創業者・俳人角川源義の句から百句を角川春樹が選んだ句集。『初雪』を詠んだ句が収録されているかの確認は未実施。"
+        },
+        {
+          "cand_id": "poe-06",
+          "source_api": "ndl+openbd",
+          "source_id": "9784781411101",
+          "title": "源義の日 : 句集",
+          "creator": "角川春樹 著",
+          "year": 2018,
+          "publisher": "ふらんす堂",
+          "meta": {
+            "ndl_search_query": "源義の日 句集"
+          },
+          "image": { "url": "https://cover.openbd.jp/9784781411101.jpg", "source": "openbd" },
+          "links": [
+            { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I029228368", "kind": "reference" },
+            { "label": "openBDで見る", "url": "https://api.openbd.jp/v1/get?isbn=9784781411101", "kind": "reference" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-11-28T22:06:24+00:00" },
+          "researcher_note": "角川春樹自身の句集で、父・角川源義への追憶を主題とする。発注の季語『初雪』との距離はpoe-01/02/03/04より遠い。"
+        }
+      ]
+    },
+    {
+      "genre": "architecture",
+      "candidates": [
+        {
+          "cand_id": "arc-01",
+          "source_api": "google_places",
+          "source_id": "ChIJv_QWNjyZc18RRA9mOLxEXFI",
+          "title": "釧路地方気象台 帯広測候所",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "北海道帯広市東４条南９丁目２−１",
+            "primary_type": "官公庁"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeGcFXvr5RLwza19pixSLZ10aEjPkst_ePAxxegmsmYfyGc3vBAq8t8DbXCbN8keX62D3dk3xYu-6TrtVGlINCkTTysAagKqWp2PZc-jjxjy7pknmNtF4WL5fXk_un4Mokz2syM=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "Y. KAWASAKI", "uri": "https://maps.google.com/maps/contrib/108633365460714341799" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=5934693984158224196&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-11-28T22:06:24+00:00" },
+          "researcher_note": "『測候所』の名を残す現役の気象観測官署。Places APIは実在・所在地のみ確認、観測記録の内容(初雪の確定観測を含む)は別途確認が必要。"
+        },
+        {
+          "cand_id": "arc-02",
+          "source_api": "google_places",
+          "source_id": "ChIJAUZlCwxwA2ARPFzt61M8F0s",
+          "title": "名古屋地方気象台",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "愛知県名古屋市千種区日和町２丁目１８",
+            "primary_type": "政府機関"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc7_5CrxMDToYELXkCUi8HFKhELI4d5LbFBNnUZb9Yikb_ciBh3clIYCjEO4GOGNViEbeAPog6uEluQiTgw3w1TuPE9bH7vBstXLr2S4fipFDkRJEi54aHx-5h4UrmfS_kyvY_8uTw0lQ4=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "ZNSK #", "uri": "https://maps.google.com/maps/contrib/113858266414304487317" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=5410859808447093820&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-11-28T22:06:24+00:00" },
+          "researcher_note": "地方気象台。所在地の名『日和町』が気象観測との符合を感じさせるが、地名の由来の事実確認は未実施。"
+        },
+        {
+          "cand_id": "arc-03",
+          "source_api": "google_places",
+          "source_id": "ChIJBQSVyEnpGGARdTRNeQWJ574",
+          "title": "東京管区気象台",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "東京都清瀬市中清戸３丁目２３５",
+            "primary_type": "政府機関"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfwwxqou7gcco67goqyiDZArJ4JR8zA7456yvrba3MF7xSoilOhv6m8lbhoRWepYtUN9nwibSzsKqO9iB-2ZG09LWpGJ5snpBempi6LEInC8CablLSonASKbVP8U0XyNq6AW3FErA=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "Masahiko Motono", "uri": "https://maps.google.com/maps/contrib/110807531686252733131" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=13756114243429414005&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-11-28T22:06:24+00:00" },
+          "researcher_note": "東京における初雪観測の基準官署として報道で言及されることが多い施設(その言及自体の事実確認は未実施)。"
+        },
+        {
+          "cand_id": "arc-04",
+          "source_api": "google_places",
+          "source_id": "ChIJx1MDxzDa4xQRCzvr-Gw2XJQ",
+          "title": "福岡管区気象台",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "福岡県福岡市中央区大濠１丁目２−３６",
+            "primary_type": "政府機関"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfoKXt_uDi4X9GbfFzDBmEOJDLtJvaNxWXYb0pIArS0M4r3p_4QLAOS5YrWi_KP_MtJtRTU_wQEW1y3Y0FiheHOwVVhyvWtIrcsuhuAPCOi7GNNP0IPvj_JmucTMGwJAUo-8CZY=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "がんば", "uri": "https://maps.google.com/maps/contrib/116024167932275729465" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=10690479457131248395&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-11-28T22:06:24+00:00" },
+          "researcher_note": "九州を管轄する管区気象台。大濠公園に隣接する所在地。"
+        },
+        {
+          "cand_id": "arc-05",
+          "source_api": "google_places",
+          "source_id": "ChIJ50lu4eTNHWAR3KwqOhgoGoY",
+          "title": "軽井沢特別地域気象観測所(アメダス)",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "長野県北佐久郡軽井沢町追分１１５１−２",
+            "primary_type": "政府機関"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdkoxPt1NB2s6aQ7aTomYwoZXXTtTjuBnxHwyrubF3Iix2fYqrERyiXafUGLRqcJsZzBUjnSbubXe3MrwyxnD6H0dnwX5wEVOCzJWHGM2d3_dJ7KMWM_PRPJGt_w7sHMfiqAKbZOJ52zNrQ=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "ぶきまる。", "uri": "https://maps.google.com/maps/contrib/113530529447035376136" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=9663080034997021916&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-11-28T22:06:24+00:00" },
+          "researcher_note": "無人のアメダス観測点。人の実感を介さず機器が直接記録する装置という点で、他の有人気象台候補と対比できる。"
+        },
+        {
+          "cand_id": "arc-06",
+          "source_api": "google_places",
+          "source_id": "ChIJK2eObl3CRGERyF7koiyCqHs",
+          "title": "南鳥島気象観測所",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "東京都小笠原村南鳥島",
+            "primary_type": ""
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdNyPZutGIyQ91DdBK7hONRxY73_D5edbAbmjLfZkXatdCaIAUlSPbFprDSCE5wljs7lwuYFOceiOazBocdzj1YB569OGS1PZEG7y4PTi-iu0-hGOEaN_geU6eTqvrR3zKQLjF8=s4800-w320",
+            "source": "google-places",
+            "attributions": [ { "name": "Media GAW BKT", "uri": "https://maps.google.com/maps/contrib/112298919409970359143" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=8910514990975573704&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-11-28T22:06:24+00:00" },
+          "researcher_note": "日本最東端の離島に置かれた気象観測所。雪が降る土地ではないため『初雪』の主題との直接性は薄いが、記録専用施設という対比候補。"
+        },
+        {
+          "cand_id": "arc-07",
+          "source_api": "google_places",
+          "source_id": "ChIJq5cPhRZ2918RmRt4pqbzjlE",
+          "title": "高岡市伏木気象資料館",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "富山県高岡市伏木古国府１２−５",
+            "primary_type": "博物館"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLebUaDxyGHoDlFifObZngnXPw1_bO6PXSTnQFH_Ip0Nw98dbSOwlB-O0TJIZ4LR9161AWg0X9SX7rCJoa_4q2E1HRux7KTZGLT0KIi56wtB1duYVoeDj5m6bpq9X_1TugmHSANZ=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "s s", "uri": "https://maps.google.com/maps/contrib/112103353714395561079" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=5876902460848085913&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-11-28T22:06:24+00:00" },
+          "researcher_note": "旧伏木測候所の建物を保存・公開する資料館。現役官署ではなく、観測記録を保存・展示する施設である点が他候補と異なる。"
+        },
+        {
+          "cand_id": "arc-08",
+          "source_api": "google_places",
+          "source_id": "ChIJs4TS3mi7GWAROeQI6T1QNdI",
+          "title": "小田原文化財団 江之浦測候所",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "神奈川県小田原市江之浦３６２−１",
+            "primary_type": "Art museum"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdkDvKvqvZBF2DLWt-KM9-afBXEF9eYLiNdMHm8QCF372g5m1pJp0marK2y7MRVM3LjPeNMW2vhef8uphG6UFNLWUs-BDtIWfrrjN60vhY_eTtoIqtjqZnV1xB8c5N9HFjXZnUY=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "小田原文化財団 江之浦測候所", "uri": "https://maps.google.com/maps/contrib/104261185532110300873" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=15147101148563432505&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-11-28T22:06:24+00:00" },
+          "researcher_note": "名称に『測候所』を含むが、Places上のprimary_typeはArt museumであり気象庁の観測官署ではない。杉本博司による文化施設。発注の『気象の観測記録を担う実在の施設』との適合はエディター判断が必要。"
+        }
+      ]
+    },
+    {
+      "genre": "restaurant",
+      "candidates": [
+        {
+          "cand_id": "res-01",
+          "source_api": "google_places",
+          "source_id": "ChIJ1w_oDToZTjUR80sK_Yxpgwk",
+          "title": "明神丸 ひろめ市場店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "高知県高知市帯屋町２丁目３−１ ひろめ市場",
+            "primary_type": "居酒屋"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLflnNLGitAXb0blH_IIqe7ab6MccUUpBA9pDEeEc5oi_UshC0XYnKBKy1aXbM3CGA3V2pri0UguTzspW_3PxSt_VNdentHmVtR8JILSDGBp4HWAKVYyBVk8tABjIjtXVjaCWlI7tA=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "明神丸 ひろめ市場店", "uri": "https://maps.google.com/maps/contrib/102277539980105877467" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=685507622552095731&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-11-28T22:06:24+00:00" },
+          "researcher_note": "高知の市場内で藁焼きかつおたたきを供する店。初鰭(初鰹)の時季を掲げる商いの事実は別途一次情報での確認が必要。"
+        },
+        {
+          "cand_id": "res-02",
+          "source_api": "google_places",
+          "source_id": "ChIJHwbT0TAaTjUR7760zQ4vX50",
+          "title": "タタキ道場",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "高知県高知市仁井田２０１−２",
+            "primary_type": "和食店"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfc7aSk6iwZ4trjFhDkP9mOzjlC0uKUhxAa2VrnTnS4m5FVeZxZIuJcXn4kmJUOvgBUSJwOweYpFISF5_nFNliTB1sGpV6l-xcimKLiXyjgZaHkeswUrgcOV0fza6eFFt8f6lIh9VDhs2Hr=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "小菲", "uri": "https://maps.google.com/maps/contrib/103770137452828863848" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=11339834127369420527&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-11-28T22:06:24+00:00" },
+          "researcher_note": "藁焼きたたき体験を主軸とする店名の店。季節最初の鰹提供を掲げるかは別途確認が必要。"
+        },
+        {
+          "cand_id": "res-03",
+          "source_api": "google_places",
+          "source_id": "ChIJHwbT0TAaTjURaz1K868GIqo",
+          "title": "かつお船",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "高知県高知市仁井田２０１−２",
+            "primary_type": "店舗"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdcxIqVaFNZnrW39_l8IokLY3zsUvR1XscgTb0-F3jKF0NBQVCydW5oCGmkBzzwWEo_V2UlS7wTundL1nvMan4aO4zETiuRmuXz6ow_TqGOfHmnXIuDVg-oOt2Y0Pi0YF5z4jj4uA=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "かよしお", "uri": "https://maps.google.com/maps/contrib/109136258889747014134" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=12259368488426683755&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-11-28T22:06:24+00:00" },
+          "researcher_note": "タタキ道場と同一所在地の鰹関連店。res-02との関係(同一事業者か)の事実確認は未実施。"
+        },
+        {
+          "cand_id": "res-04",
+          "source_api": "google_places",
+          "source_id": "ChIJW3fcMkgZTjURXTzZA9XuScI",
+          "title": "土佐料理 司 本店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "高知県高知市はりまや町１丁目２−１５",
+            "primary_type": "和食店"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdwQHSwTNquvModjWyT180nSXXUIVrRBDGL4VPeu6cfnScLk8rNvzQxGAOoBUm6mos_-iLj2n4mhjsl9PNf4sKNVGPEO62N0do9shcki3XcdWT0aa5jSk5ajMY0LPa7R8ZtDgSNXTRiJCzb=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "龍鳳", "uri": "https://maps.google.com/maps/contrib/116766922306301044430" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=13999983515317910621&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-11-28T22:06:24+00:00" },
+          "researcher_note": "高知の老舗土佐料理店。初鰭解禁の時季を掲げる商いかの事実確認は未実施。"
+        },
+        {
+          "cand_id": "res-05",
+          "source_api": "google_places",
+          "source_id": "ChIJSYXE2xtTTjURtrES_T2Fctg",
+          "title": "田中鮮魚店 漁師小屋",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "高知県高岡郡中土佐町久礼６３８２",
+            "primary_type": "シーフード・海鮮料理店"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcnLmSAPFlar0jDINdYdK8Y7k-0X8JvUzGlyAIFKeojWsTNokcfjAao5GJJeFSUizx_G8HrCzjKfrOzE27Gqg6rv15Eax72-OVw-JoBGQmrIZzkZmvds2XKMcu4Ar8BdEbvqZPrnp1jqSmB=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "こうたん", "uri": "https://maps.google.com/maps/contrib/114733878675965231155" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=15596674960822809014&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-11-28T22:06:24+00:00" },
+          "researcher_note": "初鰭たたきの水揚げ港として知られる久礼・大正町市場内の鮮魚直売兼食事処。初鰹初入荷の宣言を行う店かの一次確認は未実施。"
+        },
+        {
+          "cand_id": "res-06",
+          "source_api": "google_places",
+          "source_id": "ChIJ1TfftD2R4xQRc_nb6Gu2mg4",
+          "title": "山本鮮魚店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "高知県高岡郡中土佐町久礼６３６９ 大正町市場入口",
+            "primary_type": "食料品店"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdBS7XVG6VG-p1klpEHKH5wP92Pn48CvB3Lvmdi_q8M6e3OJ3-r4D1oIrUoFdFtngMlfYnzbvE9_-lOKxxz3BptD8kJIdzUgM2r-atTtUGFR5Wj_vNRa3QSBYkbqblZa7p433fBv9gfOHI=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "山本鮮魚店", "uri": "https://maps.google.com/maps/contrib/109245869376890754025" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=1052354037528918387&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-11-28T22:06:24+00:00" },
+          "researcher_note": "res-05と同じ久礼・大正町市場内の鮮魚店。地域の初鰭文化の裏付けとなる同一市場内の別候補。"
+        },
+        {
+          "cand_id": "res-07",
+          "source_api": "google_places",
+          "source_id": "ChIJe8dZDK1uc18RHK5SmXUlW7E",
+          "title": "新得そばの館",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "北海道上川郡新得町新得基線１０２",
+            "primary_type": "レストラン"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeT3VoFw8CGiWvH21JkPXYFkrs-4pJ3K1yfAbsBw5og66_dru-shdOCxhdwENs83vscE6qrUaZZ6-6J2SUkCFPuYHupbOxbSeh4PqpGJyshL_m00MaQG1LVXh3kSI9VVc-nmzc=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "新得そばの館", "uri": "https://maps.google.com/maps/contrib/105230393769349701161" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=12779849554607648284&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-11-28T22:06:24+00:00" },
+          "researcher_note": "そば産地・新得町の直営店。初鰭系の候補とは異なり『新蕎麦解禁』という別の初物軸を提供する対比候補。新蕎麦解禁を実際に掲げているかの一次確認は未実施。"
+        }
+      ]
+    }
+  ],
+  "ng": []
+}

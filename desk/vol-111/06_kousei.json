@@ -1,0 +1,53 @@
+{
+  "vol": 111,
+  "machine": {
+    "genko_match": true,
+    "genko_detail": {
+      "lead": true,
+      "items[0].essay": true,
+      "items[1].essay": true,
+      "items[2].essay": true
+    },
+    "links_ok": true,
+    "links_detail": {
+      "present": {
+        "https://ndlsearch.ndl.go.jp/books/R100000002-I034281901": true,
+        "https://api.openbd.jp/v1/get?isbn=9784044008031": true,
+        "https://maps.google.com/?cid=13756114243429414005&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA": true,
+        "https://maps.google.com/?cid=15596674960822809014&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA": true
+      },
+      "unknown_external": [],
+      "unsafe_schemes": [],
+      "event_handlers": [],
+      "meta_refresh": false,
+      "css_external": []
+    },
+    "pr_labels_ok": true,
+    "html_ok": true,
+    "okuzuke_ok": true,
+    "url_status": [
+      { "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I034281901", "status": 200 },
+      { "url": "https://api.openbd.jp/v1/get?isbn=9784044008031", "status": 200 },
+      { "url": "https://maps.google.com/?cid=13756114243429414005&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "status": 200 },
+      { "url": "https://maps.google.com/?cid=15596674960822809014&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "status": 200 }
+    ]
+  },
+  "shiteki": [
+    {
+      "id": "P-01",
+      "location": "items[0](角川 季語別俳句集成 冬) essay 5文目「ページを繰るという行為自体が、一つの季節語に重ねられた無数の最初を渡り歩くことになる。」",
+      "severity": "minor",
+      "type": "表記統一",
+      "genzai": "一つの季節語に重ねられた",
+      "teisei": "一つの季語に重ねられた(同一essay内で他5箇所はすべて「季語」表記、ここのみ「季節語」で用語が揺れている)"
+    },
+    {
+      "id": "P-02",
+      "location": "items[2](田中鮮魚店 漁師小屋) essay 2文目「大正町市場に連なる通りは初鰭たたきの水揚げ港として知られ」",
+      "severity": "minor",
+      "type": "誤字",
+      "genzai": "初鰭たたき",
+      "teisei": "初鰹たたき(同essay1文目は「鰹の水揚げ」と正しく表記しており、「初鰭」(ひれ)は「初鰹」(はつがつお)の誤字と見られる。02_kouho.jsonのresearcher_noteでも同一メモ内で「初鰭」「初鰹」が混在しており、05のsentei_riyuも『初鰭(初鰹)』と括弧で言い換えている)"
+    }
+  ]
+}
