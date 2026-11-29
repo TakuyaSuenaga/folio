@@ -1,0 +1,139 @@
+{
+  "vol": 112,
+  "genres": [
+    {
+      "genre": "music",
+      "candidates": [
+        {
+          "cand_id": "mus-01",
+          "source_api": "itunes",
+          "source_id": "343567560",
+          "title": "Electric Ladyland",
+          "creator": "ザ・ジミ・ヘンドリックス・エクスペリエンス",
+          "year": 1968,
+          "publisher": "",
+          "meta": {
+            "itunes_search_query": "Electric Ladyland Hendrix",
+            "trackCount": 16,
+            "primaryGenreName": "ロック",
+            "copyright": "℗ 2009 Experience Hendrix L.L.C., under exclusive license to Sony Music Entertainment"
+          },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music30/v4/1e/ef/81/1eef810b-7d02-d012-99db-21292ad5743b/mzm.mxkkzrga.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "iTunesで見る", "url": "https://music.apple.com/jp/album/electric-ladyland/343567560?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-11-29T22:16:53+00:00" },
+          "researcher_note": "レーベルの発売期限に追われミックス/マスタリングが追い込みで完成したと広く伝わる作品。この経緯自体の一次資料による確認は未実施で、iTunesのレスポンスは実在・発売日(1968-10-16)のみを確認している。"
+        },
+        {
+          "cand_id": "mus-02",
+          "source_api": "itunes",
+          "source_id": "1440797926",
+          "title": "Metamorphosis",
+          "creator": "ザ・ローリング・ストーンズ",
+          "year": 1975,
+          "publisher": "",
+          "meta": {
+            "itunes_search_query": "Metamorphosis Rolling Stones",
+            "trackCount": 17,
+            "primaryGenreName": "ロック",
+            "copyright": "℗ 2013 ABKCO Music & Records, Inc."
+          },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/e2/47/fd/e247fdff-f682-81d2-0bcf-25ace92ca675/00018771896623.rgb.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "iTunesで見る", "url": "https://music.apple.com/jp/album/metamorphosis/1440797926?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-11-29T22:16:53+00:00" },
+          "researcher_note": "デッカとの契約消滅後に未発表録音を編み、契約消化のために発売されたとされる編集盤。収録自体が発売間際に完成したわけではなく、発注の『発売日ぎりぎりに完成・収録』との距離はmus-01/03より遠い。エディター判断が必要。"
+        },
+        {
+          "cand_id": "mus-03",
+          "source_api": "itunes",
+          "source_id": "1442882207",
+          "title": "Smiley Smile",
+          "creator": "ザ・ビーチ・ボーイズ",
+          "year": 1967,
+          "publisher": "",
+          "meta": {
+            "itunes_search_query": "Smiley Smile Beach Boys",
+            "trackCount": 11,
+            "primaryGenreName": "ロック",
+            "copyright": "℗ 2015 Capitol Records, LLC"
+          },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ef/b9/c5/efb9c577-61e6-b381-ca38-b1615081d677/13UABIM03827.rgb.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "iTunesで見る", "url": "https://music.apple.com/jp/album/smiley-smile/1442882207?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-11-29T22:16:53+00:00" },
+          "researcher_note": "制作が難航した前作『スマイル』を中断し、レーベルとの発売契約期限に迫られて短期間で代替盤として仕上げられたと広く伝わる作品。この経緯自体の一次資料による確認は未実施。"
+        },
+        {
+          "cand_id": "mus-04",
+          "source_api": "itunes",
+          "source_id": "1440858699",
+          "title": "In Utero (20th Anniversary Edition)",
+          "creator": "ニルヴァーナ",
+          "year": 1993,
+          "publisher": "",
+          "meta": {
+            "itunes_search_query": "In Utero Nirvana",
+            "trackCount": 12,
+            "primaryGenreName": "オルタナティブ",
+            "copyright": "A Geffen Records Release; ℗ 2013 UMG Recordings, Inc."
+          },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e3/20/03/e32003a4-99bc-1c70-40ba-001882f35dba/00602537526840.rgb.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "iTunesで見る", "url": "https://music.apple.com/jp/album/in-utero-20th-anniversary-edition/1440858699?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-11-29T22:16:53+00:00" },
+          "researcher_note": "発売前にレーベル側の要望で一部曲のミックスを短期間でやり直したと伝わる作品だが、本レスポンスは20周年エディションであり、原盤発売契約そのものの期限切迫を直接示す情報はiTunesのレスポンスに含まれない。原盤の発売年(1993)をyearに採用。"
+        }
+      ]
+    },
+    {
+      "genre": "poetry",
+      "candidates": [
+        {
+          "cand_id": "poe-01",
+          "source_api": "ndl+openbd",
+          "source_id": "9784861983788",
+          "title": "震災歌集震災句集",
+          "creator": "長谷川櫂",
+          "year": 2017,
+          "publisher": "青磁社",
+          "meta": {
+            "ndl_search_query": "震災句集"
+          },
+          "links": [
+            { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I028036653", "kind": "reference" },
+            { "label": "openBDで見る", "url": "https://api.openbd.jp/v1/get?isbn=9784861983788", "kind": "reference" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-11-29T22:16:30+00:00" },
+          "researcher_note": "2011年の震災直後に著者が緊急に詠み継いだ歌・句をまとめた合本(原型の歌集・句集は震災後まもなく発表)。発注の『歳末』そのものではなく災害という外的要因による締め切りに該当する可能性があるが、発売契約や歳末の締め切りに迫られて編まれたという事実そのものの一次確認は未実施。openBDのsummary.coverは空文字のためimage未付与。"
+        },
+        {
+          "cand_id": "poe-02",
+          "source_api": "ndl+openbd",
+          "source_id": "9784781415260",
+          "title": "瓦礫抄",
+          "creator": "小澤實",
+          "year": 2022,
+          "publisher": "ふらんす堂",
+          "meta": {
+            "ndl_search_query": "東日本大震災 句集",
+            "series": "俳句日記2012"
+          },
+          "image": { "url": "https://cover.openbd.jp/9784781415260.jpg", "source": "openbd" },
+          "links": [
+            { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I032556413", "kind": "reference" },
+            { "label": "openBDで見る", "url": "https://api.openbd.jp/v1/get?isbn=9784781415260", "kind": "reference" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-11-29T22:16:30+00:00" },
+          "researcher_note": "2012年の日々の句作を『俳句日記』形式でまとめ、10年を経て2022年に刊行した句集。日々の締め切りという構造はあるが、発注が想定する『歳末や発売契約の締め切り』とは種類が異なる期限であり、適合はエディター判断が必要。"
+        }
+      ]
+    }
+  ],
+  "ng": [
+    {
+      "hacchu": "film: 公開日の逼迫により編集室で最終版が確定した実在映画一点を。完成度の判断ではなく時間切れが編集点を決めた経緯が分かる作品を選ぶこと。",
+      "reason": "API障害。iTunes Search API(media=movie)が国・語を問わず全クエリで0件を返す(Titanic/Apocalypse Now/Blade Runner/Terminator 2/Jaws/タイタニック/地獄の黙示録/ブレードランナー/ターミネーター2/ジョーズ/Godzilla/Avengers/Barbie等、英語・日本語・JP/US双方で試行)。vol-060で実在確認済みのtrackId 847281227(ゴジラ1984)をlookupで再照会しても0件となったため、クエリ設計の問題ではなくiTunes側の映画カタログがSearch/Lookup APIから失われている(映画配信がApple TVアプリへ統合され旧カタログAPIが提供終了した可能性が高い)と判断し、film genreは候補ゼロとしてngに記録する。"
+    },
+    {
+      "hacchu": "poetry: 候補数が目標の5〜10点に届かなかった件について",
+      "reason": "該当なし(部分)。NDLサーチのopensearchは関連度順ではなく表題の五十音順に近い並びで返るため、『俳句年鑑』『短歌年鑑』等の年刊アンソロジーで検索しても目的の全国版ではなく地方結社の年鑑(ISBN無し、openBD対象外)が優先的に返り、ISBNを持つ全国流通版を特定できなかった。『歳末』の文字通りの一致にかわり『締め切り』側で実在性を確認できたのは震災直後の緊急編纂という外的期限を持つ2点(poe-01/02)のみ。"
+    }
+  ]
+}

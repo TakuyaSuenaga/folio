@@ -1,0 +1,25 @@
+{
+  "genko_match": true,
+  "genko_detail": {
+    "lead": true,
+    "items[0].essay": true,
+    "items[1].essay": true
+  },
+  "links_ok": true,
+  "links_detail": {
+    "present": {
+      "https://music.apple.com/jp/album/smiley-smile/1442882207?uo=4": true,
+      "https://ndlsearch.ndl.go.jp/books/R100000002-I028036653": true,
+      "https://api.openbd.jp/v1/get?isbn=9784861983788": true
+    },
+    "unknown_external": [],
+    "unsafe_schemes": [],
+    "event_handlers": [],
+    "meta_refresh": false,
+    "css_external": []
+  },
+  "pr_labels_ok": true,
+  "html_ok": true,
+  "okuzuke_ok": true,
+  "url_status": "skip(FOLIO_CHECK_URLS未設定)"
+}

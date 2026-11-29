@@ -1,0 +1,51 @@
+{
+  "vol": 112,
+  "machine": {
+    "genko_match": true,
+    "genko_detail": {
+      "lead": true,
+      "items[0].essay": true,
+      "items[1].essay": true
+    },
+    "links_ok": true,
+    "links_detail": {
+      "present": {
+        "https://music.apple.com/jp/album/smiley-smile/1442882207?uo=4": true,
+        "https://ndlsearch.ndl.go.jp/books/R100000002-I028036653": true,
+        "https://api.openbd.jp/v1/get?isbn=9784861983788": true
+      },
+      "unknown_external": [],
+      "unsafe_schemes": [],
+      "event_handlers": [],
+      "meta_refresh": false,
+      "css_external": []
+    },
+    "pr_labels_ok": true,
+    "html_ok": true,
+    "okuzuke_ok": true,
+    "url_status": [
+      {
+        "url": "https://music.apple.com/jp/album/smiley-smile/1442882207?uo=4",
+        "status": 200
+      },
+      {
+        "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I028036653",
+        "status": 200
+      },
+      {
+        "url": "https://api.openbd.jp/v1/get?isbn=9784861983788",
+        "status": 200
+      }
+    ]
+  },
+  "shiteki": [
+    {
+      "id": "P-01",
+      "location": "表紙リード(.lead-v)およびog:description meta",
+      "severity": "blocking",
+      "type": "規定違反",
+      "genzai": "二週間を切った国会の会期末は、完成を急がせる期限ではなく、間に合わせを正当化する装置である。音楽は契約の満了前に仕上げを止め、映画は公開日に編集室を明け渡し、句集は歳末に選を締め切る。三つの現場に共通するのは、期限が品質を保証しない代わりに未完成への言い訳を奪う構造である。",
+      "teisei": "04_koetsu.json のK-01(severity: blocking、verdict: fix_required)が『映画は公開日に編集室を明け渡し、映画は公開日に編集室を明け渡し、句集は歳末に選を締め切る』『三つの現場』の表現を、filmジャンル落選によりitemsに映画作品が一件も存在しないことと矛盾するとして修正を求めていたが、01_kikaku→03_genko→05_goudata→gera.htmlのいずれでもlead本文が無修正のまま転記されており、工程4b(改稿)が実施された形跡がない。『映画は公開日に編集室を明け渡し、』を削除し、『三つの現場』をmusic/poetryの二本構成に合わせて『二つの現場』等に修正したうえで03以降を更新し、05_goudata.json・gera.htmlを再生成する必要がある。現状のままでは誌面に存在しない映画作品の例を読者に提示していることになり、発行できない。"
+    }
+  ]
+}
