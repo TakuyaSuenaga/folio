@@ -1,0 +1,482 @@
+{
+  "vol": 113,
+  "genres": [
+    {
+      "genre": "architecture",
+      "candidates": [
+        {
+          "cand_id": "arc-01",
+          "source_api": "google_places",
+          "source_id": "ChIJlwt2FVKKGGARo5sE_rHgtUk",
+          "title": "高輪ゲートウェイ駅",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒108-0075 東京都港区港南２丁目１",
+            "primary_type": "駅"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdmajdtyhZp6PSYjEFUuLjO-LC7YC4lw_W7LUC9Q2I-2Ff9vRmY2WfzOw-jTPBtZbR_Twf0v8m6eMeazBU70uJaLkF1cweRjnVdS5sxxT_iVTzv7_mfKNTcs93ruldFekrxCE8=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "Koichi YOSHII", "uri": "https://maps.google.com/maps/contrib/109200014318009462924" }
+            ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=5311398390628916131&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-01T05:30:36+00:00" },
+          "researcher_note": "山手線・京浜東北線の新駅として開業時からホームドアを備えた構造で知られるが、その事実自体はPlaces APIの応答外(実在・所在地のみ確認)であり別途一次確認が必要。"
+        },
+        {
+          "cand_id": "arc-02",
+          "source_api": "google_places",
+          "source_id": "ChIJHffjRkCLGGAR304p75Idq4U",
+          "title": "恵比寿駅",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒150-0022 東京都渋谷区恵比寿南１丁目５",
+            "primary_type": "駅 / 停留所"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfS9A4UBFyuHtFCk1anR9JSFiMghPDtZLXBPtHMjVRcAF3GXdGLcu5r91BilqzNlb7uawG6F9zw_swJM_XIh0MjeRtXgOosAnarHKBfHhiTTxNxgQPjE82MTmobnv-SU85Oh_LrIr2MZBU=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "Gen Olive", "uri": "https://maps.google.com/maps/contrib/117529801595936073310" }
+            ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=9631824744976830175&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-01T05:30:36+00:00" },
+          "researcher_note": "山手線ホームへの可動式ホームドア整備が進んだ駅として挙げたが、整備の事実自体はPlaces APIの応答外であり別途一次確認が必要。"
+        },
+        {
+          "cand_id": "arc-03",
+          "source_api": "google_places",
+          "source_id": "ChIJaY_cth6LGGARPkL8dlJKYoU",
+          "title": "目黒駅",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒141-0021 東京都品川区上大崎２丁目１６",
+            "primary_type": "駅 / 停留所"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdsJmiYzS0qqF7S9pMkI8TgBFo6hJ8DRg4t5yLUYy3kKgLkkvDI2W8yMI-eShgKLySq2UnoY2IrnJL4dgVtjEqRBPNqkowL3tbwaVwIofptWTD4n676nyhqfvTdB_DXoRemVq5zQQ=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "Take 147", "uri": "https://maps.google.com/maps/contrib/102492272942799968035" }
+            ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=9611326272806076990&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-01T05:30:36+00:00" },
+          "researcher_note": "山手線ホームの安全柵整備で言及される駅として挙げたが、整備の事実自体はPlaces APIの応答外であり別途一次確認が必要。"
+        },
+        {
+          "cand_id": "arc-04",
+          "source_api": "google_places",
+          "source_id": "ChIJ9cefO_SKGGARds8rwTDAzsk",
+          "title": "大崎駅",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒141-0032 東京都品川区大崎１丁目２１−４",
+            "primary_type": "駅"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfJ9hoQFHHVI6kebTvddtP4uNM3v2v3HWbtX-TNuU0ezs09u76oUQVhmzEcAMJQsDw92I5l_LdTPSfH32PX9MfIEsibrd8KM-aBogMzqU4dNbtCXGXGTSNZsyNomXax45N2KMU=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "土屋国峰", "uri": "https://maps.google.com/maps/contrib/109279727584230718245" }
+            ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=14541771562457747318&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-01T05:30:36+00:00" },
+          "researcher_note": "山手線・湘南新宿ラインが並ぶホームへの柵整備で言及される駅として挙げたが、整備の事実自体はPlaces APIの応答外であり別途一次確認が必要。"
+        },
+        {
+          "cand_id": "arc-05",
+          "source_api": "google_places",
+          "source_id": "ChIJW7_cCLSLGGARVMFH0PVMOz0",
+          "title": "田町駅",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒108-0014 東京都港区芝５丁目３３−３６",
+            "primary_type": "駅"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfEEb9-DYWIHlf8v6JBUZK1vfphR-Le3M5w8WjgHqsOJHlzqUrt-RkWWqo2FMSIT_nezBNIkPhH7KBzHaWS5r_RxzqtXSK3aZabikUKLh_NyaHK-l_IMDJ1QOnm1UP6CpsS5YRnrvKgcIA=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "佐々木淳", "uri": "https://maps.google.com/maps/contrib/117930930619428717107" }
+            ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=4412204878584594772&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-01T05:30:36+00:00" },
+          "researcher_note": "山手線ホームの柵整備で言及される駅として挙げたが、整備の事実自体はPlaces APIの応答外であり別途一次確認が必要。"
+        },
+        {
+          "cand_id": "arc-06",
+          "source_api": "google_places",
+          "source_id": "ChIJXzPXm5aNGGARwwhQNXD9Osk",
+          "title": "駒込駅",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒170-0003 東京都豊島区駒込２丁目１",
+            "primary_type": "駅 / 停留所"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLetFEi1Kg8qiOPzxZIhTD-VV4VSX1XvQw7AeiBZVVapxWgaetlNmoeLrrxIBDgZ-q-654wxnm1b4Fuqo82AKJK5ii5MT6dW-DfQy3Tol6JNB9jC_zT6nSaR1_NkBbTw9boIBl-ZvbUX2x7L=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "AK", "uri": "https://maps.google.com/maps/contrib/115415954295221426711" }
+            ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=14500180608645335235&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-01T05:30:36+00:00" },
+          "researcher_note": "東京メトロ南北線は開業時からホームドアを備える方式で知られる路線だが、その事実自体はPlaces APIの応答外(実在・所在地のみ確認)であり別途一次確認が必要。"
+        },
+        {
+          "cand_id": "arc-07",
+          "source_api": "google_places",
+          "source_id": "ChIJFan_C5mNGGARmt4yROmN1qQ",
+          "title": "巣鴨駅",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒170-0002 東京都豊島区巣鴨１丁目１６",
+            "primary_type": "駅 / 停留所"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcK1q8qshnokALdx8iG5qYABsBMbPbL2aGlDMm2g1blEGcU1hjcps75fukTcMJyL8xB8JVBGZbPlzm5WRgkMyTqrF_NaeoKMvSwdIMlEjS4gjMFsFq93xNcrC6ZAX6NFZn-hyPuyOjlsubZ=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "Sang Quang", "uri": "https://maps.google.com/maps/contrib/103612450420062256375" }
+            ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=11877837100247342746&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-01T05:30:36+00:00" },
+          "researcher_note": "都営三田線のホームドア整備で言及される駅として挙げたが、整備の事実自体はPlaces APIの応答外であり別途一次確認が必要。"
+        },
+        {
+          "cand_id": "arc-08",
+          "source_api": "google_places",
+          "source_id": "ChIJtTOYbZeJGGARdf8WMX18pBM",
+          "title": "新豊洲駅",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒135-0061 東京都江東区豊洲６丁目２",
+            "primary_type": "駅"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdwJzL6PTJ1OmqtoTp874EM0wx53i59nQ_QWGb2g9YSFXFqDwI9fWE4Lx9_uDWLev8d-8_8Ql0x1fXmzK8LYUR0gf-nfIFVPLFL3YyBKAyp6w58IC3n6MNCJv86Iw5DeVyICos=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "Takafumi Hirotani", "uri": "https://maps.google.com/maps/contrib/114339338023340916671" }
+            ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=1415393060037525365&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-01T05:30:36+00:00" },
+          "researcher_note": "自動運転の新交通ゆりかもめは全駅が開業時から可動式ホームドア方式で知られるが、その事実自体はPlaces APIの応答外(実在・所在地のみ確認)であり別途一次確認が必要。"
+        }
+      ]
+    },
+    {
+      "genre": "book",
+      "candidates": [
+        {
+          "cand_id": "book-01",
+          "source_api": "ndl+openbd",
+          "source_id": "9784062111102",
+          "title": "流星ワゴン",
+          "creator": "重松,清,1963-",
+          "year": 2002,
+          "publisher": "講談社",
+          "meta": {
+            "ndl_search_query": "流星ワゴン",
+            "format": "単行本"
+          },
+          "links": [
+            { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000003064510", "kind": "reference" },
+            { "label": "openBDで見る", "url": "https://api.openbd.jp/v1/get?isbn=9784062111102", "kind": "reference" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-01T05:31:46+00:00" },
+          "researcher_note": "事故死した父が運転する『流星ワゴン』に乗り家族のもとへ帰り着く物語。openBDのsummary.coverは空文字のためimage未付与。"
+        },
+        {
+          "cand_id": "book-02",
+          "source_api": "ndl+openbd",
+          "source_id": "9784062749985",
+          "title": "流星ワゴン",
+          "creator": "重松,清,1963-",
+          "year": 2005,
+          "publisher": "講談社文庫",
+          "meta": {
+            "ndl_search_query": "流星ワゴン",
+            "format": "文庫"
+          },
+          "links": [
+            { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000007642442", "kind": "reference" },
+            { "label": "openBDで見る", "url": "https://api.openbd.jp/v1/get?isbn=9784062749985", "kind": "reference" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-01T05:31:46+00:00" },
+          "researcher_note": "book-01と同作の文庫版。openBDのsummary.coverは空文字のためimage未付与。"
+        },
+        {
+          "cand_id": "book-03",
+          "source_api": "ndl+openbd",
+          "source_id": "9784048738910",
+          "title": "とんび",
+          "creator": "重松,清,1963-",
+          "year": 2008,
+          "publisher": "角川グループパブリッシング",
+          "meta": {
+            "ndl_search_query": "とんび 重松清"
+          },
+          "links": [
+            { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000009785647", "kind": "reference" },
+            { "label": "openBDで見る", "url": "https://api.openbd.jp/v1/get?isbn=9784048738910", "kind": "reference" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-01T05:31:46+00:00" },
+          "researcher_note": "男親一人が息子を育て上げ、やがて息子が家庭を持って帰る先になる家族の物語。openBDのsummary.coverは空文字のためimage未付与。"
+        }
+      ]
+    },
+    {
+      "genre": "music",
+      "candidates": [
+        {
+          "cand_id": "mus-01",
+          "source_api": "itunes",
+          "source_id": "668403545",
+          "title": "Home",
+          "creator": "マイケル・ブーブレ",
+          "year": 2005,
+          "publisher": "",
+          "meta": {
+            "itunes_search_query": "Home",
+            "collectionName": "It's Time (Deluxe Version)",
+            "primaryGenreName": "ポップ"
+          },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d7/98/34/d79834f5-9ba6-6021-d4f4-97a0ab230917/093624942740.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [
+            { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/home/668403538?i=668403545&uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-01T05:31:17+00:00" },
+          "researcher_note": "ツアー中の旅先から恒常の家へ帰りたいと歌うとされる楽曲だが、歌詞内容の一次確認はiTunesレスポンスの範囲外。"
+        },
+        {
+          "cand_id": "mus-02",
+          "source_api": "itunes",
+          "source_id": "1443140821",
+          "title": "Home",
+          "creator": "フィリップ・フィリップス",
+          "year": 2012,
+          "publisher": "",
+          "meta": {
+            "itunes_search_query": "Home",
+            "collectionName": "The World From the Side of the Moon",
+            "primaryGenreName": "ポップ"
+          },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/19/71/6b/19716b1e-b684-fc87-208b-7621d42d775e/12UMGIM56926.rgb.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [
+            { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/home/1443140817?i=1443140821&uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-01T05:31:17+00:00" },
+          "researcher_note": "帰属の場としての家・仲間を歌うとされる楽曲だが、歌詞内容の一次確認はiTunesレスポンスの範囲外。"
+        },
+        {
+          "cand_id": "mus-03",
+          "source_api": "itunes",
+          "source_id": "1020113530",
+          "title": "Home",
+          "creator": "SEKAI NO OWARI",
+          "year": 2015,
+          "publisher": "",
+          "meta": {
+            "itunes_search_query": "Home",
+            "collectionName": "ANTI-HERO - Single",
+            "primaryGenreName": "J-Pop"
+          },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music7/v4/aa/39/f9/aa39f93c-e04c-d43a-8bc5-2e8fcb7f352b/TFCC-89564WW.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [
+            { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/home/1020113423?i=1020113530&uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-01T05:31:17+00:00" },
+          "researcher_note": "英語題『Home』を持つ楽曲として挙げたが、歌詞言語および内容の一次確認はiTunesレスポンスの範囲外。"
+        },
+        {
+          "cand_id": "mus-04",
+          "source_api": "itunes",
+          "source_id": "1459251666",
+          "title": "HOME",
+          "creator": "BTS",
+          "year": 2019,
+          "publisher": "",
+          "meta": {
+            "itunes_search_query": "Home",
+            "collectionName": "MAP OF THE SOUL : PERSONA",
+            "primaryGenreName": "K-Pop"
+          },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ac/e7/2c/ace72c80-5225-bc1a-2f80-2143e36d1ab9/19UMGIM33663.rgb.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [
+            { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/home/1459251626?i=1459251666&uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-01T05:31:17+00:00" },
+          "researcher_note": "英語題『HOME』を持つ楽曲として挙げたが、歌詞言語および内容の一次確認はiTunesレスポンスの範囲外。"
+        },
+        {
+          "cand_id": "mus-05",
+          "source_api": "itunes",
+          "source_id": "283000176",
+          "title": "HOME",
+          "creator": "B'z",
+          "year": 1998,
+          "publisher": "",
+          "meta": {
+            "itunes_search_query": "Home",
+            "collectionName": "B'z The Best “ULTRA Pleasure”",
+            "primaryGenreName": "ロック"
+          },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c8/33/0f/c8330fd7-b55f-adf3-5eac-70785a8eee75/BMCV_8022.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [
+            { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/home/283000073?i=283000176&uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-01T05:31:17+00:00" },
+          "researcher_note": "英語題『HOME』を持つ楽曲として挙げたが、歌詞言語および内容の一次確認はiTunesレスポンスの範囲外。"
+        },
+        {
+          "cand_id": "mus-06",
+          "source_api": "itunes",
+          "source_id": "1718755428",
+          "title": "HOME",
+          "creator": "WANIMA",
+          "year": 2014,
+          "publisher": "",
+          "meta": {
+            "itunes_search_query": "Home",
+            "collectionName": "Can Not Behaved!!",
+            "primaryGenreName": "ロック"
+          },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e3/72/ef/e372ef38-69a2-281e-a627-2983df6d542b/23UM1IM58371.rgb.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [
+            { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/home/1718754703?i=1718755428&uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-01T05:31:17+00:00" },
+          "researcher_note": "英語題『HOME』を持つ楽曲として挙げたが、歌詞言語および内容の一次確認はiTunesレスポンスの範囲外。"
+        },
+        {
+          "cand_id": "mus-07",
+          "source_api": "itunes",
+          "source_id": "1241873553",
+          "title": "Home",
+          "creator": "平井 大",
+          "year": 2017,
+          "publisher": "",
+          "meta": {
+            "itunes_search_query": "Home",
+            "collectionName": "ON THE ROAD",
+            "primaryGenreName": "J-Pop"
+          },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music127/v4/56/11/fe/5611fec8-9aea-8673-91e8-ed9a2c44ca76/dj.liskcutu.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [
+            { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/home/1241873541?i=1241873553&uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-01T05:31:17+00:00" },
+          "researcher_note": "英語題『Home』を持つ楽曲として挙げたが、歌詞言語および内容の一次確認はiTunesレスポンスの範囲外。"
+        },
+        {
+          "cand_id": "mus-08",
+          "source_api": "itunes",
+          "source_id": "1530753919",
+          "title": "HOME",
+          "creator": "M!LK",
+          "year": 2020,
+          "publisher": "",
+          "meta": {
+            "itunes_search_query": "Home",
+            "collectionName": "HOME MADE CHU!?",
+            "primaryGenreName": "J-Pop"
+          },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/41/2e/56/412e56d9-086e-9744-e590-7f17ed9eb683/4538182908365_cov.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [
+            { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/home/1530753918?i=1530753919&uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-01T05:31:17+00:00" },
+          "researcher_note": "英語題『HOME』を持つ楽曲として挙げたが、歌詞言語および内容の一次確認はiTunesレスポンスの範囲外。"
+        },
+        {
+          "cand_id": "mus-09",
+          "source_api": "itunes",
+          "source_id": "1537399504",
+          "title": "HOME",
+          "creator": "清水 翔太",
+          "year": 2008,
+          "publisher": "",
+          "meta": {
+            "itunes_search_query": "Home",
+            "collectionName": "Umbrella",
+            "primaryGenreName": "J-Pop"
+          },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/61/ee/f6/61eef6ea-f9e5-0cde-2b4f-e138d3d31884/jacket_SRCL06910B00Z_550.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [
+            { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/home/1537399502?i=1537399504&uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-01T05:31:17+00:00" },
+          "researcher_note": "英語題『HOME』を持つ楽曲として挙げたが、歌詞言語および内容の一次確認はiTunesレスポンスの範囲外。"
+        },
+        {
+          "cand_id": "mus-10",
+          "source_api": "itunes",
+          "source_id": "272544178",
+          "title": "home",
+          "creator": "木山裕策",
+          "year": 2008,
+          "publisher": "",
+          "meta": {
+            "itunes_search_query": "Home",
+            "collectionName": "home - EP",
+            "primaryGenreName": "J-Pop"
+          },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bd/3c/c7/bd3cc70d-a97f-d0a2-b8b1-7be5c2e6068c/mzi.uxcignkk.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [
+            { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/home/272544171?i=272544178&uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-01T05:31:17+00:00" },
+          "researcher_note": "家族のもとへ帰ることを歌うとされる楽曲として広く知られるが、歌詞内容の一次確認はiTunesレスポンスの範囲外。"
+        }
+      ]
+    }
+  ],
+  "ng": [
+    {
+      "hacchu": "book: 『家』『帰郷』『家族の再会』を主題とする実在の小説・ノンフィクションを一点。",
+      "reason": "候補は3点のみ。追加候補を探す過程でNDLサーチopensearchがHTTP 429(レート制限)およびタイムアウトを頻発させ、複数の検索語(帰郷、望郷、家族の再会、家路、ただいま、あ・うん等)で十分な件数を確保できなかった。候補ゼロではなく、収集数が目標の5点に届かなかったAPI障害寄りの制約として報告する。"
+    }
+  ]
+}

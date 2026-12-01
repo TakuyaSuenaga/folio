@@ -1,0 +1,38 @@
+{
+  "vol": 113,
+  "machine": {
+    "genko_match": true,
+    "links_ok": true,
+    "html_ok": true,
+    "pr_labels_ok": true,
+    "okuzuke_ok": true,
+    "url_status": [
+      {
+        "url": "https://maps.google.com/?cid=5311398390628916131&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+        "status": 200
+      },
+      {
+        "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000003064510",
+        "status": 200
+      },
+      {
+        "url": "https://api.openbd.jp/v1/get?isbn=9784062111102",
+        "status": 200
+      },
+      {
+        "url": "https://music.apple.com/jp/album/home/668403538?i=668403545&uo=4",
+        "status": 200
+      }
+    ]
+  },
+  "shiteki": [
+    {
+      "id": "P-01",
+      "location": "奥付注記(book候補収集のAPI障害に関する断り書き)",
+      "severity": "minor",
+      "type": "表記統一",
+      "genzai": "候補が3点(同一作品2版含む実質2作)に留まった",
+      "teisei": "候補が三点(同一作品二版含む実質二作)に留まった(過去号vol-112奥付注記「二件」「三ジャンル」と同様、地の文の数量は漢数字。429は障害コードのため算用数字のままでよい)"
+    }
+  ]
+}
