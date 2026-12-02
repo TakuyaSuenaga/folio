@@ -1,0 +1,371 @@
+{
+  "vol": 114,
+  "genres": [
+    {
+      "genre": "restaurant",
+      "candidates": [
+        {
+          "cand_id": "res-01",
+          "source_api": "google_places",
+          "source_id": "ChIJIw1YEtmLGGARdWgvKs50S7A",
+          "title": "築地すし大本館",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒104-0045 東京都中央区築地６丁目２１−２",
+            "primary_type": "寿司店",
+            "places_search_query": "寿司 時価 築地"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeqs_Im46gMtFCdXNZVn-Qw42hFnp-SKAernpUVbCED_g0LZMFhkBh2eiT96pMGUlHD-Z1Tk8R7ShYkYGiuXs0GI1yYQSdRIdDxN47V2Z-4eljOVA0lkI6JADqCIPg8Bp67QJEwDhhymIDd=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "Herman Ma", "uri": "https://maps.google.com/maps/contrib/106747576951665640173" } ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=12703375602748450933&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-02T12:59:16+00:00" },
+          "researcher_note": "築地場外市場の寿司店として挙げたが、「時価」表示の実施自体はPlaces APIの応答外(実在・所在地のみ確認)であり別途一次確認が必要。"
+        },
+        {
+          "cand_id": "res-02",
+          "source_api": "google_places",
+          "source_id": "ChIJl0ApeQCLGGARIg1Rdqbtku8",
+          "title": "築地 鮨 山治",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒104-0045 東京都中央区築地４丁目９−１１ 2階～4階",
+            "primary_type": "寿司店",
+            "places_search_query": "寿司 時価 築地"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcDmo69n4xum3Nr2DZw0ZCfd6f2GaP8IKXH-8GPPBiJLJaCbhm-frkdy6Gf3lOL0DY6ZmTMKCMRebdqXx8SzYh6qYElg_YYeG3vdQi_JTBke9BCLyVjORbeuuWrYDynfaG3iSTgfFyqAUk=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "D", "uri": "https://maps.google.com/maps/contrib/112370307770167673191" } ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=17263121620869909794&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-02T12:59:16+00:00" },
+          "researcher_note": "築地場外市場の寿司店として挙げたが、「時価」表示の実施自体はPlaces APIの応答外(実在・所在地のみ確認)であり別途一次確認が必要。"
+        },
+        {
+          "cand_id": "res-03",
+          "source_api": "google_places",
+          "source_id": "ChIJGWfnsT2JGGARpdKqlMzDUHw",
+          "title": "鮨しづめ",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒104-0045 東京都中央区築地２丁目６−９",
+            "primary_type": "寿司店",
+            "places_search_query": "寿司 時価 築地"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfsIzA9Zsc_VzLAQzSpyQx2vU3xTeAdAlKPL_ZVxSwAIVBWfTpay75PGFIzoFAQDtui8te6wQJv5e3dFsrmyAvXZqTbRUO_oeqjeOuVhi8KfCi5NmqseJLc4TYHqGRwOG05ARAWYA=s4800-w626",
+            "source": "google-places",
+            "attributions": [ { "name": "K. K", "uri": "https://maps.google.com/maps/contrib/113157975755014774744" } ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=8957874942274884261&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-02T12:59:16+00:00" },
+          "researcher_note": "築地場外市場の寿司店として挙げたが、「時価」表示の実施自体はPlaces APIの応答外(実在・所在地のみ確認)であり別途一次確認が必要。"
+        },
+        {
+          "cand_id": "res-04",
+          "source_api": "google_places",
+          "source_id": "ChIJdVd2oPGGHWAR-OIqEZ32eMw",
+          "title": "分とく山",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒106-0047 東京都港区南麻布５丁目１−５",
+            "primary_type": "和食店",
+            "places_search_query": "料亭 時価 旬の魚"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfBjE4qYL_pBrZSwkW2-R93pdXiBw4Hdn6QYx1F4vmlD0hYbEmcsSYHG91fRySauZSemgdSy0JKd4RSc1EbogY1dpLtPwA18J6iwGdK0hBNXC-zt2evSkWLA6knJrKQhFYMvny44w=s4800-w1000",
+            "source": "google-places",
+            "attributions": [ { "name": "分とく山", "uri": "https://maps.google.com/maps/contrib/101637642378823363600" } ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=14733797335400899320&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-02T12:59:16+00:00" },
+          "researcher_note": "日本料理店として挙げたが、「時価」表示の実施自体はPlaces APIの応答外(実在・所在地のみ確認)であり別途一次確認が必要。"
+        },
+        {
+          "cand_id": "res-05",
+          "source_api": "google_places",
+          "source_id": "ChIJn03jROeLGGAR06xN0PvgQiw",
+          "title": "鮨 銀座おのでら 総本店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒104-0061 東京都中央区銀座５丁目１４−１４ サンリット銀座ビルⅢ B1F・2F",
+            "primary_type": "寿司店",
+            "places_search_query": "高級寿司 時価 銀座"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf9aznQ6dJKgx4jvCKjZO2Q6PN3U9sgXXh02OR5ps-cGGieHC0UtYs7BGsDEephAFja9_mqTtxkerEJZWWr6ukCBWmYCD5WgHY8oFcaijRrQoCd5Cdm0fNMtbH4YHYIGEO5urs=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "鮨 銀座おのでら 総本店", "uri": "https://maps.google.com/maps/contrib/103708712446946196603" } ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=3189358858267897043&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-02T12:59:16+00:00" },
+          "researcher_note": "銀座の寿司店として挙げたが、「時価」表示の実施自体はPlaces APIの応答外(実在・所在地のみ確認)であり別途一次確認が必要。"
+        },
+        {
+          "cand_id": "res-06",
+          "source_api": "google_places",
+          "source_id": "ChIJu3eG8uiLGGAR14kVvD_YrHI",
+          "title": "銀座久兵衛 銀座 本店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒104-0061 東京都中央区銀座８丁目７−６",
+            "primary_type": "寿司店",
+            "places_search_query": "高級寿司 時価 銀座"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdVs1s_jzzHcU3_ccuFiOZrrZ4BuUxz8q9iqPW2syckMCupe4Dr1XqF1tjGEPb845iPpNb22q3eJ8PYBqiR31gEqiEpoVVquLdmam6lGiRP9uYn6Qj7jXPhalfPDFLGA8wVaQfAOb9ulUtm=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "42 HIWA", "uri": "https://maps.google.com/maps/contrib/102766497229212483735" } ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=8263217184568084951&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-02T12:59:16+00:00" },
+          "researcher_note": "銀座の老舗寿司店として挙げたが、「時価」表示の実施自体はPlaces APIの応答外(実在・所在地のみ確認)であり別途一次確認が必要。"
+        }
+      ]
+    },
+    {
+      "genre": "architecture",
+      "candidates": [
+        {
+          "cand_id": "arc-01",
+          "source_api": "google_places",
+          "source_id": "ChIJ_bJzcOaLGGARRuKxKriDhUs",
+          "title": "東京鳩居堂 銀座本店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒104-0061 東京都中央区銀座５丁目７−４ 鳩居堂ビル",
+            "primary_type": "店舗",
+            "places_search_query": "鳩居堂 銀座"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLccD9KyJHFDlWKF01bY3HHdvGgZu6PXAcpgj8VnEMzw4WYvLpI1rnqR1DghceTRZC5lblvPHi4h-XEyBAg3XXWyEa6ELhztARcnI6adbWQ5OxjnT21HLqGWYj_1UpBehj0-yz-oa4geXap9=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "田中 田中博", "uri": "https://maps.google.com/maps/contrib/112116331251061839453" } ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=5441900551760634438&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-02T12:59:54+00:00" },
+          "researcher_note": "店舗前の地点が国税庁公表の路線価で全国最高額として毎年報じられるとされるが、路線価の指定経緯・金額そのものの一次確認はPlaces APIの応答外である。"
+        },
+        {
+          "cand_id": "arc-02",
+          "source_api": "google_places",
+          "source_id": "ChIJRQ2BJ-SLGGARBo5lWSuc-jM",
+          "title": "銀座中央通り",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒104-0061 東京都中央区銀座３丁目６ 中央通り",
+            "primary_type": "観光名所",
+            "places_search_query": "銀座中央通り"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeV5IC1Wf2PjDAMaojEx7xbbjh0NJdSQHUp6ckV7Yk_az2jkBhWN7L6p8cn_H8P0t3LxWQQb-tceylpMXhIAa9IH71pK4zNAY1qbXXOO11eGo8g3Gneuplf7yU93XXY-xed0KvsePIaGFgT=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "nei ryu", "uri": "https://maps.google.com/maps/contrib/116729956589044003862" } ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=3745477750109343238&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-02T12:59:54+00:00" },
+          "researcher_note": "路線価が全国で最も高い水準の通りとして言及されるとされるが、路線価の金額・経緯そのものの一次確認はPlaces APIの応答外である。"
+        },
+        {
+          "cand_id": "arc-03",
+          "source_api": "google_places",
+          "source_id": "ChIJI0jDkvmLGGAR0bCkdXpX7SE",
+          "title": "丸の内ビルディング",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒100-6390 東京都千代田区丸の内２丁目４−１",
+            "primary_type": "サービス",
+            "places_search_query": "丸の内ビルディング"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe-mIxvmWPLSnKXqkw0ImMI0TOdE3MiNyklgDt1JxX5WJ4utob9xyJGAVQbwVtH3FD7ouQfmZDIZhv5uNBt0jA__Gz8u3HxE75tLykEKRtQxc1XnhpqZKgHs_onCXQOs77d-oTgSpWNuyOU=s4800-w720",
+            "source": "google-places",
+            "attributions": [ { "name": "丸の内ビルディング", "uri": "https://maps.google.com/maps/contrib/113744518190794400446" } ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=2444706356203401425&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-02T12:59:54+00:00" },
+          "researcher_note": "丸の内エリアの高額地点として言及されるとされるが、路線価・評価額の金額や経緯そのものの一次確認はPlaces APIの応答外である。"
+        },
+        {
+          "cand_id": "arc-04",
+          "source_api": "google_places",
+          "source_id": "ChIJO-41hh3nAGARZJrWr99y4fQ",
+          "title": "御堂筋",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、大阪府大阪市 御堂筋",
+            "primary_type": "",
+            "places_search_query": "御堂筋 大阪 心斎橋"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeAzyZvlX3AACUr73zC0Li4FowI6zTO2fxD-4k_CLxbMI3HhGCTiW6MavVV10EBTGeLlSkC1k0Te08ixyQvLqgMFuSAr0FInelCNQ7mh58oLwIBczsz_Gi4GhlwqgdiAIPJpvL4=s4800-w721",
+            "source": "google-places",
+            "attributions": [ { "name": "aj", "uri": "https://maps.google.com/maps/contrib/101431495761220231120" } ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=17645511120067664484&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-02T12:59:54+00:00" },
+          "researcher_note": "大阪市内で路線価が最高水準とされる通りとして言及されるが、路線価の金額・経緯そのものの一次確認はPlaces APIの応答外である。"
+        },
+        {
+          "cand_id": "arc-05",
+          "source_api": "google_places",
+          "source_id": "ChIJCx6jgqGMGGARpfB5UIap15k",
+          "title": "表参道ヒルズ",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒150-0001 東京都渋谷区神宮前４丁目１２−１０",
+            "primary_type": "ショッピング モール",
+            "places_search_query": "表参道ヒルズ"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfEOTiFR40lNzFWrMQqFZujSU3mSuUzWrmMleRpAyeS9PPFk7VnxlrKlmG5oey4y-EjyagpBBBg2T4k_irt9EuU9sk6CPa5JrVMa9xZKYXmQfcpwbcrg16u4D1OdR3gNq7YoL2sCB5emNH-=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "J J", "uri": "https://maps.google.com/maps/contrib/116167510376131388925" } ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=11085515402136645797&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-02T12:59:54+00:00" },
+          "researcher_note": "表参道沿いの高額地点として言及されるとされるが、路線価・評価額の金額や経緯そのものの一次確認はPlaces APIの応答外である。"
+        },
+        {
+          "cand_id": "arc-06",
+          "source_api": "google_places",
+          "source_id": "ChIJK9EM68qLGGARacmu4KJj5SA",
+          "title": "渋谷スクランブル交差点",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒150-0042 東京都渋谷区宇田川町２１",
+            "primary_type": "観光名所",
+            "places_search_query": "渋谷スクランブル交差点"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc8xbV2jUIKZZ7tSpx5YMcvk565iB3PunY2DzHryXSyAcghWNxgGysSWbOK1lRHiJJS25gDQMpU9eqcNTJDql5PT0pgJ3lJB-rc2cp_x2ehoOV6biprtRD1104r4vb1S3_jWJXW=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "Equaaliuetea Poetowski", "uri": "https://maps.google.com/maps/contrib/103013265142854126317" } ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=2370410330085837161&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-02T12:59:54+00:00" },
+          "researcher_note": "渋谷駅周辺の高額地点として言及されるとされるが、路線価・評価額の金額や経緯そのものの一次確認はPlaces APIの応答外である。"
+        }
+      ]
+    },
+    {
+      "genre": "book",
+      "candidates": [
+        {
+          "cand_id": "book-01",
+          "source_api": "ndl+openbd",
+          "source_id": "9784061163676",
+          "title": "風の歌を聴け",
+          "creator": "村上春樹",
+          "year": 1979,
+          "publisher": "講談社",
+          "meta": {
+            "ndl_search_query": "風の歌を聴け 1979 講談社",
+            "format": "単行本(第22回群像新人文学賞受賞作、初刊本)"
+          },
+          "links": [
+            { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000001420260", "kind": "reference" },
+            { "label": "openBDで見る", "url": "https://api.openbd.jp/v1/get?isbn=9784061163676", "kind": "reference" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-02T13:01:36+00:00" },
+          "researcher_note": "著者の第一作の初刊本として古書市場で高値が話題になるとされるが、相場の具体額や経緯の一次確認はNDL/openBDレスポンスの範囲外。openBDのsummary.coverは空文字のためimage未付与。"
+        },
+        {
+          "cand_id": "book-02",
+          "source_api": "ndl+openbd",
+          "source_id": "9784061813205",
+          "title": "十角館の殺人",
+          "creator": "綾辻,行人,1960-",
+          "year": 1987,
+          "publisher": "講談社(講談社ノベルス)",
+          "meta": {
+            "ndl_search_query": "十角館の殺人 1987",
+            "format": "講談社ノベルス(初版)"
+          },
+          "links": [
+            { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000001877716", "kind": "reference" },
+            { "label": "openBDで見る", "url": "https://api.openbd.jp/v1/get?isbn=9784061813205", "kind": "reference" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-02T13:01:36+00:00" },
+          "researcher_note": "新本格ミステリの起点とされる作とされ初版が古書目録で話題になるとされるが、相場の具体額や経緯の一次確認はNDL/openBDレスポンスの範囲外。openBDのsummary.coverは空文字のためimage未付与。"
+        },
+        {
+          "cand_id": "book-03",
+          "source_api": "ndl+openbd",
+          "source_id": "9784061817982",
+          "title": "姑獲鳥の夏",
+          "creator": "京極,夏彦,1963-",
+          "year": 1994,
+          "publisher": "講談社(講談社ノベルス)",
+          "meta": {
+            "ndl_search_query": "姑獲鳥の夏 1994",
+            "format": "講談社ノベルス(初版)"
+          },
+          "links": [
+            { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000136-I1971712334819750434", "kind": "reference" },
+            { "label": "openBDで見る", "url": "https://api.openbd.jp/v1/get?isbn=9784061817982", "kind": "reference" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-02T13:01:36+00:00" },
+          "researcher_note": "著者の第一作の初版が古書市場で高値で取引されると話題になるとされるが、相場の具体額や経緯の一次確認はNDL/openBDレスポンスの範囲外。openBDのsummary.coverは空文字のためimage未付与。"
+        }
+      ]
+    }
+  ],
+  "ng": [
+    {
+      "hacchu": "book: 古書・稀覯書の市場価格が話題になった実在の書籍から一点。",
+      "reason": "候補は3点確保できたが目標の5点には届かなかった。NDLサーチopensearchがHTTP 429(レート制限)およびタイムアウトを収集作業中に繰り返し発生させ、追加候補(『ノルウェイの森』『1973年のピンボール』等)の検索を完了できなかった。候補ゼロではなく、収集数が目標に届かなかったAPI障害寄りの制約として報告する。"
+    }
+  ]
+}
