@@ -1,0 +1,335 @@
+{
+  "vol": 115,
+  "genres": [
+    {
+      "genre": "book",
+      "candidates": [
+        {
+          "cand_id": "book-01",
+          "source_api": "ndl+openbd",
+          "source_id": "9784334751364",
+          "title": "変身 掟の前で : 他2編",
+          "creator": "Kafka, Franz / 丘沢静也訳",
+          "year": 2007,
+          "publisher": "光文社",
+          "meta": {
+            "ndl_search_query": "変身 カフカ 新潮",
+            "series": "光文社古典新訳文庫",
+            "ndl_link": "https://ndlsearch.ndl.go.jp/books/R100000002-I000009086756"
+          },
+          "image": { "url": "https://cover.openbd.jp/9784334751364.jpg", "source": "openbd" },
+          "links": [
+            { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000009086756", "kind": "reference" },
+            { "label": "openBDで見る", "url": "https://api.openbd.jp/v1/get?isbn=9784334751364", "kind": "reference" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-03T17:14:41+00:00" },
+          "researcher_note": "著者名カフカが「カフカ的」という作風呼称として本人の筆を離れて流通している例。本作は当該呼称の起点となった一冊。"
+        },
+        {
+          "cand_id": "book-02",
+          "source_api": "ndl+openbd",
+          "source_id": "9784003243817",
+          "title": "変身・断食芸人",
+          "creator": "カフカ / 山下肇訳・山下萬里訳",
+          "year": 2004,
+          "publisher": "岩波書店",
+          "meta": {
+            "ndl_search_query": "変身 カフカ 新潮",
+            "series": "岩波文庫",
+            "ndl_link": "https://ndlsearch.ndl.go.jp/books/R100000136-I1970867909835375159"
+          },
+          "links": [
+            { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000136-I1970867909835375159", "kind": "reference" },
+            { "label": "openBDで見る", "url": "https://api.openbd.jp/v1/get?isbn=9784003243817", "kind": "reference" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-03T17:14:41+00:00" },
+          "researcher_note": "同一発注に対する別版(岩波文庫)。openBDのsummary.coverは空文字のためimage未付与。"
+        },
+        {
+          "cand_id": "book-03",
+          "source_api": "ndl+openbd",
+          "source_id": "9784334754662",
+          "title": "毛皮を着たヴィーナス",
+          "creator": "Sacher-Masoch, Leopold, Ritter von / 許光俊訳",
+          "year": 2022,
+          "publisher": "光文社",
+          "meta": {
+            "ndl_search_query": "毛皮を着たヴィーナス",
+            "series": "光文社古典新訳文庫",
+            "ndl_link": "https://ndlsearch.ndl.go.jp/books/R100000002-I032277408"
+          },
+          "links": [
+            { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I032277408", "kind": "reference" },
+            { "label": "openBDで見る", "url": "https://api.openbd.jp/v1/get?isbn=9784334754662", "kind": "reference" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-03T17:14:41+00:00" },
+          "researcher_note": "著者名ザッヘル=マゾッホが「マゾヒズム」という語そのものの語源として本人の筆を離れて流通している例。openBDのsummary.coverは空文字のためimage未付与。"
+        },
+        {
+          "cand_id": "book-04",
+          "source_api": "ndl+openbd",
+          "source_id": "9784480435590",
+          "title": "アニマル・ファーム",
+          "creator": "石ノ森章太郎 / ジョージ・オーウェル原作",
+          "year": 2018,
+          "publisher": "筑摩書房",
+          "meta": {
+            "ndl_search_query": "1984年 ハヤカワepi文庫 オーウェル",
+            "series": "ちくま文庫",
+            "ndl_link": "https://ndlsearch.ndl.go.jp/books/R100000002-I029306162",
+            "note_from_openbd": "巨匠が挑んだ世界的名作「動物農場」の世界。他に小松左京原作「くだんのはは」、牡丹燈籠に発想を得た「カラーン・コローン」を収録。"
+          },
+          "image": { "url": "https://cover.openbd.jp/9784480435590.jpg", "source": "openbd" },
+          "links": [
+            { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I029306162", "kind": "reference" },
+            { "label": "openBDで見る", "url": "https://api.openbd.jp/v1/get?isbn=9784480435590", "kind": "reference" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-03T17:14:41+00:00" },
+          "researcher_note": "著者名オーウェルが「オーウェル的」という監視社会批評の呼称として本人の筆を離れて流通している例。本件は石ノ森章太郎による漫画化版で、原著そのものではない点に留意。"
+        },
+        {
+          "cand_id": "book-05",
+          "source_api": "ndl+openbd",
+          "source_id": "9784003400319",
+          "title": "君主論",
+          "creator": "Machiavelli, Niccolò / 河島英昭訳",
+          "year": 1998,
+          "publisher": "岩波書店",
+          "meta": {
+            "ndl_search_query": "君主論 マキアヴェッリ 岩波文庫",
+            "series": "岩波文庫",
+            "ndl_link": "https://ndlsearch.ndl.go.jp/books/R100000002-I000002695283"
+          },
+          "links": [
+            { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000002695283", "kind": "reference" },
+            { "label": "openBDで見る", "url": "https://api.openbd.jp/v1/get?isbn=9784003400319", "kind": "reference" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-03T17:14:41+00:00" },
+          "researcher_note": "著者名マキアヴェッリが「マキャヴェリズム」という権謀術数を指す語として本人の筆を離れて流通している例。openBDのsummary.coverは空文字のためimage未付与。"
+        }
+      ]
+    },
+    {
+      "genre": "photo",
+      "candidates": [
+        {
+          "cand_id": "photo-01",
+          "source_api": "ndl+openbd",
+          "source_id": "9784990828615",
+          "title": "Monuments",
+          "creator": "新井卓",
+          "year": 2015,
+          "publisher": "フォト・ギャラリー・インターナショナル",
+          "meta": {
+            "ndl_search_query": "新井卓 写真集",
+            "ndl_link": "https://ndlsearch.ndl.go.jp/books/R100000136-I1971993809677944357"
+          },
+          "links": [
+            { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000136-I1971993809677944357", "kind": "reference" },
+            { "label": "openBDで見る", "url": "https://api.openbd.jp/v1/get?isbn=9784990828615", "kind": "reference" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-03T17:14:41+00:00" },
+          "researcher_note": "ダゲール考案の印画法「ダゲレオタイプ」が技法の通称として本人の手を離れて流通している例。新井卓はこの技法のみで撮る現代写真家。openBDのsummary.coverは空文字のためimage未付与。"
+        },
+        {
+          "cand_id": "photo-02",
+          "source_api": "ndl+openbd",
+          "source_id": "9784336063816",
+          "title": "カメラとにっぽん : 写真家と機材の180年史",
+          "creator": "日本カメラ博物館",
+          "year": 2019,
+          "publisher": "国書刊行会",
+          "meta": {
+            "ndl_search_query": "ダゲレオタイプ 写真史",
+            "ndl_link": "https://ndlsearch.ndl.go.jp/books/R100000002-I030014930"
+          },
+          "links": [
+            { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I030014930", "kind": "reference" },
+            { "label": "openBDで見る", "url": "https://api.openbd.jp/v1/get?isbn=9784336063816", "kind": "reference" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-03T17:14:41+00:00" },
+          "researcher_note": "カメラ・写真技術の180年史を扱う概説書。ダゲレオタイプ等の呼称の記載有無は本文確認が必要。openBDのsummary.coverは空文字のためimage未付与。"
+        },
+        {
+          "cand_id": "photo-03",
+          "source_api": "ndl+openbd",
+          "source_id": "9784295005728",
+          "title": "写真を紡ぐキーワード123 : 写真史から学ぶ撮影表現",
+          "creator": "大和田良",
+          "year": 2019,
+          "publisher": "インプレス",
+          "meta": {
+            "ndl_search_query": "カロタイプ タルボット",
+            "ndl_link": "https://ndlsearch.ndl.go.jp/books/R100000002-I029476265"
+          },
+          "links": [
+            { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I029476265", "kind": "reference" },
+            { "label": "openBDで見る", "url": "https://api.openbd.jp/v1/get?isbn=9784295005728", "kind": "reference" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-03T17:14:41+00:00" },
+          "researcher_note": "写真史の用語123項目を解説する書。ダゲレオタイプ・カロタイプ等、発明者名が技法の通称となった語の項目収録有無は本文確認が必要。openBDのsummary.coverは空文字のためimage未付与。"
+        }
+      ]
+    },
+    {
+      "genre": "restaurant",
+      "candidates": [
+        {
+          "cand_id": "rest-01",
+          "source_api": "google_places",
+          "source_id": "ChIJH1Vbe_2LGGART_aiKhZ4tYY",
+          "title": "maruzencafé",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "places_query": "丸善 日本橋 カフェ",
+            "address": "日本、〒103-0027 東京都中央区日本橋２丁目３−１０ 日本橋丸善東急ビル 3階",
+            "primary_type": "カフェ・喫茶"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfJmK1KbHj-6kCRpkKZrRwz5RjxiV-beOopL1JP3fhj9xyxW9h96MGLhgrIl2M_K_JRRIZGHWsxRBEbg0UTWVKQJr6RL1iW6tuds29uAeUQaXwo_mR_iX0oZUruVPyXUyBfo1Y=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "MARUZEN Café 日本橋店", "uri": "https://maps.google.com/maps/contrib/117313232556497644279" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=9706796608466908751&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-03T17:14:41+00:00" },
+          "researcher_note": "丸善創業者早矢仕有的の名を冠した洋食『早矢仕ライス』を提供するとされる丸善日本橋店内のカフェ。当該品書きの実在と由来の一次確認はPlacesレスポンス外のため、校閲での事実確認が必要。"
+        },
+        {
+          "cand_id": "rest-02",
+          "source_api": "google_places",
+          "source_id": "ChIJ6XOFENqMGGARv7s0IEbg3w8",
+          "title": "新宿中村屋【本店】Bonna",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "places_query": "新宿中村屋 レストラン",
+            "address": "日本、〒160-0022 東京都新宿区新宿３丁目２６−１３",
+            "primary_type": "テイクアウト"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcp-rXqGsna0MpJ_CfFMM0BouyC9EUFza53CIgdYT9VAZHqsDG5QcEKpwH0eJ08WDe2BIacI3FbHth0xgJWPK6z8zpG_JSgAAFHdn_O4Dq_SIJZgqg7dLi_mC8Q7g2XzqsKECJR=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "新宿中村屋【本店】Bonna（ボンナ）", "uri": "https://maps.google.com/maps/contrib/102926345200528713979" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=1143879422168054719&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-03T17:14:41+00:00" },
+          "researcher_note": "創業者相馬愛蔵・黒光夫妻と常連インド独立運動家ラス・ビハリ・ボースに由来するとされる『インドカリー』の店。品書き名そのものに人名が残る形か否かは一次確認が必要。"
+        },
+        {
+          "cand_id": "rest-03",
+          "source_api": "google_places",
+          "source_id": "ChIJTYnOCaCOGGARjM8rCZP-tsA",
+          "title": "ぽん多本家",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "places_query": "ぽん多本家 上野",
+            "address": "日本、〒110-0005 東京都台東区上野３丁目２３−３",
+            "primary_type": "和食店"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfUGAiSG14jGjrAS808WfpjZFM9AUP0XOKKs7mciLDHjKxse6euANSLOYzHoOH0-C_cIeZD6Ng4qoXOOiiVtE7jOSOwB6eUQLM3cz-xqBPQ0jpyJwA7QPVRFE9i6Jxpj7t5bDvoHoBnvFro=s4800-w900",
+            "source": "google-places",
+            "attributions": [ { "name": "ぽん多本家", "uri": "https://maps.google.com/maps/contrib/108255276068759673491" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=13886566408511016844&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-03T17:14:41+00:00" },
+          "researcher_note": "明治創業の洋食店。品書きに創業者・常連名が残るかの一次確認はPlacesレスポンス外のため、発注との距離感は編集部での判断が必要。"
+        },
+        {
+          "cand_id": "rest-04",
+          "source_api": "google_places",
+          "source_id": "ChIJsUhGQWvnAGAR0R_XRzz1EQU",
+          "title": "自由軒 難波本店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "places_query": "自由軒 難波本店",
+            "address": "日本、〒542-0076 大阪府大阪市中央区難波３丁目１−３４",
+            "primary_type": "和食店"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdxANiVTdX7-qKvGFq9z3qB-a0qVnJv_rS1iTSby4ECXh-jRaDiqS0BaANHBIjdSQrZibWYhGOXzDKIutYO1sbec7c4YHXSTGSPx95rIUm0TlOKz1Fa77KFyFMOI9J-QUIfoYiwffxxQjc=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "wai kit cheng", "uri": "https://maps.google.com/maps/contrib/104224556256290311817" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=365342684045844433&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-03T17:14:41+00:00" },
+          "researcher_note": "作家織田作之助が『夫婦善哉』で紹介したとされる名物カレーの店。品書き名そのものに人名が残る形か否かは一次確認が必要。"
+        },
+        {
+          "cand_id": "rest-05",
+          "source_api": "google_places",
+          "source_id": "ChIJiXTqi1WJGGARbWyueXt08T0",
+          "title": "三代目たいめいけん",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "places_query": "たいめいけん 日本橋",
+            "address": "日本、〒103-0022 東京都中央区日本橋室町１丁目８−６",
+            "primary_type": "和食店"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe3TtzuS7XEchDEMboyXPnZgxx4ets3PUlB5T36MCHDwZUOVM1aXa_kAxbwmAOxe6Bjyma6U02ECojDrHJx6Q7oKCVnf7clgxH_JMS3MIxgPdS3V-Ft9yuqr2XGYY_ip5I5LgS7KxkPeeY=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "Rarmen Kuudus", "uri": "https://maps.google.com/maps/contrib/105232478334859760832" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=4463476779372145773&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-03T17:14:41+00:00" },
+          "researcher_note": "映画をきっかけに生まれたとされるオムライス『タンポポオムライス』の店。品書き名が人名由来か否かは一次確認が必要。"
+        },
+        {
+          "cand_id": "rest-06",
+          "source_api": "google_places",
+          "source_id": "ChIJoVC4i-iLGGAR9mJULMWzaxM",
+          "title": "資生堂パーラー 銀座本店レストラン",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "places_query": "資生堂パーラー 銀座本店",
+            "address": "日本、〒104-0061 東京都中央区銀座８丁目８−３ 資生堂銀座ビル 4・5F",
+            "primary_type": "和食店"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfOdxzLvQI8ZSEq4Q4FZLXZ3oYS5sBByNXpRhhL66PBfDLt941fXW4VGjpRSk7_a0FNYLlfcvRXQRofOuMfGNzhpmkdW73IMiEy3QPmQoFmJs1oWXEXogRkPb7ixE9h6PFrsdWOvA=s4800-w720",
+            "source": "google-places",
+            "attributions": [ { "name": "資生堂パーラー 銀座本店レストラン", "uri": "https://maps.google.com/maps/contrib/101681581484608201977" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=1399409768662328054&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-03T17:14:41+00:00" },
+          "researcher_note": "創業者福原有信の名を冠した洋菓子・品書きの有無は一次確認が必要。発注との距離感は中程度。"
+        },
+        {
+          "cand_id": "rest-07",
+          "source_api": "google_places",
+          "source_id": "ChIJeVmHfeiLGGAREDpdfq7xVdo",
+          "title": "カフェーパウリスタ",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "places_query": "カフェ パウリスタ 銀座",
+            "address": "日本、〒104-0061 東京都中央区銀座８丁目９−１６ 長崎センタービル 1F・2F",
+            "primary_type": "コーヒーショップ・喫茶店"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcSnspct-2q4V5ol6MRlm1mhkWVOHZpItiwTEBe22wtdawlRDOFg3r1bdF6hor74wrdjV0cUR_oRtLQ4CQaIP4RY5NrNS590P9TZQz5LTizFzmP8QQFf5wt4cjP5Y3aGMJ08EvSCw=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "カフェーパウリスタ", "uri": "https://maps.google.com/maps/contrib/102106403492273137190" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=15732746605035338256&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-03T17:14:41+00:00" },
+          "researcher_note": "創業者水野龍に由来する『パウリスタ』の名を店名に残す1911年創業の喫茶店。品書き単位の銘柄名として残るかは一次確認が必要。"
+        }
+      ]
+    }
+  ],
+  "ng": []
+}
