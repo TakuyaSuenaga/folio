@@ -1,0 +1,101 @@
+{
+  "issue": {
+    "vol": 116,
+    "date": "2026-12-05",
+    "title": "水増し",
+    "lead": "水増しという作為は一度では露見しない。福岡県議会の海外活動費は四年にわたり、同じ上乗せを静かに重ねて実体から逸脱した。盛られた土、誇張された頁数、水の加減を競う酒場の技——数量に手を加える行為を芸と偽りに分けるのは、量の大小ではなく、その繰り返しを誰が知っているかである。"
+  },
+  "items": [
+    {
+      "genre": "architecture",
+      "cand_id": "arc-01",
+      "sentei_riyu": "伊豆山は、造成に伴う盛土が許可量を超えて長年積み増され、二〇二一年の土石流で露見した実在の地区であり、発注が求める「量が時間をかけて実体を超える過程が分かる建築・土地」に直接合致する一点である。並置上の役割としては、本号の最初の項として「隠れたまま積み重なる水増し」の原型を提示し、後続の二項が対比的に展開していくための基準点となる。",
+      "title": "伊豆山",
+      "creator": "",
+      "year": null,
+      "publisher": "",
+      "meta": {
+        "address": "日本、〒413-0002 静岡県熱海市伊豆山",
+        "primary_type": "",
+        "places_search_query": "熱海市 伊豆山"
+      },
+      "essay": "伊豆山は熱海の市街から相模湾を望む急斜面に連なる地区である。逢初川の源流に近い谷筋には住宅地の造成に伴う盛土が長い年月をかけて積み上げられ、届出の許可量を超えて増え続けた末、二〇二一年七月に土石流となって麓まで崩れ落ちた。盛られた土自体は見えない構造物であり、斜面の下に沈んで日常の風景に紛れていた。露見したのは嵩が限度を超えたという一度の線ではなく、同じ上乗せが数年にわたり重ねられたという時間の構造そのものである。斜面地の宅地化は量を水面下に溜め込む地形を都市に組み込み、逢初川という小さな水系がその量を麓へ運ぶ通路になった。伊豆山という地名が今は災害地として読まれるのは、土木が量を隠す側にも暴く側にも使われることを示している。",
+      "image": {
+        "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf9MjbxiwMiSO2eOkJoxiMwtsG2dDpUsbp_W-Ss5QZVkLw_yNGfctSvoolJNVRqSodZvr2qa06NxsskCUhCCP21jq59_tGRWGf8t_R6Rh4AeF7yUcFnqZFXAR48DTVEGPbadxlk=s4800-w1200",
+        "source": "google-places",
+        "attributions": [
+          {
+            "name": "S chumy",
+            "uri": "https://maps.google.com/maps/contrib/112352724791250373876"
+          }
+        ]
+      },
+      "links": [
+        {
+          "label": "Googleマップで見る",
+          "url": "https://maps.google.com/?cid=2882189033415934511&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+          "sponsored": false
+        }
+      ]
+    },
+    {
+      "genre": "restaurant",
+      "cand_id": "rest-01",
+      "sentei_riyu": "水割りという「水を加える」技術を隠さず公言するバーであり、発注が明示する「水増しの対極にある芸」という条件に最も応える一点である。並置上の役割としては、架構編で示した「隠れた水増し」との対称として「公開された水の加減」を提示し、本号全体の論点である隠匿か公開かという軸を一度反転させる蝶番となる。",
+      "title": "STAR BAR GINZA",
+      "creator": "",
+      "year": null,
+      "publisher": "",
+      "meta": {
+        "address": "日本、〒104-0061 東京都中央区銀座１丁目５−１３ MODERNS GINZA B1F",
+        "primary_type": "バー",
+        "places_search_query": "水割り バー 銀座"
+      },
+      "essay": "銀座の地下に構えるこの店は、水割りの加減を看板の技とすることで知られるとされるバーである。酒に水を加える行為は、それ自体は量を増やす所作でありながら、この店では隠されるどころか客の前で示される行為として扱われている。水増しという逸脱が露見を恐れて同じ上乗せをどこまでも隠し続ける技術であるのに対し、この店の水割りは同じ加減を幾晩も重ねて客の前に差し出す技術である。加えられる水の量も比率も、覆い隠すべき対象ではなく、むしろ客が確かめにくる店の評価そのものを支えている。地下という閉じた空間でありながら、ここで行われているのは量を覆い隠す所作の正反対である。量を操作する行為が隠匿ではなく公開によって芸になるという逆転が、銀座の地下に構えられた小さな一杯のうちに成立している。",
+      "image": {
+        "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLewRSl-u-iTobaTtFyK1nad9ce6zmCSsUk3m9K4W21ln5kImZIzYuHaoAR4BCDuPBoc8e12qiB6yRmd38T-7slJ0ST6KVQ8N0xYL4nZo2AhM2-uFzXxLqs_-VcEqs-qqC9cQ9rDVw-GbqY=s4800-w1200",
+        "source": "google-places",
+        "attributions": [
+          {
+            "name": "HOON KIM",
+            "uri": "https://maps.google.com/maps/contrib/117173944220725580464"
+          }
+        ]
+      },
+      "links": [
+        {
+          "label": "Googleマップで見る",
+          "url": "https://maps.google.com/?cid=15093207036072267187&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+          "sponsored": false
+        }
+      ]
+    },
+    {
+      "genre": "book",
+      "cand_id": "book-02",
+      "sentei_riyu": "押し紙は実売数を超える部数が日々の配達によって積み増される構造を描いた実在書籍であり、発注の「数量・実体を誇張・偽装した史実を扱う一冊」に合致する。並置上の役割としては、架構編の「地形に積む」、酒場編の「一杯に加える」に続き、「制度として毎日繰り返す」水増しの第三の相を示し、本号の結びとして反復という主題を一冊の書物の次元で再確認する。",
+      "title": "押し紙 : 新聞配達がつきとめた業界の闇",
+      "creator": "森下琉",
+      "year": 2003,
+      "publisher": "同時代社",
+      "meta": {
+        "ndl_search_query": "押し紙",
+        "ndl_link": "https://ndlsearch.ndl.go.jp/books/R100000002-I000007365301"
+      },
+      "essay": "『押し紙』は新聞配達の現場から業界の内側を見た一冊である。新聞社が販売店に卸す部数は実売数ではなく本社が定めた数字によって決められ、売れ残った紙束は配達される前から店の倉庫に積まれていく。押し込まれた部数は広告料の算定基準である発行部数を支え、実体より大きな数字を業界の外に向けて示す役割を担う。著者は新聞配達の現場から、水増しが一度の偽装ではなく毎朝の配達という反復によって維持される仕組みであることを描く。頁数を膨らませる水増し本が一冊の中で量を盛るのに対し、押し紙は同じ上乗せを日々の配達という時間の中で繰り返すことで、業界全体の規模そのものを嵩上げする。量を偽る行為は一冊の本の中にではなく、日々の配達という慣習の中に制度化されていた。",
+      "links": [
+        {
+          "label": "NDLサーチで見る",
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000007365301",
+          "sponsored": false
+        },
+        {
+          "label": "openBDで見る",
+          "url": "https://api.openbd.jp/v1/get?isbn=4886835112",
+          "sponsored": false
+        }
+      ]
+    }
+  ],
+  "decorated_at": "2026-12-05"
+}

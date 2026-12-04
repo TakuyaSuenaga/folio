@@ -1,0 +1,322 @@
+{
+  "vol": 116,
+  "genres": [
+    {
+      "genre": "architecture",
+      "candidates": [
+        {
+          "cand_id": "arc-01",
+          "source_api": "google_places",
+          "source_id": "ChIJfchO-c-9GWARL4JIyKeX_yc",
+          "title": "伊豆山",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒413-0002 静岡県熱海市伊豆山",
+            "primary_type": "",
+            "places_search_query": "熱海市 伊豆山"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf9MjbxiwMiSO2eOkJoxiMwtsG2dDpUsbp_W-Ss5QZVkLw_yNGfctSvoolJNVRqSodZvr2qa06NxsskCUhCCP21jq59_tGRWGf8t_R6Rh4AeF7yUcFnqZFXAR48DTVEGPbadxlk=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "S chumy", "uri": "https://maps.google.com/maps/contrib/112352724791250373876" }
+            ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=2882189033415934511&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-04T22:26:37+00:00" },
+          "researcher_note": "2021年に盛土崩落による土石流が発生した地区。Places APIは地名の実在・所在地のみ確認、許可量を超えた盛土の経緯は別途一次確認が必要。"
+        },
+        {
+          "cand_id": "arc-02",
+          "source_api": "google_places",
+          "source_id": "ChIJz1nCTgm-GWARiyj08E7CHaE",
+          "title": "初川",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、静岡県 初川",
+            "primary_type": "河川",
+            "places_search_query": "逢初川 熱海"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdSUU312rL3vIkv77HbMAN60COuONaA76b06uyE_Y_rr9e9tofwv7eww9YiQzLcp5W65KFsCoN6k95awfCC3OMEga10dV9JqbuKyJQqxfTYv5BJSbqPLlj2Ddwih6siTWj6-uN5=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "塩入澄子", "uri": "https://maps.google.com/maps/contrib/100357899485458434119" }
+            ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=11609649058736777355&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-04T22:26:37+00:00" },
+          "researcher_note": "逢初川(初川)。2021年の熱海土石流で崩落した盛土の直下を流れる川。Places APIは河川名の実在のみ確認、盛土の規制超過量は別途一次確認が必要。"
+        },
+        {
+          "cand_id": "arc-03",
+          "source_api": "google_places",
+          "source_id": "ChIJjXMUr8DzUzURyIOYNMRZKpM",
+          "title": "豊島のこころ資料館",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒761-4661 香川県小豆郡土庄町豊島家浦３１５８−１",
+            "primary_type": "",
+            "places_search_query": "豊島 心の資料館"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeZqVGWYpL2X8llx96RcZkjlbGKaAcsnRM_90VdOYhplen_uGiAHpEITlzjMD5Z9XW6H2o3FEweSQwW7nXSZbkkOUlhvnF8kMBXL1u-k0-dTiQkld5hn0qH24yTgJ7ZDXt2l_NX_ZOi6-Pd=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "Dp Meteo", "uri": "https://maps.google.com/maps/contrib/103595500359141666173" }
+            ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=10604386971828126664&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-04T22:26:37+00:00" },
+          "researcher_note": "家電リサイクル名目で持ち込まれた産業廃棄物が許可量を超えて長年積み増され、国内最大規模の不法投棄事件として露見した豊島(香川県)の経緯を伝える資料館。Places APIは施設の実在・所在地のみ確認。"
+        },
+        {
+          "cand_id": "arc-04",
+          "source_api": "ndl",
+          "source_id": "034200425",
+          "title": "熱海市伊豆山地区土砂災害の盛土と土石流堆積物に含まれる軟質泥岩礫",
+          "creator": "北村晃寿",
+          "year": null,
+          "publisher": "日本第四紀学会",
+          "meta": {
+            "ndl_search_query": "熱海 盛土",
+            "series": "第四紀研究",
+            "ndl_link": "https://ndlsearch.ndl.go.jp/books/R000000004-I034200425"
+          },
+          "links": [
+            { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R000000004-I034200425", "kind": "reference" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-04T22:26:37+00:00" },
+          "researcher_note": "熱海市伊豆山地区の盛土崩落現場を地質学的に分析した学術記事。NDLサーチ上の実在記録。"
+        },
+        {
+          "cand_id": "arc-05",
+          "source_api": "ndl",
+          "source_id": "032045409",
+          "title": "熱海市の逢初川土石流災害の地形・地質的背景",
+          "creator": "木村克己",
+          "year": null,
+          "publisher": "深田地質研究所",
+          "meta": {
+            "ndl_search_query": "熱海 盛土",
+            "series": "深田地質研究所年報",
+            "ndl_link": "https://ndlsearch.ndl.go.jp/books/R000000004-I032045409"
+          },
+          "links": [
+            { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R000000004-I032045409", "kind": "reference" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-04T22:26:37+00:00" },
+          "researcher_note": "逢初川土石流災害の地形・地質的背景を論じた学術記事。NDLサーチ上の実在記録。"
+        },
+        {
+          "cand_id": "arc-06",
+          "source_api": "ndl",
+          "source_id": "4079781",
+          "title": "香川県はゴミにふたをするのか--豊島産廃事件",
+          "creator": "中地重晴",
+          "year": null,
+          "publisher": "金曜日",
+          "meta": {
+            "ndl_search_query": "香川県 豊島 産廃",
+            "series": "金曜日 43号",
+            "ndl_link": "https://ndlsearch.ndl.go.jp/books/R000000004-I4079781"
+          },
+          "links": [
+            { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R000000004-I4079781", "kind": "reference" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-04T22:26:37+00:00" },
+          "researcher_note": "豊島産廃事件を報じた記事。許可量を超える産廃の積み増しが続いた経緯を扱う。NDLサーチ上の実在記録。"
+        }
+      ]
+    },
+    {
+      "genre": "restaurant",
+      "candidates": [
+        {
+          "cand_id": "rest-01",
+          "source_api": "google_places",
+          "source_id": "ChIJTxtUYuSLGGARs42DAtXXddE",
+          "title": "STAR BAR GINZA",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒104-0061 東京都中央区銀座１丁目５−１３ MODERNS GINZA B1F",
+            "primary_type": "バー",
+            "places_search_query": "水割り バー 銀座"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLewRSl-u-iTobaTtFyK1nad9ce6zmCSsUk3m9K4W21ln5kImZIzYuHaoAR4BCDuPBoc8e12qiB6yRmd38T-7slJ0ST6KVQ8N0xYL4nZo2AhM2-uFzXxLqs_-VcEqs-qqC9cQ9rDVw-GbqY=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "HOON KIM", "uri": "https://maps.google.com/maps/contrib/117173944220725580464" }
+            ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=15093207036072267187&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-04T22:27:07+00:00" },
+          "researcher_note": "水割りの作り方を看板の技とすることで知られるとされる銀座のバー。当該評の一次確認はPlaces応答外のため別途確認が必要。"
+        },
+        {
+          "cand_id": "rest-02",
+          "source_api": "google_places",
+          "source_id": "ChIJ1WzWeC-LGGARKltXcP7uLqg",
+          "title": "つじ田 銀座店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒104-0061 東京都中央区銀座３丁目８−１２ 銀座ヤマトビル １Ｆ",
+            "primary_type": "ラーメン屋",
+            "places_search_query": "だし割り つけ麺"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe4mRRl6ctObnnRP4k60aQr8mB3H0TYmJeAec1NLsi4Pgyjn3R_o3wZ32zH8-f8G2xW3VqkaSIlQcHNDmZRXuZxuTxb9ib-8C5MZn_tKBNrb2h_OupAvaUdJ2oGzhSKt8KVbioG=s4800-w816",
+            "source": "google-places",
+            "attributions": [
+              { "name": "つじ田 銀座店", "uri": "https://maps.google.com/maps/contrib/105441241569728019879" }
+            ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=12118886423874460458&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-04T22:27:07+00:00" },
+          "researcher_note": "食後に濃厚なつけ汁を割る『スープ割り』の提供で知られるとされるつけ麺店。当該評の一次確認はPlaces応答外のため別途確認が必要。"
+        },
+        {
+          "cand_id": "rest-03",
+          "source_api": "google_places",
+          "source_id": "ChIJtxODuv6LGGARnELlksWTmZo",
+          "title": "六厘舎 東京ラーメンストリート店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒100-0005 東京都千代田区丸の内１丁目９−１ 東京駅一番街 B1F 東京ラーメンストリート 内",
+            "primary_type": "ラーメン屋",
+            "places_search_query": "六厘舎 スープ割り"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcfkYKmO-dGx5r2Su3D00kIjSXIz8yS1FQytVbnOz54uZGSeuuUFsyBcclCX2nJ2PaGlQdRd9h5a1agt65Vv_FsCa7kWLFXNGOQWyTq2JL6ZhY-ewaJ7Edsy5VwT8i7RAJBMLuVV82mBkM=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "손호성", "uri": "https://maps.google.com/maps/contrib/110930112049965144196" }
+            ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=11140097630059971228&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-04T22:27:07+00:00" },
+          "researcher_note": "スープ割りの提供で知られるとされるつけ麺店。当該評の一次確認はPlaces応答外のため別途確認が必要。"
+        },
+        {
+          "cand_id": "rest-04",
+          "source_api": "google_places",
+          "source_id": "ChIJiwRYJLGLGGARiDPoFWxbtq0",
+          "title": "三田製麺所 三田本店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒108-0014 東京都港区芝５丁目２２−８ アトラス田町ビル",
+            "primary_type": "ラーメン屋",
+            "places_search_query": "三田製麺所"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeYC2Y_ix__D-x-iTN62f-ADE0ZL3nHtWStUeE8goBu5Eyd_JNMU3UvHCKO5eLhqeYPoTUK140v3VoP2WpBY-ypyIQKEFNl-jQ2aR-Qc-8Gc2xh-Dk7Di8FiB3LNZ0Z8XcScxBJ=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "三田製麺所 三田本店", "uri": "https://maps.google.com/maps/contrib/113640059082523164568" }
+            ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=12517292734105006984&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-04T22:27:07+00:00" },
+          "researcher_note": "濃厚なつけ汁を出汁で割るスープ割りが看板の一つとされるつけ麺店の本店。当該評の一次確認はPlaces応答外のため別途確認が必要。"
+        }
+      ]
+    },
+    {
+      "genre": "book",
+      "candidates": [
+        {
+          "cand_id": "book-01",
+          "source_api": "ndl+openbd",
+          "source_id": "4043755015",
+          "title": "青い蜃気楼 : 小説エンロン",
+          "creator": "黒木亮",
+          "year": 2004,
+          "publisher": "角川書店",
+          "meta": {
+            "ndl_search_query": "粉飾決算",
+            "ndl_link": "https://ndlsearch.ndl.go.jp/books/R100000002-I000007474885"
+          },
+          "links": [
+            { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000007474885", "kind": "reference" },
+            { "label": "openBDで見る", "url": "https://api.openbd.jp/v1/get?isbn=4043755015", "kind": "reference" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-04T22:27:07+00:00" },
+          "researcher_note": "米エンロン社の粉飾決算事件を題材にした小説。数量・実体を誇張した史実を扱う。openBDのsummary.coverは空文字のためimage未付与。"
+        },
+        {
+          "cand_id": "book-02",
+          "source_api": "ndl+openbd",
+          "source_id": "4886835112",
+          "title": "押し紙 : 新聞配達がつきとめた業界の闇",
+          "creator": "森下琉",
+          "year": 2003,
+          "publisher": "同時代社",
+          "meta": {
+            "ndl_search_query": "押し紙",
+            "ndl_link": "https://ndlsearch.ndl.go.jp/books/R100000002-I000007365301"
+          },
+          "links": [
+            { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000007365301", "kind": "reference" },
+            { "label": "openBDで見る", "url": "https://api.openbd.jp/v1/get?isbn=4886835112", "kind": "reference" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-04T22:27:07+00:00" },
+          "researcher_note": "新聞販売店に実売数を超える部数を押し込む『押し紙』問題を扱う一冊。openBDのsummary.coverは空文字のためimage未付与。"
+        },
+        {
+          "cand_id": "book-03",
+          "source_api": "ndl+openbd",
+          "source_id": "4537254068",
+          "title": "アメリカに食い尽くされる日本 : 小泉政治の粉飾決算を暴く",
+          "creator": "森田実 / 副島隆彦",
+          "year": 2006,
+          "publisher": "日本文芸社",
+          "meta": {
+            "ndl_search_query": "粉飾決算",
+            "ndl_link": "https://ndlsearch.ndl.go.jp/books/R100000002-I000008245023"
+          },
+          "links": [
+            { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000008245023", "kind": "reference" },
+            { "label": "openBDで見る", "url": "https://api.openbd.jp/v1/get?isbn=4537254068", "kind": "reference" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-04T22:27:07+00:00" },
+          "researcher_note": "小泉政権期の経済政策を『粉飾決算』という語で評した一冊。数量の誇張という主題との距離はエディターの選定判断に委ねる。openBDのsummary.coverは空文字のためimage未付与。"
+        }
+      ]
+    }
+  ],
+  "ng": [
+    {
+      "hacchu": "book: 頁数や版を実体以上に見せる水増し本、あるいは数量・実体を誇張・偽装した史実を扱う実在書籍",
+      "reason": "NDL opensearchがレートリミット(HTTP 429)・タイムアウトを繰り返したため、確認できたのは3件まで。『大本営発表』の戦果誇張を主題とした単行本(ISBN付き)は検索範囲内で見つからなかった。"
+    }
+  ]
+}
