@@ -1,0 +1,104 @@
+{
+  "issue": {
+    "vol": 117,
+    "date": "2026-12-06",
+    "title": "試着",
+    "lead": "本番に先立って一度だけ身にまとう仮の姿がある。えんび服の試着、本番を待たずに公開された稽古の記録、正式な刷りの前に残された校正の紙葉——仮のものはやがて処分されるはずなのに、ときおり本物以上の情報を携えて生き残る。小雪の候、まだ本物になっていないものたちを読む号である。"
+  },
+  "items": [
+    {
+      "genre": "music",
+      "cand_id": "mus-01",
+      "sentei_riyu": "発注は「ゲネプロ・通し稽古そのものが正式な録音作品として発表されている実例」を求めている。mus-01『Birth of a Performance』は標題自体がリハーサルと本番を掲げ、コピーライト表記(℗2007 Naxos Classical Archives)により正式な商業リリースであることが確認できる。同一曲目の別録音(mus-02)は年代表記の根拠が薄く、mus-03〜06は稽古音源を収めてはいるが標題が稽古そのものを正式な発表作品として打ち出す構成ではない。発注の核である「稽古=発表作品」という転倒を最も明確に体現するのはmus-01と判断した。並置上は、本号order1として「仮の形がそのまま正式な発表物になる」という最も直接的な事例を示し、以降の書物・飲食店における仮と本番の境を読む基準点を作る役割を担う。",
+      "title": "Birth of a Performance - Rehearsal and Performance of Mozart's Linz Symphony (Bruno Walter)",
+      "creator": "ブルーノ・ワルター & コロンビア交響楽団",
+      "year": 2007,
+      "publisher": "",
+      "meta": {
+        "itunes_search_query": "Bruno Walter rehearsal",
+        "trackCount": 8,
+        "copyright": "℗ 2007 Naxos Classical Archives",
+        "primaryGenreName": "クラシック"
+      },
+      "essay": "指揮者ブルーノ・ワルターとコロンビア交響楽団による『Birth of a Performance』は、題名そのものが「リハーサルと本番」を掲げる一枚である。モーツァルト交響曲第三十六番『リンツ』の仕上げに至る過程を、演奏そのものと並べて収める構成になっている。そこに流れるのは本番の緊張ではなく、誤りが許容される時間の質である。聴く側に求められるのも、演奏を追う耳ではなく、一つの判断がどこで下されたかを追う耳であり、楽譜を手元に置いて初めて像が結ばれる聴取になる。指揮者のリハーサルを独立した音源として残す試みは、録音史の中でたびたび現れてきた形式でもある。本番という一点に向けて重ねられた無数の仮の形が、ここでは録音物として独立に残された。",
+      "image": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/b2/d2/24/mzi.cfsuloms.jpg/600x600bb.jpg",
+        "source": "itunes"
+      },
+      "links": [
+        {
+          "label": "Apple Musicで見る",
+          "url": "https://music.apple.com/jp/album/birth-of-a-performance-rehearsal-and/458266793?uo=4",
+          "sponsored": false
+        }
+      ]
+    },
+    {
+      "genre": "book",
+      "cand_id": "book-02",
+      "sentei_riyu": "発注は「校正刷り・ゲラ・草稿がそのまま書物として刊行された実例」を求めている。book-01『明暗』は新聞連載が死によって中断したのち単行本化された経緯だが、連載自体は校正を経た新聞紙面であり草稿そのものとは言い切れない。book-02『失踪者』は著者の死後に残された未完の草稿を編集・刊行したと伝えられ、校正を経た連載紙面ではなく草稿段階の素材を起点とする点で、発注が指す「校正前の素材が書物になる」構造にbook-01より近いと判断した。並置上は、musicが稽古を本番の形に昇格させる事例であるのに対し、bookは本番に至れなかった草稿がそのまま最終形として固定される逆方向の事例を示し、本号のthesisが持つ両面——調整の余地と、まだ本物ではないという宣言——を提示する役割を担う。",
+      "title": "失踪者",
+      "creator": "Kafka,Franz,1883-1924 池内,紀,1940-2019 Kafka,Franz,1883-1924 ほか",
+      "year": 2000,
+      "publisher": "白水社",
+      "meta": {
+        "ndl_search_query": "失踪者 カフカ",
+        "ndl_link": "https://ndlsearch.ndl.go.jp/books/R100000002-I000002949438",
+        "series": "カフカ小説全集",
+        "volume": "1",
+        "pubdate": "200011"
+      },
+      "essay": "カフカの『失踪者』は、その成立自体が未完の草稿にとどまった長編である。著者の死後に残された原稿がそのまま編まれ、書物という最終の形を一度も著者自身に見せぬまま刊行された。読み進めるうちに読者が触れているのは完成稿ではなく、作家の手が離れた場所で凝固した草稿の肌理そのものである。全集の一冊として並べられることで、この一巻は単独の作品であることよりも、残された草稿群の中の一つという位置を引き受けている。物語の筋を追うよりも、途中で止まった文の呼吸を数えるような読書になる。終盤に近づくほど文と文の間の距離は広がり、書き継がれるはずだった頁の分だけ余白が延びていく感触が残る。校正という最終工程を経ぬまま世に出た一冊は、未完であることを隠さずに書物の形を保っている。",
+      "links": [
+        {
+          "label": "NDLサーチで見る",
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000002949438",
+          "sponsored": false
+        },
+        {
+          "label": "openBDで見る",
+          "url": "https://api.openbd.jp/v1/get?isbn=9784560047019",
+          "sponsored": false
+        }
+      ]
+    },
+    {
+      "genre": "restaurant",
+      "cand_id": "rest-02",
+      "sentei_riyu": "発注は「正式な開店に先立つ試食会・プレオープンを経て営業を始めたことが確認できる実在の店」を求めている。rest-01は媒体向け試食会、rest-03は抽選招待制のレセプション試食会であり、いずれも関係者限定の仮の披露である。これに対しrest-02は、五月三十一日のディナーのみの先行営業という、限定招待ではなく一般営業として行われたプレオープンであり、発注が求める「営業を始めたこと」に最も厳密に応える。並置上は、music・bookが録音物・書物という固定された媒体における仮の形の残存を扱うのに対し、restaurantは日々更新され消えていく営業という時間的な仮の形を示し、三本全体で仮のものが物として残るか時間として消えるかという対比を結ぶ役割を担う。",
+      "title": "大衆ビストロ コタロー 調布店",
+      "creator": "",
+      "year": null,
+      "publisher": "",
+      "meta": {
+        "address": "日本、〒182-0024 東京都調布市布田１丁目45−６",
+        "primary_type": "洋食レストラン",
+        "places_search_query": "大衆ビストロ コタロー 調布"
+      },
+      "essay": "東京都調布市布田の洋食店、大衆ビストロコタロー調布店は、全面開店に先立ってディナー営業のみの先行営業を選んだ店である。五月三十一日に夜の卓だけを開き、昼の営業を加えて正式な開店を迎えたのは六月五日だったと報じられている。その間の数日、店は厨房も客席も稼働させながら、まだ全体ではない形で街に立っていたことになる。昼の光は入らず、夜の灯りだけが店の輪郭を外から見せていた期間でもある。開店の記録としては六月五日の一日だけが残りやすいが、客を迎えていた時間としては五月三十一日からの数日もすでに営業の内にある。仮の営業が終わって初めて、昼の光の中にも卓が並ぶ店の全貌が現れた。開店という一度の出来事は、実際には夜だけの数日を経てから訪れている。",
+      "image": {
+        "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf9_EgCVrMWafimpQI0q6s26YXYCYN5UQlmh4EDgW0s6Pip8zmygJEMNVjTRLfVUo_nsDza6TzwGFHF6BwkBdTl6lRFn55HrBGku2Pf3eAfJ5nhrI_6OEfAI0P0eTVGq8O0gB8X=s4800-w777",
+        "source": "google-places",
+        "attributions": [
+          {
+            "name": "大衆ビストロ コタロー 調布店",
+            "uri": "https://maps.google.com/maps/contrib/113929527819049485290"
+          }
+        ]
+      },
+      "links": [
+        {
+          "label": "Googleマップで見る",
+          "url": "https://maps.google.com/?cid=9284043530219485946&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+          "sponsored": false
+        },
+        {
+          "label": "ニュース記事(Impress Watch)",
+          "url": "https://gourmet.watch.impress.co.jp/docs/news/1503491.html",
+          "sponsored": false
+        }
+      ]
+    }
+  ],
+  "decorated_at": "2026-12-06"
+}

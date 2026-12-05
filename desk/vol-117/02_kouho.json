@@ -1,0 +1,415 @@
+{
+  "vol": 117,
+  "genres": [
+    {
+      "genre": "music",
+      "candidates": [
+        {
+          "cand_id": "mus-01",
+          "source_api": "itunes",
+          "source_id": "458266793",
+          "title": "Birth of a Performance - Rehearsal and Performance of Mozart's Linz Symphony (Bruno Walter)",
+          "creator": "ブルーノ・ワルター & コロンビア交響楽団",
+          "year": 2007,
+          "publisher": "",
+          "meta": {
+            "itunes_search_query": "Bruno Walter rehearsal",
+            "trackCount": 8,
+            "copyright": "℗ 2007 Naxos Classical Archives",
+            "primaryGenreName": "クラシック"
+          },
+          "image": {
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/b2/d2/24/mzi.cfsuloms.jpg/600x600bb.jpg",
+            "source": "itunes"
+          },
+          "links": [
+            {
+              "label": "Apple Musicで見る",
+              "url": "https://music.apple.com/jp/album/birth-of-a-performance-rehearsal-and/458266793?uo=4",
+              "kind": "stream"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-05T22:00:00+00:00"
+          },
+          "researcher_note": "タイトル自体が『リハーサルと本番』を標題とする、モーツァルト交響曲第36番『リンツ』のリハーサル音源を収めた作品。リハーサルと本番の収録比率や経緯の詳細はiTunesレスポンス外。"
+        },
+        {
+          "cand_id": "mus-02",
+          "source_api": "itunes",
+          "source_id": "1482605728",
+          "title": "Mozart: Symphony No. 36 in C Major, K. 425 \"Linz\" & Rehearsal",
+          "creator": "ブルーノ・ワルター",
+          "year": 1955,
+          "publisher": "",
+          "meta": {
+            "itunes_search_query": "Bruno Walter rehearsal",
+            "trackCount": 8,
+            "copyright": "℗ 1955 Sony Music Entertainment",
+            "primaryGenreName": "クラシック"
+          },
+          "image": {
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/87/f5/01/87f50122-4610-82aa-0969-14a351bb5ee3/886447580905.jpg/600x600bb.jpg",
+            "source": "itunes"
+          },
+          "links": [
+            {
+              "label": "Apple Musicで見る",
+              "url": "https://music.apple.com/jp/album/mozart-symphony-no-36-in-c-major-k-425-linz-rehearsal/1482605728?uo=4",
+              "kind": "stream"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-05T22:00:00+00:00"
+          },
+          "researcher_note": "mus-01と同一曲目(モーツァルト『リンツ』)のリハーサル収録盤の別エディション。1955年録音とクレジットされている。"
+        },
+        {
+          "cand_id": "mus-03",
+          "source_api": "itunes",
+          "source_id": "1727781870",
+          "title": "BRAHMS: PIANO CONCERTO No. 2 (REHEARSAL) - EP",
+          "creator": "アルトゥーロ・トスカニーニ, NBC交響楽団 & ウラディミール・ホロヴィッツ",
+          "year": 1991,
+          "publisher": "",
+          "meta": {
+            "itunes_search_query": "Toscanini rehearsal",
+            "trackCount": 4,
+            "copyright": "℗ 1991 Nar International S.r.l. su licenza di Nikolaos Velissiotis",
+            "primaryGenreName": "クラシック"
+          },
+          "image": {
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/34/19/c9/3419c967-14a5-ec68-670e-4f9f30804bbe/8004429231337.jpg/600x600bb.jpg",
+            "source": "itunes"
+          },
+          "links": [
+            {
+              "label": "Apple Musicで見る",
+              "url": "https://music.apple.com/jp/album/brahms-piano-concerto-no-2-rehearsal-ep/1727781870?uo=4",
+              "kind": "stream"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-05T22:00:00+00:00"
+          },
+          "researcher_note": "タイトルに(REHEARSAL)と明記された、ブラームス:ピアノ協奏曲第2番のリハーサル音源を収めたEP。"
+        },
+        {
+          "cand_id": "mus-04",
+          "source_api": "itunes",
+          "source_id": "1563844937",
+          "title": "Wagner: Die Walküre, WWV 86B (Excerpts in Rehearsal)",
+          "creator": "NBC交響楽団, アルトゥーロ・トスカニーニ, Rose Bampton & セット・スヴァンホルム",
+          "year": 2021,
+          "publisher": "",
+          "meta": {
+            "itunes_search_query": "Toscanini rehearsal",
+            "trackCount": 38,
+            "copyright": "℗ 2021 Archipel",
+            "primaryGenreName": "管弦楽"
+          },
+          "image": {
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e3/c1/d3/e3c1d3cf-ceb3-bb3b-065b-d623e4f2ed3e/4035122406238.png/600x600bb.jpg",
+            "source": "itunes"
+          },
+          "links": [
+            {
+              "label": "Apple Musicで見る",
+              "url": "https://music.apple.com/jp/album/wagner-die-walk%C3%BCre-wwv-86b-excerpts-in-rehearsal/1563844937?uo=4",
+              "kind": "stream"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-05T22:00:00+00:00"
+          },
+          "researcher_note": "タイトルに(Excerpts in Rehearsal)と明記された、ワーグナー『ワルキューレ』抜粋のリハーサル音源を収めた作品。収録数38。"
+        },
+        {
+          "cand_id": "mus-05",
+          "source_api": "itunes",
+          "source_id": "336417785",
+          "title": "Verdi: Ballo In Maschera - Arturo Toscanini In Rehearsal",
+          "creator": "NBC交響楽団 & アルトゥーロ・トスカニーニ",
+          "year": 2009,
+          "publisher": "",
+          "meta": {
+            "itunes_search_query": "Toscanini rehearsal",
+            "trackCount": 1,
+            "copyright": "℗ 2009 Saland Publishing",
+            "primaryGenreName": "スポークンワード"
+          },
+          "image": {
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/4b/25/10/mzi.izjuytda.jpg/600x600bb.jpg",
+            "source": "itunes"
+          },
+          "links": [
+            {
+              "label": "Apple Musicで見る",
+              "url": "https://music.apple.com/jp/album/verdi-ballo-in-maschera-arturo-toscanini-in-rehearsal/336417785?uo=4",
+              "kind": "stream"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-05T22:00:00+00:00"
+          },
+          "researcher_note": "タイトルに(In Rehearsal)と明記された、ヴェルディ『仮面舞踏会』のリハーサル音源。収録数1で、iTunes分類上は「スポークンワード」。"
+        },
+        {
+          "cand_id": "mus-06",
+          "source_api": "itunes",
+          "source_id": "447411605",
+          "title": "Verdi: Falstaff (Rehearsals)",
+          "creator": "Giuseppe Valdengo, ナン・メリマン, フランク・グァレーラ, クロエ・エルモ, アルトゥーロ・トスカニーニ, スタジオ・オーケストラ, ノーマン・スコット, テレサ・シュティッヒ=ランダール & ヘルヴァ・ネッリ",
+          "year": 2011,
+          "publisher": "",
+          "meta": {
+            "itunes_search_query": "Toscanini rehearsal",
+            "trackCount": 5,
+            "copyright": "℗ 2011 Music and Arts Programs of America",
+            "primaryGenreName": "クラシック"
+          },
+          "image": {
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/a8/af/62/mzi.hxudehrn.jpg/600x600bb.jpg",
+            "source": "itunes"
+          },
+          "links": [
+            {
+              "label": "Apple Musicで見る",
+              "url": "https://music.apple.com/jp/album/verdi-falstaff-rehearsals/447411605?uo=4",
+              "kind": "stream"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-05T22:00:00+00:00"
+          },
+          "researcher_note": "タイトルに(Rehearsals)と明記された、ヴェルディ『ファルスタッフ』のリハーサル音源を収めた作品。"
+        }
+      ]
+    },
+    {
+      "genre": "book",
+      "candidates": [
+        {
+          "cand_id": "book-01",
+          "source_api": "ndl+openbd",
+          "source_id": "9784003101148",
+          "title": "明暗",
+          "creator": "夏目,漱石,1867-1916",
+          "year": 1990,
+          "publisher": "岩波書店",
+          "meta": {
+            "ndl_search_query": "明暗 岩波文庫",
+            "ndl_link": "https://ndlsearch.ndl.go.jp/books/R100000002-I000002044172",
+            "series": "岩波文庫",
+            "pubdate": "199004"
+          },
+          "links": [
+            {
+              "label": "NDLサーチで見る",
+              "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000002044172",
+              "kind": "reference"
+            },
+            {
+              "label": "openBDで見る",
+              "url": "https://api.openbd.jp/v1/get?isbn=9784003101148",
+              "kind": "reference"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-05T22:10:00+00:00"
+          },
+          "researcher_note": "新聞連載の途中で著者が死去し未完のまま単行本化されたと伝えられる長編。連載済み分の草稿がそのまま刊行された経緯の一次確認はNDL/openBDレスポンス外。openBDのsummary.coverは空文字のためimage未付与。"
+        },
+        {
+          "cand_id": "book-02",
+          "source_api": "ndl+openbd",
+          "source_id": "9784560047019",
+          "title": "失踪者",
+          "creator": "Kafka,Franz,1883-1924 池内,紀,1940-2019 Kafka,Franz,1883-1924 ほか",
+          "year": 2000,
+          "publisher": "白水社",
+          "meta": {
+            "ndl_search_query": "失踪者 カフカ",
+            "ndl_link": "https://ndlsearch.ndl.go.jp/books/R100000002-I000002949438",
+            "series": "カフカ小説全集",
+            "volume": "1",
+            "pubdate": "200011"
+          },
+          "links": [
+            {
+              "label": "NDLサーチで見る",
+              "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000002949438",
+              "kind": "reference"
+            },
+            {
+              "label": "openBDで見る",
+              "url": "https://api.openbd.jp/v1/get?isbn=9784560047019",
+              "kind": "reference"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-05T22:10:00+00:00"
+          },
+          "researcher_note": "著者の死後、未完のまま残された草稿をもとに編集・刊行されたと伝えられる長編(原題Der Verschollene)の邦訳。編集・刊行経緯の一次確認はNDL/openBDレスポンス外。openBDのsummary.coverは空文字のためimage未付与。"
+        }
+      ]
+    },
+    {
+      "genre": "restaurant",
+      "candidates": [
+        {
+          "cand_id": "rest-01",
+          "source_api": "google_places",
+          "source_id": "ChIJl-guXATxAGARWEUnpSCwmxo",
+          "title": "Figo（フィーゴ）",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒563-0032 大阪府池田市石橋１丁目８−１２ ４Ｆ アゼリアタワ",
+            "primary_type": "イタリア料理店",
+            "places_search_query": "Figo 池田市 レストラン"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeFn1fr35viyiLGYKDHnS0rMmYFckc7bTFOGppurNGsDRU3KlnWEumHvGN1La8s1lr1enfEWnQMKcMGZObI3iYzjAc_BHjnpD1qt_Z1E7kNvUD9r3EcOMqM4i-d_Dk03CrjfmFxymWhPI6p=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              {
+                "name": "lazycat",
+                "uri": "https://maps.google.com/maps/contrib/112900769216376035816"
+              }
+            ]
+          },
+          "links": [
+            {
+              "label": "Googleマップで見る",
+              "url": "https://maps.google.com/?cid=1917319720632534360&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "kind": "map"
+            },
+            {
+              "label": "プレスリリース(atpress)",
+              "url": "https://www.atpress.ne.jp/news/284787",
+              "kind": "reference"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-05T22:28:59+00:00"
+          },
+          "researcher_note": "2021年11月10日付のプレスリリースで、12月2日のグランドオープンに先立つメディア向け試食会(11月25日・26日)の実施が発表された店。試食会実施の事実自体はPlaces応答に含まれず、プレスリリース記載による。"
+        },
+        {
+          "cand_id": "rest-02",
+          "source_api": "google_places",
+          "source_id": "ChIJbz9WbHHxGGAR-vr-2WaM14A",
+          "title": "大衆ビストロ コタロー 調布店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒182-0024 東京都調布市布田１丁目45−６",
+            "primary_type": "洋食レストラン",
+            "places_search_query": "大衆ビストロ コタロー 調布"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf9_EgCVrMWafimpQI0q6s26YXYCYN5UQlmh4EDgW0s6Pip8zmygJEMNVjTRLfVUo_nsDza6TzwGFHF6BwkBdTl6lRFn55HrBGku2Pf3eAfJ5nhrI_6OEfAI0P0eTVGq8O0gB8X=s4800-w777",
+            "source": "google-places",
+            "attributions": [
+              {
+                "name": "大衆ビストロ コタロー 調布店",
+                "uri": "https://maps.google.com/maps/contrib/113929527819049485290"
+              }
+            ]
+          },
+          "links": [
+            {
+              "label": "Googleマップで見る",
+              "url": "https://maps.google.com/?cid=9284043530219485946&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "kind": "map"
+            },
+            {
+              "label": "ニュース記事(Impress Watch)",
+              "url": "https://gourmet.watch.impress.co.jp/docs/news/1503491.html",
+              "kind": "reference"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-05T22:28:59+00:00"
+          },
+          "researcher_note": "2023年5月26日付の記事で、5月31日にディナー営業のみでプレオープンし、6月5日にランチ営業を含めたグランドオープンを行うと報じられた店。プレオープンの事実自体はPlaces応答に含まれず、記事記載による。"
+        },
+        {
+          "cand_id": "rest-03",
+          "source_api": "google_places",
+          "source_id": "ChIJfdJqGQBzGGARjkkjAn5Ql_s",
+          "title": "茶薫小籠包 三井アウトレットパーク 木更津店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒292-0009 千葉県木更津市金田東３丁目１−１ 三井アウトレットパーク サウスゾーン 4420区画",
+            "primary_type": "中華料理店",
+            "places_search_query": "茶薫小籠包 木更津店 三井アウトレットパーク"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcmH9hnNiK2oG2SkgxZ_8e8IikGPgChAoY9tVrmQu-1GBgIlpgnyCOhs6wXgerQ8JFvVjFbhqezfUjwCYJeDccitRUmX1OcZ3aL8r4gyFk0HgN1rcbmg-7M2TtoenagwiVPY1HrPrNnVi-P=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              {
+                "name": "さくら",
+                "uri": "https://maps.google.com/maps/contrib/110833322877350496257"
+              }
+            ]
+          },
+          "links": [
+            {
+              "label": "Googleマップで見る",
+              "url": "https://maps.google.com/?cid=18129047327135189390&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "kind": "map"
+            },
+            {
+              "label": "プレスリリース(PR TIMES)",
+              "url": "https://prtimes.jp/main/html/rd/p/000000012.000029400.html",
+              "kind": "reference"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-05T22:28:59+00:00"
+          },
+          "researcher_note": "プレスリリースで、5月1日のグランドオープンに先立つ抽選制のオープン前レセプション試食会(4月29日・30名招待)の実施が発表された店。試食会実施の事実自体はPlaces応答に含まれず、プレスリリース記載による。"
+        }
+      ]
+    }
+  ],
+  "ng": [
+    {
+      "hacchu": "book: 校正刷り・ゲラ・草稿がそのまま書物として刊行された実例を一点選ぶこと",
+      "reason": "カフカ『審判』『城』、石川啄木『悲しき玩具』、ゴーゴリ『死せる魂』第二部についても同系統の実例として追加候補を試みたが、NDL opensearchがタイムアウトを頻発したこと、および該当版にISBNの記載がなくopenBDで照合できなかったことから確認に至らず、book-01・book-02の2件のみを確認できた候補として収録した。"
+    },
+    {
+      "hacchu": "restaurant: 正式な開店に先立つ試食会・プレオープンを経て営業を始めたことが確認できる実在の店を一点選ぶこと",
+      "reason": "Places APIは店舗の実在・所在地・写真のみを返し、試食会・プレオープンの実施履歴そのものは持たないため、該当する事例はプレスリリース・ニュース記事で裏付けの取れた店に限って収集した。追加で数件を探したが、裏付け記事を伴う実例をこの収集範囲内では3件までしか確認できなかった。"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "vol": 117,
+  "machine": {
+    "genko_match": true,
+    "links_ok": true,
+    "html_ok": true,
+    "pr_labels_ok": true,
+    "okuzuke_ok": true,
+    "url_status": [
+      {
+        "url": "https://music.apple.com/jp/album/birth-of-a-performance-rehearsal-and/458266793?uo=4",
+        "status": 200
+      },
+      {
+        "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000002949438",
+        "status": 200
+      },
+      {
+        "url": "https://api.openbd.jp/v1/get?isbn=9784560047019",
+        "status": 200
+      },
+      {
+        "url": "https://maps.google.com/?cid=9284043530219485946&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+        "status": 200
+      },
+      {
+        "url": "https://gourmet.watch.impress.co.jp/docs/news/1503491.html",
+        "status": 200
+      }
+    ]
+  },
+  "shiteki": [
+    {
+      "id": "P-01",
+      "location": "items[2](大衆ビストロ コタロー 調布店) essay本文",
+      "severity": "minor",
+      "type": "表記統一",
+      "genzai": "大衆ビストロコタロー調布店",
+      "teisei": "大衆ビストロ コタロー 調布店(見出し・DATA欄「題名」行の表記とスペースを合わせる)"
+    },
+    {
+      "id": "P-02",
+      "location": "items[2] DATA欄「address」行",
+      "severity": "minor",
+      "type": "表記統一",
+      "genzai": "日本、〒182-0024 東京都調布市布田１丁目45−６",
+      "teisei": "日本、〒182-0024 東京都調布市布田1丁目45-6(全角数字「１」「６」と全角マイナス「−」を、同行内の「182-0024」にすでに使われている半角算用数字・半角ハイフンに統一)"
+    }
+  ]
+}

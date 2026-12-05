@@ -1,0 +1,28 @@
+{
+  "genko_match": true,
+  "genko_detail": {
+    "lead": true,
+    "items[0].essay": true,
+    "items[1].essay": true,
+    "items[2].essay": true
+  },
+  "links_ok": true,
+  "links_detail": {
+    "present": {
+      "https://music.apple.com/jp/album/birth-of-a-performance-rehearsal-and/458266793?uo=4": true,
+      "https://ndlsearch.ndl.go.jp/books/R100000002-I000002949438": true,
+      "https://api.openbd.jp/v1/get?isbn=9784560047019": true,
+      "https://maps.google.com/?cid=9284043530219485946&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA": true,
+      "https://gourmet.watch.impress.co.jp/docs/news/1503491.html": true
+    },
+    "unknown_external": [],
+    "unsafe_schemes": [],
+    "event_handlers": [],
+    "meta_refresh": false,
+    "css_external": []
+  },
+  "pr_labels_ok": true,
+  "html_ok": true,
+  "okuzuke_ok": true,
+  "url_status": "skip(FOLIO_CHECK_URLS未設定)"
+}
