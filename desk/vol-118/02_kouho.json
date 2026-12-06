@@ -1,0 +1,303 @@
+{
+  "vol": 118,
+  "genres": [
+    {
+      "genre": "architecture",
+      "candidates": [
+        {
+          "cand_id": "arch-01",
+          "source_api": "google_places",
+          "source_id": "ChIJsyQzogPgVDURsYG6bi-MT3o",
+          "title": "姫路城",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒670-0012 兵庫県姫路市本町68",
+            "primary_type": "城"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf_JQUIJb8gnyw2prWbjd5Uj3Hjq19GuBV1XItjA3OWsKCoQU48o94n-8EVItHMfkHmN7HmO4BP8vnjM47R17KkMZDoSd8SkmoMcdOWm3oL3kPoAX0GVPWhmFlLE0lWSTND-RkV-h_ivCQ=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "Allen Z.", "uri": "https://maps.google.com/maps/contrib/108702940200365245910" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=8813417131136418225&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-06T22:25:17+00:00" },
+          "researcher_note": "発注の『連立式天守』形式の城郭として検索。Places APIは名称・所在地・実在のみ確認し、形式分類はAPI外。"
+        },
+        {
+          "cand_id": "arch-02",
+          "source_api": "google_places",
+          "source_id": "ChIJG4z5T-vlTzURgnujh60lGEo",
+          "title": "松山城",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒790-0008 愛媛県松山市丸之内1",
+            "primary_type": "城"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfkDveKTD_xyB-PnMtjO4dvlSf_Nj1AGodURbinhax_bPG23y4_jRq9cAK1Hrbdhk9iTre9sGObG1IuRGfD8cBWHvAyKI46mKJ1VutohtvhIcV6qC1hltUBAMPLXqb2EFoZCuIO=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "Hatakeyama Hiroshi", "uri": "https://maps.google.com/maps/contrib/113488684995835987335" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=5339058785482931074&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-06T22:25:17+00:00" },
+          "researcher_note": "発注の『連立式天守』形式の城郭として検索。Places APIは名称・所在地・実在のみ確認し、形式分類はAPI外。"
+        },
+        {
+          "cand_id": "arch-03",
+          "source_api": "google_places",
+          "source_id": "ChIJxdJgocGyAGARk2yAa2IxAOE",
+          "title": "和歌山城",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒640-8146 和歌山県和歌山市一番丁3-3",
+            "primary_type": "城"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcg1N0yWS2PGM_3GajWCFWVFc9RhDCnOQqH5QOOc3oS--mGGRVET1vsofUyIdIw3WGKYLZsFwbb-qHf8ZggydhTX9DqyY8ahfR5huJIntV1sZHDzwWLsWjLEv-77n6dlBigZsFV7exITmeP=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "Benjamin Chou", "uri": "https://maps.google.com/maps/contrib/106129137391605040206" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=16213012957313920147&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-06T22:25:17+00:00" },
+          "researcher_note": "発注の『連立式天守』形式の城郭として検索。Places APIは名称・所在地・実在のみ確認し、形式分類はAPI外。"
+        },
+        {
+          "cand_id": "arch-04",
+          "source_api": "google_places",
+          "source_id": "ChIJKysgdsGyAGARDenuz9CLaP8",
+          "title": "和歌山城公園",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒640-8146 和歌山県和歌山市一番丁3",
+            "primary_type": "公園"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcEfg3xRH4G-lzAW149S6FURrvquzGIon5GPI2FMnbFPMADcU1SeIoQPeEQiMUzibm1LRs75QJBIYpPUErzR12fb7qfkBxCspmrlPfpqTgVwSINVkgx9jOCSXGzJkZa0cmP9O0=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "ko hiro (hirosan)", "uri": "https://maps.google.com/maps/contrib/112797932032287695225" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=18404113606207531277&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-06T22:31:07+00:00" },
+          "researcher_note": "和歌山城と同一敷地内の公園エンティティ。天守そのものではなく隣接候補として収集。"
+        },
+        {
+          "cand_id": "arch-05",
+          "source_api": "google_places",
+          "source_id": "ChIJdyz8o8yzAGARioze9ekZpNc",
+          "title": "和歌山城 天守閣",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒640-8146 和歌山県和歌山市一番丁3-3",
+            "primary_type": "史跡"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfYmedpz4iylSPRVNNZwGeZdnzp6Nyk-cNFnJ6iVhwTX7uFovNZU1JThWMbEIOMZNMZmLjyEOMWBSHDZrcf3ufUXENXqxyIvhyS3RprcWGP46bewH3soS4r4IRDGfTP6vfrRRJoI00JmnCr=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "Zeff CHEN", "uri": "https://maps.google.com/maps/contrib/113628224331535985565" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=15538573106978131082&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-06T22:31:07+00:00" },
+          "researcher_note": "和歌山城の天守閣そのものを指す別エンティティ。arch-03と同一所在地・別place_id。"
+        }
+      ]
+    },
+    {
+      "genre": "music",
+      "candidates": [
+        {
+          "cand_id": "mus-01",
+          "source_api": "itunes",
+          "source_id": "1452570875",
+          "title": "Bach: The Art of Fugue",
+          "creator": "エマーソン弦楽四重奏団",
+          "year": 2003,
+          "publisher": "Deutsche Grammophon GmbH, Berlin",
+          "meta": { "primaryGenreName": "クラシック", "copyright": "℗ 2003 Deutsche Grammophon GmbH, Berlin" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/11/03/e7/1103e7e5-af23-2fc8-5d42-56e52d4e43cd/06UMGIM34310.rgb.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [
+            { "label": "iTunesで見る", "url": "https://music.apple.com/jp/album/bach-the-art-of-fugue/1452570875?uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-06T22:25:01+00:00" },
+          "researcher_note": "弦楽四重奏によるフーガの技法。声部が楽器ごとに分かれ独立性が明確な編成。"
+        },
+        {
+          "cand_id": "mus-02",
+          "source_api": "itunes",
+          "source_id": "1005034678",
+          "title": "Bach: The Art of the Fugue, BWV 1080 (Excerpts)",
+          "creator": "グレン・グールド",
+          "year": 1962,
+          "publisher": "Sony Music Entertainment",
+          "meta": { "primaryGenreName": "クラシック", "copyright": "℗ 1962 Sony Music Entertainment // Digital Remastering (P) 2015 Sony Music Entertainment" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/fc/92/0b/fc920b83-851f-2bb8-b1dd-be3eb958bab2/886445060423.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [
+            { "label": "iTunesで見る", "url": "https://music.apple.com/jp/album/bach-the-art-of-the-fugue-bwv-1080-excerpts/1005034678?uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-06T22:25:01+00:00" },
+          "researcher_note": "単一ピアノによる抜粋録音。声部は一人の奏者の両手が担う。"
+        },
+        {
+          "cand_id": "mus-03",
+          "source_api": "itunes",
+          "source_id": "1125527542",
+          "title": "Bach: Die Kunst der Fuge, BWV 1080",
+          "creator": "シュ・シャオメイ",
+          "year": 2015,
+          "publisher": "Accentus Music",
+          "meta": { "primaryGenreName": "クラシック", "copyright": "℗ 2015 Accentus Music" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/97/b3/cd/97b3cda1-d20f-fe94-5039-4f97c02dcc6b/4260234830705.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [
+            { "label": "iTunesで見る", "url": "https://music.apple.com/jp/album/bach-die-kunst-der-fuge-bwv-1080/1125527542?uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-06T22:25:01+00:00" },
+          "researcher_note": "ピアノ独奏による全曲録音。"
+        },
+        {
+          "cand_id": "mus-04",
+          "source_api": "itunes",
+          "source_id": "977649876",
+          "title": "Bach: The Art Of The Fugue",
+          "creator": "ピエール=ロラン・エマール",
+          "year": 2008,
+          "publisher": "Deutsche Grammophon GmbH, Berlin",
+          "meta": { "primaryGenreName": "クラシック", "copyright": "℗ 2008 Deutsche Grammophon GmbH, Berlin" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/94/bc/76/94bc76b5-c628-7b9f-c7d6-c8ba8f6f8295/14UMGIM36549.rgb.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [
+            { "label": "iTunesで見る", "url": "https://music.apple.com/jp/album/bach-the-art-of-the-fugue/977649876?uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-06T22:25:01+00:00" },
+          "researcher_note": "ピアノ独奏による全曲録音。"
+        },
+        {
+          "cand_id": "mus-05",
+          "source_api": "itunes",
+          "source_id": "408681942",
+          "title": "Bach: Die Kunst der Fuge (The Art of Fugue)",
+          "creator": "ベルリン古楽アカデミー",
+          "year": 2011,
+          "publisher": "Harmonia Mundi",
+          "meta": { "primaryGenreName": "クラシック", "copyright": "℗ 2011 Harmonia Mundi" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/77/b1/0a/mzi.cvlourck.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [
+            { "label": "iTunesで見る", "url": "https://music.apple.com/jp/album/bach-die-kunst-der-fuge-the-art-of-fugue/408681942?uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-06T22:25:01+00:00" },
+          "researcher_note": "古楽器アンサンブルによる録音。弦楽合奏編成で声部ごとの楽器が分かれる。"
+        },
+        {
+          "cand_id": "mus-06",
+          "source_api": "itunes",
+          "source_id": "892269676",
+          "title": "バッハ:平均律クラヴィーア曲集 第1巻",
+          "creator": "エディット・ピヒト=アクセンフェルト",
+          "year": 1979,
+          "publisher": "Camerata Tokyo",
+          "meta": { "primaryGenreName": "クラシック", "copyright": "℗ 1979 MANUFACTURED BY CAMERATA TOKYO, INC." },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d3/5b/f6/d35bf6b3-19db-5e01-b7cf-870236a4f45b/4538182449219_cov.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [
+            { "label": "iTunesで見る", "url": "https://music.apple.com/jp/album/%E3%83%90%E3%83%83%E3%83%8F-%E5%B9%B3%E5%9D%87%E5%BE%8B%E3%82%AF%E3%83%A9%E3%83%B4%E3%82%A3%E3%83%BC%E3%82%A2%E6%9B%B2%E9%9B%86-%E7%AC%AC1%E5%B7%BB/892269676?uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-06T22:25:01+00:00" },
+          "researcher_note": "平均律クラヴィーア曲集第1巻。フーガと前奏曲が対をなす曲集。"
+        },
+        {
+          "cand_id": "mus-07",
+          "source_api": "itunes",
+          "source_id": "1063801851",
+          "title": "Bach: Die Kunst der Fuge, BWV 1080",
+          "creator": "コンスタンチン・リフシッツ",
+          "year": 2015,
+          "publisher": "Orfeo",
+          "meta": { "primaryGenreName": "クラシック", "copyright": "℗ 2015 Orfeo" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/1f/d9/df/1fd9dffa-b2b7-c7a4-ff1d-b3671c920757/4011790802220.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [
+            { "label": "iTunesで見る", "url": "https://music.apple.com/jp/album/bach-die-kunst-der-fuge-bwv-1080/1063801851?uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-06T22:25:01+00:00" },
+          "researcher_note": "ピアノ独奏による全曲録音。"
+        }
+      ]
+    },
+    {
+      "genre": "poetry",
+      "candidates": [
+        {
+          "cand_id": "poet-01",
+          "source_api": "ndl+openbd",
+          "source_id": "9784096580615",
+          "title": "新編日本古典文学全集. 61 連歌集・俳諧集",
+          "creator": "金子, 金治郎, 1907-1999; 暉峻, 康隆, 1908-2001; 雲英, 末雄, 1940-2008; 加藤, 定彦, 1947-",
+          "year": 2001,
+          "publisher": "小学館",
+          "meta": { "price_jpy": 4657 },
+          "links": [
+            { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000003021834", "kind": "catalog" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-06T22:25:44+00:00" },
+          "researcher_note": "NDL検索でISBNを取得しopenBDで照合。連歌集・俳諧集を併収する全集本。書影なし(openBD coverが空)。"
+        },
+        {
+          "cand_id": "poet-02",
+          "source_api": "ndl+openbd",
+          "source_id": "9784106208621",
+          "title": "連歌集",
+          "creator": "島津, 忠夫, 1926-2016",
+          "year": 2020,
+          "publisher": "新潮社",
+          "meta": { "series": "新潮日本古典集成", "price_jpy": 2500 },
+          "links": [
+            { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I030307042", "kind": "catalog" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-06T22:28:09+00:00" },
+          "researcher_note": "NDL検索でISBNを取得しopenBDで照合。新潮日本古典集成の連歌集。書影なし(openBD coverが空)。"
+        },
+        {
+          "cand_id": "poet-03",
+          "source_api": "ndl+openbd",
+          "source_id": "9784106208638",
+          "title": "竹馬狂吟集 ; 新撰犬筑波集",
+          "creator": "宗鑑, 室町時代後期; 木村, 三四吾, 1916-2008; 井口, 寿",
+          "year": 2020,
+          "publisher": "新潮社",
+          "meta": { "series": "新潮日本古典集成", "price_jpy": 2500 },
+          "links": [
+            { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I030633862", "kind": "catalog" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-06T22:28:09+00:00" },
+          "researcher_note": "NDL検索でISBNを取得しopenBDで照合。複数作者が句を詠み継ぐ俳諧連歌の撰集二種を併収。書影なし(openBD coverが空)。"
+        }
+      ]
+    }
+  ],
+  "ng": []
+}
