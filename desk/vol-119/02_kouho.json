@@ -1,0 +1,386 @@
+{
+  "vol": 119,
+  "genres": [
+    {
+      "genre": "architecture",
+      "candidates": [
+        {
+          "cand_id": "arch-01",
+          "source_api": "google_places",
+          "source_id": "ChIJqTx4xWvz9V8RDtmtDaFh_TU",
+          "title": "八海山雪室",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒949-7112 新潟県南魚沼市長森４５９",
+            "primary_type": "酒店",
+            "places_search_query": "雪室"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfwWzml6VFPsI4F-wBP3VEZecKIU_ezyaMoWQTNLB3Bl6E1wpxXJIeDRFdCneaWwn4uFCFwlN4CfUbjsS1VgoSNl_1ADTXf0zzE66iNelOaaX7y0ONy81w74QHqTGmbtz1VGsaFGw=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "모월양조장", "uri": "https://maps.google.com/maps/contrib/115947388768033868679" }
+            ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=3890372997465102606&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-08T04:03:47+00:00" },
+          "researcher_note": "八海山酒造が運営する雪室施設として「雪室」検索に合致。雪で酒を冷却貯蔵する施設だが、竣工年や貯蔵の具体的仕組みはPlaces応答に無い。"
+        },
+        {
+          "cand_id": "arch-02",
+          "source_api": "google_places",
+          "source_id": "ChIJu1tyIACVDV8Rptv6zf8LZqk",
+          "title": "ゆきわらべ雪中蔵",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒096-0075 北海道名寄市曙８３７−２",
+            "primary_type": "倉庫",
+            "places_search_query": "雪氷貯蔵施設"
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=12206457033334643622&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-08T04:03:47+00:00" },
+          "researcher_note": "primary_typeが倉庫の雪中貯蔵施設。写真は無く(Places応答にphotos無し)imageは付与していない。"
+        },
+        {
+          "cand_id": "arch-03",
+          "source_api": "google_places",
+          "source_id": "ChIJzU0bf3K-9V8Rl42afD2Np0Q",
+          "title": "雪室貯蔵施設スノーランド池ヶ原",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒949-8728 新潟県小千谷市池ケ原２１７４",
+            "primary_type": "倉庫",
+            "places_search_query": "雪冷蔵 倉庫"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcWa9wAsFPt1Yef6JQyML8ujiRpjKwiv5WaYY02x7ro3pXbDABzbZs6qhex4wGcImBnuy2qbaqMPAcfud_XFufqWyVSAh9TQnrKsadVoKQOSKKeMRIYVxCpjNUXoUNY0iroPbc=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "田中恵", "uri": "https://maps.google.com/maps/contrib/114627668103766875114" }
+            ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=4947078010912804247&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-08T04:03:47+00:00" },
+          "researcher_note": "名称そのものが「雪室貯蔵施設」である倉庫。貯蔵対象(米・野菜等)や運用年数はPlaces応答に無い。"
+        },
+        {
+          "cand_id": "arch-04",
+          "source_api": "google_places",
+          "source_id": "ChIJ6aR3ZieLDF8RPoFVMiZqLfY",
+          "title": "スノークールライスファクトリー",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒078-2222 北海道雨竜郡沼田町沼田１１１",
+            "primary_type": "協会/組織",
+            "places_search_query": "スノークール倉庫"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdh2QUQlJYx-mMVMRes3mnX8L2cPesNNzbBZg2KCGiYXh9OaW0XBSl4_kj5gRYxyPzQTq0WhPmMHMhwZewulsZ0rTgWAOVVLwMIzI1yNszBvtqaP2d2E6lLsDjuyt86bRPpbaaz=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "TOSHIHIKO HARA", "uri": "https://maps.google.com/maps/contrib/100835488483989852383" }
+            ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=17738951219568017726&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-08T04:03:47+00:00" },
+          "researcher_note": "雪冷熱を使う米の低温貯蔵施設として「スノークール倉庫」検索に合致。primary_typeは協会/組織で、建物形式の詳細はPlaces応答に無い。"
+        },
+        {
+          "cand_id": "arch-05",
+          "source_api": "google_places",
+          "source_id": "ChIJN_t_qERZC18RUn27YwA_oxs",
+          "title": "㈱雪屋媚山商店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒079-0261 北海道美唄市チャシュナイ3区 ホワイト･ラボ",
+            "primary_type": "企業のオフィス",
+            "places_search_query": "雪室 美唄"
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=1991504731133672786&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-08T04:03:47+00:00" },
+          "researcher_note": "primary_typeが企業のオフィスであり、他候補と比べ「施設」としての実体がPlaces応答だけでは確認しにくい。写真も無い。発注との適合はエディター判断に委ねる。"
+        }
+      ]
+    },
+    {
+      "genre": "restaurant",
+      "candidates": [
+        {
+          "cand_id": "rest-01",
+          "source_api": "google_places",
+          "source_id": "ChIJKwAUvr_z9V8R5Ga4gVG60JQ",
+          "title": "YUKIMURO WAGYU UCHIYAMA",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒949-7112 新潟県南魚沼市長森２３３−１",
+            "primary_type": "レストラン",
+            "places_search_query": "雪室 レストラン"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfn51pPk1PD3apus6TWmsIrCoi6Qc22SqDmvWfCZ06w8aiplqkJOyXrtdoPxrXXL0FfTTz8iG84BmVt6kp04dsMsbTnlBzJs2Z9-fMa4OwXlaYGrQbAx6lm67-181lEVWHr6eCqlQ=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "シアンシアン", "uri": "https://maps.google.com/maps/contrib/102271013017942466082" }
+            ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=10723275572000614116&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-08T04:03:47+00:00" },
+          "researcher_note": "店名に雪室を冠した和牛専門店で、八海山雪室と同じ南魚沼市長森に所在する(隣接クラスター)。熟成手法の詳細はPlaces応答に無い。"
+        },
+        {
+          "cand_id": "rest-02",
+          "source_api": "google_places",
+          "source_id": "ChIJaV_kLeHhi18RmF2YQBdU-hY",
+          "title": "手打ちそば ゆきむろ",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒995-0001 山形県村山市土生田１０１８",
+            "primary_type": "レストラン",
+            "places_search_query": "雪室 レストラン"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfYHQb9hy-UGxqoNO9WzGhi3O24zKdvbIFWB3lIUXgF4Tq_ZSgv-ao2oor3nimD7_2JnffnGTLezODkgGMYf1c7CO_XJYcLY-xP6oWVX0WK2cx6lApWo6CtYnlX5g80sVnGhjQ=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "彦さん", "uri": "https://maps.google.com/maps/contrib/117690667394373423304" }
+            ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=1655728271856786840&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-08T04:03:47+00:00" },
+          "researcher_note": "店名「ゆきむろ」が雪室を示唆するそば店。実際に雪中貯蔵を行っているかの裏付けはPlaces応答に無く、店名以上の確認ができていない。"
+        },
+        {
+          "cand_id": "rest-03",
+          "source_api": "google_places",
+          "source_id": "ChIJk0W3LvOLGGARlzZhS753row",
+          "title": "にく稲",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒106-0032 東京都港区六本木３丁目１７−２ Mf六本木 3F",
+            "primary_type": "焼肉店",
+            "places_search_query": "雪室熟成肉 店"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcVoUOynrDqJGgXqLpx8QeSOzpdFFAfD5gqmASlUfmDm4JW-oWHUZtzEVChsk26cJ9lJMieFGOqUS86f-8dLCyVptX1oY3Yiw2bIWvJUhr4P_xBHDBSX5ZtbIQrT_e_lmpb5boM=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "にく稲", "uri": "https://maps.google.com/maps/contrib/103897492612534014908" }
+            ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=10137171470449718935&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-08T04:03:47+00:00" },
+          "researcher_note": "「雪室熟成肉」検索で見つかった六本木の焼肉店。産地の雪室との具体的な取引関係はPlaces応答に無い。"
+        },
+        {
+          "cand_id": "rest-04",
+          "source_api": "google_places",
+          "source_id": "ChIJe1F8GTnz9V8RZ92_ui2BF4U",
+          "title": "雪室千年こうじや",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒949-7112 新潟県南魚沼市長森４５９",
+            "primary_type": "スーパーマーケット",
+            "places_search_query": "雪室 貯蔵庫"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcOwhEtkCPEpNF9UATpyIn6Hin7CT92OZqfXSsPeHaTyRizVhJRyJBVVKva5cdd1dUaTuUFdE6g503rRWK4LRwaF-vV3QAy7GhAQaQoeHd8OSY4BTOUVG5kRIOz8vGIxDE4e6oL=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "けん", "uri": "https://maps.google.com/maps/contrib/106377917282574940581" } ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=9590275964915408231&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-08T04:03:47+00:00" },
+          "researcher_note": "八海山雪室と同一所在地(南魚沼市長森459)にある麹・発酵食品の直売店。primary_typeはスーパーマーケットで飲食店ではないため、「実在店舗」としての適合はエディター判断に委ねる。"
+        },
+        {
+          "cand_id": "rest-05",
+          "source_api": "google_places",
+          "source_id": "ChIJX7W4-vDI9F8RJ08-0vqOjc8",
+          "title": "(株)ウオショク",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒950-0951 新潟県新潟市中央区鳥屋野４５０−１",
+            "primary_type": "卸売業",
+            "places_search_query": "雪室熟成"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd8a9ZuRf6UjZ_5ofinZs6JzF3Uak5raWYVVc7fvPOZ123f38ouWxUGO3ve5_bR_qSfBCKTv5csMQY6plEjVsExstDtiEuNokFNAhpLTjLaznJkwT6xuZFlYN-66H5fqWlRD1xYjg=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "株式会社ウオショク", "uri": "https://maps.google.com/maps/contrib/109729221626040647018" } ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=14955767145487552295&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-08T04:03:47+00:00" },
+          "researcher_note": "「雪室熟成」検索で得られた新潟市の水産卸売業者。卸売業であり店頭での飲食提供の有無はPlaces応答に無い。"
+        }
+      ]
+    },
+    {
+      "genre": "poetry",
+      "candidates": [
+        {
+          "cand_id": "poet-01",
+          "source_api": "ndl+openbd",
+          "source_id": "9784074204526",
+          "title": "いちばんわかりやすい俳句歳時記 秋冬新年",
+          "creator": "辻,桃子,1945-; 安部,元気,1943-",
+          "year": 2017,
+          "publisher": "主婦の友社",
+          "meta": {
+            "ndl_search_query": "俳句歳時記",
+            "ndl_link": "https://ndlsearch.ndl.go.jp/books/R100000002-I027849360",
+            "pubdate": "201702"
+          },
+          "links": [
+            { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I027849360", "kind": "reference" },
+            { "label": "openBDで見る", "url": "https://api.openbd.jp/v1/get?isbn=9784074204526", "kind": "reference" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-08T04:03:47+00:00" },
+          "researcher_note": "秋冬新年分冊で、冬の二十四節気「大雪」を含むと推定される巻。ただし目次・本文はAPI応答に含まれず、「大雪」「根雪」の項目収録の逐語確認はできていない。openBDのsummary.coverは空文字のためimage未付与。"
+        },
+        {
+          "cand_id": "poet-02",
+          "source_api": "ndl+openbd",
+          "source_id": "9784074528028",
+          "title": "いちばんわかりやすい俳句歳時記. 秋冬新年",
+          "creator": "辻,桃子,1945-2025; 安部,元気,1943-",
+          "year": 2022,
+          "publisher": "主婦の友社",
+          "meta": {
+            "ndl_search_query": "俳句歳時記",
+            "ndl_link": "https://ndlsearch.ndl.go.jp/books/R100000002-I032333681",
+            "pubdate": "202209"
+          },
+          "links": [
+            { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I032333681", "kind": "reference" },
+            { "label": "openBDで見る", "url": "https://api.openbd.jp/v1/get?isbn=9784074528028", "kind": "reference" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-08T04:03:47+00:00" },
+          "researcher_note": "poet-01と同系列の2022年改訂版(秋冬新年分冊)。目次・本文はAPI外のため「大雪」「根雪」収録の逐語確認はできていない。cover空文字のためimage未付与。"
+        },
+        {
+          "cand_id": "poet-03",
+          "source_api": "ndl+openbd",
+          "source_id": "9784074184323",
+          "title": "いちばんわかりやすい俳句歳時記",
+          "creator": "辻,桃子,1945-2025; 安部,元気,1943-",
+          "year": 2016,
+          "publisher": "主婦の友社",
+          "meta": {
+            "ndl_search_query": "俳句歳時記",
+            "ndl_link": "https://ndlsearch.ndl.go.jp/books/R100000002-I027625295",
+            "pubdate": "201611"
+          },
+          "links": [
+            { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I027625295", "kind": "reference" },
+            { "label": "openBDで見る", "url": "https://api.openbd.jp/v1/get?isbn=9784074184323", "kind": "reference" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-08T04:03:47+00:00" },
+          "researcher_note": "四季を一冊に収めた合本版。分冊のpoet-01/02と違い冬の部が本文中に含まれる構成だが、「大雪」「根雪」項目の収録有無はAPI外。cover空文字のためimage未付与。"
+        },
+        {
+          "cand_id": "poet-04",
+          "source_api": "ndl+openbd",
+          "source_id": "9784072792100",
+          "title": "いちばんわかりやすい俳句歳時記 : 現代の生活に即した四季折々の新旧七千季語を収録 : 江戸の名句から最新のものまで、手本になる例句が満載",
+          "creator": "辻,桃子,1945-; 安部,元気,1943-",
+          "year": 2012,
+          "publisher": "主婦の友社",
+          "meta": {
+            "ndl_search_query": "俳句歳時記",
+            "ndl_link": "https://ndlsearch.ndl.go.jp/books/R100000002-I023355278",
+            "pubdate": "201203"
+          },
+          "links": [
+            { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I023355278", "kind": "reference" },
+            { "label": "openBDで見る", "url": "https://api.openbd.jp/v1/get?isbn=9784072792100", "kind": "reference" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-08T04:03:47+00:00" },
+          "researcher_note": "poet-03の前身にあたる2012年版の合本歳時記(新旧七千季語収録と記載)。「大雪」「根雪」項目収録の逐語確認はAPI外。cover空文字のためimage未付与。"
+        },
+        {
+          "cand_id": "poet-05",
+          "source_api": "ndl+openbd",
+          "source_id": "9784044007768",
+          "title": "今はじめる人のための俳句歳時記",
+          "creator": "角川書店",
+          "year": 2025,
+          "publisher": "KADOKAWA",
+          "meta": {
+            "ndl_search_query": "新歳時記",
+            "ndl_link": "https://ndlsearch.ndl.go.jp/books/R100000002-I033871579",
+            "series": "角川ソフィア文庫",
+            "pubdate": "202501"
+          },
+          "links": [
+            { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I033871579", "kind": "reference" },
+            { "label": "openBDで見る", "url": "https://api.openbd.jp/v1/get?isbn=9784044007768", "kind": "reference" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-08T04:03:47+00:00" },
+          "researcher_note": "角川ソフィア文庫の2025年刊歳時記。初心者向けを掲げる構成だが、「大雪」「根雪」項目収録の逐語確認はAPI外。cover空文字のためimage未付与。"
+        },
+        {
+          "cand_id": "poet-06",
+          "source_api": "ndl+openbd",
+          "source_id": "9784385342771",
+          "title": "大きな活字のホトトギス新歳時記",
+          "creator": "稲畑,汀子,1931-2022",
+          "year": 2010,
+          "publisher": "三省堂",
+          "meta": {
+            "ndl_search_query": "新歳時記",
+            "ndl_link": "https://ndlsearch.ndl.go.jp/books/R100000002-I000010860443",
+            "pubdate": "201006"
+          },
+          "links": [
+            { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000010860443", "kind": "reference" },
+            { "label": "openBDで見る", "url": "https://api.openbd.jp/v1/get?isbn=9784385342771", "kind": "reference" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-08T04:03:47+00:00" },
+          "researcher_note": "ホトトギス派の稲畑汀子編による新歳時記(大活字版、2010年)。「大雪」「根雪」項目収録の逐語確認はAPI外。cover空文字のためimage未付与。"
+        }
+      ]
+    }
+  ],
+  "ng": []
+}

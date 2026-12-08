@@ -1,0 +1,73 @@
+{
+  "vol": 119,
+  "machine": {
+    "genko_match": true,
+    "genko_detail": {
+      "lead": true,
+      "items[0].essay": true,
+      "items[1].essay": true,
+      "items[2].essay": true
+    },
+    "links_ok": true,
+    "links_detail": {
+      "present": {
+        "https://maps.google.com/?cid=3890372997465102606&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA": true,
+        "https://maps.google.com/?cid=10723275572000614116&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA": true,
+        "https://ndlsearch.ndl.go.jp/books/R100000002-I000010860443": true,
+        "https://api.openbd.jp/v1/get?isbn=9784385342771": true
+      },
+      "unknown_external": [],
+      "unsafe_schemes": [],
+      "event_handlers": [],
+      "meta_refresh": false,
+      "css_external": []
+    },
+    "pr_labels_ok": true,
+    "html_ok": true,
+    "okuzuke_ok": true,
+    "url_status": [
+      {
+        "url": "https://maps.google.com/?cid=3890372997465102606&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+        "status": 200
+      },
+      {
+        "url": "https://maps.google.com/?cid=10723275572000614116&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+        "status": 200
+      },
+      {
+        "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000010860443",
+        "status": 200
+      },
+      {
+        "url": "https://api.openbd.jp/v1/get?isbn=9784385342771",
+        "status": 200
+      }
+    ]
+  },
+  "shiteki": [
+    {
+      "id": "P-01",
+      "location": "items[0](architecture) DATA欄「address」行",
+      "severity": "minor",
+      "type": "表記統一",
+      "genzai": "日本、〒949-7112 新潟県南魚沼市長森４５９",
+      "teisei": "日本、〒949-7112 新潟県南魚沼市長森459(番地の「４５９」を全角数字から、同じ行の郵便番号「949-7112」に揃えて半角算用数字に統一)"
+    },
+    {
+      "id": "P-02",
+      "location": "items[1](restaurant) DATA欄「address」行",
+      "severity": "minor",
+      "type": "表記統一",
+      "genzai": "日本、〒949-7112 新潟県南魚沼市長森２３３−１",
+      "teisei": "日本、〒949-7112 新潟県南魚沼市長森233-1(番地の全角数字「２３３」「１」と区切りの「−」を、同じ行の郵便番号「949-7112」に揃えて半角算用数字・半角ハイフンに統一)"
+    },
+    {
+      "id": "P-03",
+      "location": "items[0]・items[1] DATA欄「address」「primary_type」「places_search_query」行 / items[2] DATA欄「ndl_search_query」「ndl_link」「pubdate」行",
+      "severity": "minor",
+      "type": "表記統一",
+      "genzai": "同じDATA欄内で題名・作者・年・版元・入手は日本語ラベルなのに対し、address / primary_type / places_search_query / ndl_search_query / ndl_link / pubdate はGoogle Places・NDLメタデータの生フィールド名のまま表示されている",
+      "teisei": "所在地 / 種別 / 検索語 / NDL検索語 / NDLリンク / 刊行日 のように日本語ラベルに統一する(vol.009 P-01・P-02、vol.010 P-01と同型の指摘)"
+    }
+  ]
+}

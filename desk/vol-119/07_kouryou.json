@@ -1,0 +1,9 @@
+{
+  "vol": 119,
+  "hantei": "校了",
+  "lead_final": "積もった雪は、暖かい土地ではすぐに融けて消える。だが根雪と呼ばれる土地では、最初に積もった雪が融けずに残り、その上にまた雪が積もって層を成す。大雪の候、建築に残る雪室、商いが守る雪中貯蔵、季語が刻む大雪の言葉——消えない最初の層が、その先に積もるものの基盤になる仕組みを三つの現場から読む特集。",
+  "sekiryo_shiji": [],
+  "daicho_line": "vol.119 | 2026-12-08 | 根雪 | architecture,restaurant,poetry | 雪室という冷熱源の継承を建築・商い・言葉の三層で読む特集",
+  "moushiokuri": "04の校閲でblocking2件(K-01根拠のない熟成手法の断定、K-02裏付けのない献立記述)とcaution2件(K-03店の意図の推測、K-04歳時記の収録内容の誤読余地)が指摘されたが、4bの改稿で該当箇所をすべて『店の外からは窺い知れない』『形式一般の通例』といった裏付けの範囲にとどまる表現に書き換え、revision_noteで対応を明示しており、gera.html上でも反映を確認した。フレッシュアイズのループが機能した好例。残る課題は06のP-01〜P-03で、Google Places由来のaddress内の番地が全角数字のままレンダリングされる点、およびprimary_type・places_search_query・ndl_search_query等のAPI生フィールド名がDATA欄のラベルとして露出する点。両方ともvol.009・vol.010から同型の指摘が続いており、デザイン設定やリードの修正では直せない(DATA欄はhydrate_genko.py/link_decorator.pyの出力そのもの)ため責了対象にはしなかった。次工程ではなく開発側でscripts/hydrate_genko.pyに全角→半角の番地正規化、label辞書での日本語ラベル化を入れることを提案する。",
+  "riyu": "koetsuのblocking事項は4bの改稿で解消済みであることをgera.html・03_genko.jsonで確認した。06の機械チェックはgenko_match/links_ok/html_ok/okuzuke_ok/pr_labels_okすべて真で、残る指摘はDATA欄の表記体裁に関する軽微なもののみ。実在チェーン(cand_id)・リンク生存・thesisと誌面の一致はいずれも問題なく、このまま発行可能と判断した。"
+}
