@@ -1,0 +1,402 @@
+{
+  "vol": 120,
+  "genres": [
+    {
+      "genre": "architecture",
+      "candidates": [
+        {
+          "cand_id": "arc-01",
+          "source_api": "google_places",
+          "source_id": "ChIJR5iLpxV4IWARdivGo1MgnnE",
+          "title": "高萩市衛星通信記念公園(さくら宇宙公園)",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒318-0022 茨城県高萩市石滝６０８−１", "primary_type": "公園" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfB6-i56xOCHAGOdBWSy5366xSMeHvZi51QEObWWW1dnvpqd0GQEqmCljMWl8Py4FYUxG9vkUdPrZju1kJEgFDaFDl4bpo4duT-aaKsNjziFXNqvPvjyTkjj_jCvZBif6JlcunczA=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "ken tan", "uri": "https://maps.google.com/maps/contrib/115668089908502341819" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=8187016716208188278&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-09T01:10:01+00:00" },
+          "researcher_note": "旧KDD高萩局跡地のパラボラアンテナ記念公園。発注の『パラボラアンテナ記念公園』の語に直接一致する。"
+        },
+        {
+          "cand_id": "arc-02",
+          "source_api": "google_places",
+          "source_id": "ChIJBWPsrU6-RDURN7TOeF8fqWs",
+          "title": "KDDIパラボラ館",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒753-0302 山口県山口市仁保中郷１２３", "primary_type": "博物館" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf1a-reY0qlybcGH_huDE-bgOnZrLp9rgk2UBBvfxDEu319ZvKPAhb7kp44oZjcFcA1pDQ-r5rqD2Ueuqm_zLGXn87HyRi98vrKhSjZ_K_Ibn-4AqdzxJGc3k8XShU_X_9azj0rhA=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "James S", "uri": "https://maps.google.com/maps/contrib/104789220970361332162" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=7757766328031556663&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-09T01:10:01+00:00" },
+          "researcher_note": "現役のKDDI山口衛星通信所に隣接する展示施設でパラボラアンテナを扱う。衛星中継の仕組みを常設展示する点で発注に合う。"
+        },
+        {
+          "cand_id": "arc-03",
+          "source_api": "google_places",
+          "source_id": "ChIJaxISNoCcBGARtw5657nkA2A",
+          "title": "依佐美送信所記念館",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒448-0812 愛知県刈谷市高須町石山２", "primary_type": "博物館" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc3B0g3lZdpEkzkChO13FrnWub_Yb_ebWMtFqVsteNbkT2INFwCRDCbf3wT8UY7XcZ_1gfyhfXGmkrYoZVs3LqoPqkYVgLY1DOhN1VU7zd4QObhaZRd1LVfZwPO4uU0o16IPWf1=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "M OSHIMA", "uri": "https://maps.google.com/maps/contrib/106723731051060579041" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=6918624939674832567&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-09T01:10:01+00:00" },
+          "researcher_note": "旧・対欧無線送信所(長波)の跡地記念館。発注の『旧送信所』に合う実在建造物。"
+        },
+        {
+          "cand_id": "arc-04",
+          "source_api": "google_places",
+          "source_id": "ChIJwXAo0E2-RDURkwCOZfLK-04",
+          "title": "KDDI 山口衛星通信所",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒753-0302 山口県山口市仁保中郷１２３", "primary_type": "電気通信事業者" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc3VrufOlED2CwVBkTBEURmxbw8cDuKa-T7KTseNaOLttX7VAt5JoCsIPCRXPTMVlqzm7gvChO7lEnzqkqwt-5__UqLcDU1lakffVH2G1OWtKKyaD2n95Q6r4WNyPXswm4qKldBjg=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "Jumpei MATSUURA", "uri": "https://maps.google.com/maps/contrib/107151614123543037322" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=5691365696547455123&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-09T01:10:01+00:00" },
+          "researcher_note": "稼働中の衛星通信施設そのもの。記念碑ではなく現役設備である点で他候補と性質が異なる。"
+        },
+        {
+          "cand_id": "arc-05",
+          "source_api": "google_places",
+          "source_id": "ChIJBxrXXACzGGAR4OXcG-x2sO8",
+          "title": "KDDI八俣送信所",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒306-0112 茨城県古河市東山田４４２８" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeTae_hlYYV2tVz6SF6gh_H8l9Gbr5Lcp6bpnPQ039V5c1MqsRcz1bmvtcdx-qdglzyg3l7JEI46e_R461bm0C5HKKnsooaLF4z140IFvm4uXRMzl61gxqkQEicdqcDv0NpUCvTDStyVk35=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "Xiao Bai", "uri": "https://maps.google.com/maps/contrib/112487236163628511041" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=17271435327417673184&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-09T01:10:01+00:00" },
+          "researcher_note": "稼働中の短波送信所。衛星中継ではなく短波放送を同時多地点へ送る設備である。"
+        },
+        {
+          "cand_id": "arc-06",
+          "source_api": "google_places",
+          "source_id": "ChIJCcGIPpSLGGARzZ4ZW6hu6NE",
+          "title": "NHK放送博物館",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒105-0002 東京都港区愛宕２丁目１−１", "primary_type": "博物館" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcwZkxD32CmVTI2vB2pIT9LGYpwzcD4WLV7f-PWlBKoFlwohjzk2dSiHvZ3kmNkCGn-jIlfA6PhGfSoh4yzr40COgKbSdMo_WfKn1UgR8baKx0LVpGS9iTOEMjUYNB1emL3Sp11x1tXoQAB=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "BERMUDA “ウマモン” バミューダ", "uri": "https://maps.google.com/maps/contrib/106015950908909409305" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=15125461017885777613&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-09T01:10:01+00:00" },
+          "researcher_note": "放送技術全般を展示する博物館で、特定の送信施設・記念碑ではない点が発注語より広い。"
+        },
+        {
+          "cand_id": "arc-07",
+          "source_api": "google_places",
+          "source_id": "ChIJI_mMMS2WQzURyMxv-5mHYEM",
+          "title": "門司電気通信レトロ館",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒801-0856 福岡県北九州市門司区浜町４−１", "primary_type": "博物館" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcspAt9WypszIeSjbZnxF-R3F5kcOceAXZD4aIcot0YkgUO5kHCQe3_uwuW2sOBaexleb0iKoa3JLckL5YoqNb7w0GwhT7sGBO2EVUA7M1B69Gdbr45vE5zpJP1F-F8F1u5sfPN=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "mac noritetsu", "uri": "https://maps.google.com/maps/contrib/115510352138662827707" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=4855029493723548872&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-09T01:10:01+00:00" },
+          "researcher_note": "電話交換機など電気通信全般の資料館。衛星中継・有線放送の同時配信からは離れた一般通信史の展示である。"
+        },
+        {
+          "cand_id": "arc-08",
+          "source_api": "google_places",
+          "source_id": "ChIJMcQZ4x1dGGARv2tNQpC88bE",
+          "title": "テレビ神奈川(TVK)開局の記念碑",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒231-0023 神奈川県横浜市中区山下町" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdBFYVU-Hj1nUUW-_6ICQZQQA2nUM2w70pZner3ZmRGEABwpOPwQ7zNZa9tP9DgYUR9p7fsSksml8HrDsaSafYtfR-5KIdr3pUkCKMyU4-RVCbG3ISNtNIK2oqfpu8SFWBIMnlQZJLTizUU=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "カミダイスケ", "uri": "https://maps.google.com/maps/contrib/109805296341922222875" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=12822236941874195391&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-09T01:10:01+00:00" },
+          "researcher_note": "単一局の開局を記念する碑で、同時配信という構造からは距離がある。"
+        },
+        {
+          "cand_id": "arc-09",
+          "source_api": "google_places",
+          "source_id": "ChIJ-YMYTgCLGGAR66KF4cfiCwA",
+          "title": "放送記念碑",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒108-0023 東京都港区芝浦３丁目１−３９" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeYm0PvUerISGqMazL4SxNajVd4JOtI0wa0Wlw4G3Hfg592u8ziw2dz23VoA_dqrEhBnG3a2DPONDVbneSTxCLgSZgiCMlOrRBae5dUt_hdejhZ3Qm3NU44b2Ab1HIP37g_aLmiwQ=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "Hayato", "uri": "https://maps.google.com/maps/contrib/105961774590011461941" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=3345572853818091&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-09T01:10:01+00:00" },
+          "researcher_note": "放送局開局を記念する碑。同時配信の仕組みそのものを示す施設ではない。"
+        },
+        {
+          "cand_id": "arc-10",
+          "source_api": "google_places",
+          "source_id": "ChIJ87iiVQCLGGAR7ERofs7n_Fw",
+          "title": "放送記念碑（NHK東京放送会館跡地）",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒100-0011 東京都千代田区内幸町２丁目２−３ 内幸町駅" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcB2K1VP2cJqQjESTrv0lChSkSDpHcIO2eG_BtB-h2UhfPwd4AJ3kkAKJFFj_V_RQgE-1oEUrmf2kgkrbjWKqxfZpB4Wgx7BovXsMnGK68H8ORypciDMJoaUZkk61v6zTRFGAK_DFCmajPE=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "鬑#イ言θ月（覚満）", "uri": "https://maps.google.com/maps/contrib/109012747184534266323" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=6700485219690497260&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-09T01:10:01+00:00" },
+          "researcher_note": "初代ラジオ放送会館跡地の碑。同時配信の構造よりも放送発祥の地という意味合いが強い。"
+        },
+        {
+          "cand_id": "arc-11",
+          "source_api": "google_places",
+          "source_id": "ChIJi3dM8FwrC18Rtm3iF9AL9sU",
+          "title": "放送記念碑",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒064-0931 北海道札幌市中央区中島公園１" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe_0p7D9vcwy_LuK2XA6EEr7Obrb5JaltMrNa4ks12P7Df7H8SOV3XZxEsos3TNYjicRDnblztwwlVBlj-4hTSMlj8muHi2CcS7Qc2KB-R3iPER76cplPTgzMOOnfI8JW5GxtTK=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "Aurelius Augustinus", "uri": "https://maps.google.com/maps/contrib/116703235955846159992" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=14264601858124443062&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-09T01:10:01+00:00" },
+          "researcher_note": "札幌の放送局開局を記念する碑。他の放送記念碑と同様、同時配信の軸からは距離がある。"
+        }
+      ]
+    },
+    {
+      "genre": "music",
+      "candidates": [
+        {
+          "cand_id": "mus-01",
+          "source_api": "itunes",
+          "source_id": 1441163490,
+          "title": "Magical Mystery Tour",
+          "creator": "ビートルズ",
+          "year": 1967,
+          "publisher": "",
+          "meta": { "track_confirmed": "All You Need Is Love (2009 - Remaster)", "track_id": 1441163780, "primaryGenreName": "ロック" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/43/0e/37/430e3790-75d5-c96a-1380-f9d9803aa700/18UMGIM31245.rgb.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "iTunesで見る", "url": "https://music.apple.com/jp/album/magical-mystery-tour/1441163490?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-09T01:12:06+00:00" },
+          "researcher_note": "1967年11月発売、UK版での初出アルバム。トラック検索で当該曲の収録を確認。"
+        },
+        {
+          "cand_id": "mus-02",
+          "source_api": "itunes",
+          "source_id": 6818181502,
+          "title": "Magical Mystery Tour (Remastered)",
+          "creator": "ビートルズ",
+          "year": 1967,
+          "publisher": "",
+          "meta": { "track_confirmed": "All You Need Is Love (Remastered 2009)", "track_id": 6818182111, "primaryGenreName": "ロック" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3a/45/80/3a4580fd-900c-4cb0-2657-ab0a4826eda3/13UMGIM63875.rgb.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "iTunesで見る", "url": "https://music.apple.com/jp/album/magical-mystery-tour-remastered/6818181502?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-09T01:25:47+00:00" },
+          "researcher_note": "Magical Mystery Tourの別エディション。トラック検索で当該曲の収録を確認。"
+        },
+        {
+          "cand_id": "mus-03",
+          "source_api": "itunes",
+          "source_id": 1441164525,
+          "title": "Yellow Submarine",
+          "creator": "ビートルズ",
+          "year": 1969,
+          "publisher": "",
+          "meta": { "track_confirmed": "All You Need Is Love (2009 Digital Remaster)", "track_id": 1441164531, "primaryGenreName": "ロック" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b1/94/f3/b194f3c3-3bcf-62f6-a795-093a3d3c0407/00602567725640.rgb.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "iTunesで見る", "url": "https://music.apple.com/jp/album/yellow-submarine/1441164525?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-09T01:12:06+00:00" },
+          "researcher_note": "アニメ映画『イエロー・サブマリン』サウンドトラック。トラック検索で当該曲の収録を確認。"
+        },
+        {
+          "cand_id": "mus-04",
+          "source_api": "itunes",
+          "source_id": 1441132556,
+          "title": "Yellow Submarine Songtrack",
+          "creator": "ビートルズ",
+          "year": 1999,
+          "publisher": "",
+          "meta": { "track_confirmed": "愛こそはすべて(オール・ユー・ニード・イズ・ラヴ)", "track_id": 1441132725, "primaryGenreName": "サウンドトラック" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/80/22/f9/8022f954-e2e4-9317-529e-a9e306f12553/18UMGIM29772.rgb.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "iTunesで見る", "url": "https://music.apple.com/jp/album/yellow-submarine-songtrack/1441132556?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-09T01:12:06+00:00" },
+          "researcher_note": "1999年再編集版。トラック検索で当該曲の収録を確認。"
+        },
+        {
+          "cand_id": "mus-05",
+          "source_api": "itunes",
+          "source_id": 1441133100,
+          "title": "The Beatles 1967-1970 (The Blue Album)",
+          "creator": "ビートルズ",
+          "year": 1973,
+          "publisher": "",
+          "meta": { "track_confirmed": "All You Need Is Love (2009 - Remaster)", "track_id": 1441133271, "primaryGenreName": "ロック" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a6/8b/65/a68b657c-cac6-68e6-3bde-b79d58fbc795/18UMGIM30762.rgb.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "iTunesで見る", "url": "https://music.apple.com/jp/album/the-beatles-1967-1970-the-blue-album/1441133100?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-09T01:12:06+00:00" },
+          "researcher_note": "1967-1970年の楽曲を集めたベスト編集盤。トラック検索で当該曲の収録を確認。"
+        },
+        {
+          "cand_id": "mus-06",
+          "source_api": "itunes",
+          "source_id": 1713154518,
+          "title": "The Beatles 1967–1970 (2023 Edition) [The Blue Album]",
+          "creator": "ビートルズ",
+          "year": 2023,
+          "publisher": "",
+          "meta": { "track_confirmed": "愛こそはすべて(オール・ユー・ニード・イズ・ラヴ) [2015 Mix]", "track_id": 1713155062, "primaryGenreName": "ロック" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c1/28/96/c128968a-e1c1-dd77-6548-61c1c3e64815/23UM1IM18072.rgb.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "iTunesで見る", "url": "https://music.apple.com/jp/album/the-beatles-1967-1970-2023-edition-the-blue-album/1713154518?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-09T01:12:06+00:00" },
+          "researcher_note": "2023年版ブルー・アルバム。トラック検索で当該曲(2015 Mix)の収録を確認。"
+        },
+        {
+          "cand_id": "mus-07",
+          "source_api": "itunes",
+          "source_id": 1441133389,
+          "title": "Love",
+          "creator": "ビートルズ",
+          "year": 2006,
+          "publisher": "",
+          "meta": { "track_confirmed": "愛こそはすべて(オール・ユー・ニード・イズ・ラヴ) [LOVE Version]", "track_id": 1441133866, "primaryGenreName": "ロック" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/bb/6c/72/bb6c7262-487c-24d6-338f-98f892d75f3c/00602567698579.rgb.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "iTunesで見る", "url": "https://music.apple.com/jp/album/love/1441133389?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-09T01:12:06+00:00" },
+          "researcher_note": "ジョージ・マーティン父子によるマッシュアップ編集盤。トラック検索で当該曲の別ミックス収録を確認。"
+        },
+        {
+          "cand_id": "mus-08",
+          "source_api": "itunes",
+          "source_id": 1834473847,
+          "title": "Anthology 4",
+          "creator": "ビートルズ",
+          "year": 2025,
+          "publisher": "",
+          "meta": { "track_confirmed": "All You Need Is Love (Rehearsal For BBC Broadcast)", "track_id": 1834474046, "primaryGenreName": "ロック" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e3/13/8b/e3138b34-5049-3e0b-89c1-ee6794ce5843/25UM1IM18824.rgb.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "iTunesで見る", "url": "https://music.apple.com/jp/album/anthology-4/1834473847?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-09T01:25:47+00:00" },
+          "researcher_note": "BBC生中継(アワー・ワールド)に向けたリハーサル収録版。衛星中継当日のテイクそのものではない。"
+        },
+        {
+          "cand_id": "mus-09",
+          "source_api": "itunes",
+          "source_id": 1440833098,
+          "title": "1",
+          "creator": "ビートルズ",
+          "year": 2000,
+          "publisher": "",
+          "meta": { "track_confirmed": "愛こそはすべて(オール・ユー・ニード・イズ・ラヴ)", "track_id": 1440833920, "primaryGenreName": "ロック" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f2/98/fb/f298fb48-1e0e-6ad4-4cff-fb824b77f02e/15UMGIM59587.rgb.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "iTunesで見る", "url": "https://music.apple.com/jp/album/1/1440833098?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-09T01:25:47+00:00" },
+          "researcher_note": "全英1位獲得曲を集めたベスト編集盤。トラック検索で当該曲の収録を確認。"
+        }
+      ]
+    },
+    {
+      "genre": "book",
+      "candidates": [
+        {
+          "cand_id": "book-01",
+          "source_api": "ndl+openbd",
+          "source_id": "9784642038232",
+          "title": "情報覇権と帝国日本 1 (海底ケーブルと通信社の誕生)",
+          "creator": "有山,輝雄,1943-",
+          "year": 2013,
+          "publisher": "吉川弘文館",
+          "meta": { "pubdate": "201306" },
+          "links": [ { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000136-I1971993809714825879", "kind": "catalog" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-09T01:23:36+00:00" },
+          "researcher_note": "海底電信ケーブルの敷設と通信社(ロイター・AP等)誕生の過程を記す一次史書。発注の『配信の仕組み』そのものを扱う。"
+        },
+        {
+          "cand_id": "book-02",
+          "source_api": "ndl+openbd",
+          "source_id": "9784642038249",
+          "title": "情報覇権と帝国日本 2 (通信技術の拡大と宣伝戦)",
+          "creator": "有山,輝雄,1943-",
+          "year": 2013,
+          "publisher": "吉川弘文館",
+          "meta": { "pubdate": "201308" },
+          "links": [ { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000136-I1970023484887234323", "kind": "catalog" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-09T01:23:36+00:00" },
+          "researcher_note": "通信技術の拡大と宣伝戦を扱う続巻。第一報が複数地点へ同時に渡る仕組みの歴史的検討。"
+        },
+        {
+          "cand_id": "book-03",
+          "source_api": "ndl+openbd",
+          "source_id": "9784642038607",
+          "title": "情報覇権と帝国日本 3",
+          "creator": "有山,輝雄,1943-",
+          "year": 2016,
+          "publisher": "吉川弘文館",
+          "meta": { "pubdate": "201612", "subtitle_from_ndl": "東アジア電信網と朝鮮通信支配" },
+          "links": [ { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000136-I1971993809823449914", "kind": "catalog" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-09T01:23:36+00:00" },
+          "researcher_note": "シリーズ完結編。電信網による情報の同時的拡散を東アジア規模で論じる。"
+        },
+        {
+          "cand_id": "book-04",
+          "source_api": "ndl+openbd",
+          "source_id": "9784787703088",
+          "title": "日本新聞通史 : 1861年-2000年",
+          "creator": "春原,昭彦,1927-",
+          "year": 2003,
+          "publisher": "新泉社",
+          "meta": { "pubdate": "200305" },
+          "links": [ { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000004120239", "kind": "catalog" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-09T01:23:36+00:00" },
+          "researcher_note": "新聞小説の同時連載や通信社配信を含む日本新聞史の通史。発注語そのものではなく、より広い新聞史の一冊である。"
+        }
+      ]
+    }
+  ],
+  "ng": [
+    {
+      "hacchu": "book: 新聞小説の同時連載や通信社の配信記事のように、一つの原稿が複数の媒体へ同時に渡る仕組みを記した書籍を一点。",
+      "reason": "NDLサーチは単語検索ごとに間隔を空けないとHTTP 429(レート制限)が頻発し、探索回数を絞らざるを得なかった。『新聞小説の同時連載』そのものを主題にした書籍でopenBDに実在確認できたものは見つからず、近傍の通信社史4点に留まる。"
+    }
+  ]
+}

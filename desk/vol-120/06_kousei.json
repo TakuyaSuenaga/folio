@@ -1,0 +1,34 @@
+{
+  "vol": 120,
+  "machine": {
+    "genko_match": true,
+    "links_ok": true,
+    "html_ok": true,
+    "pr_labels_ok": true,
+    "okuzuke_ok": true,
+    "url_status": [
+      {
+        "url": "https://maps.google.com/?cid=8187016716208188278&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+        "status": 200
+      },
+      {
+        "url": "https://music.apple.com/jp/album/magical-mystery-tour/1441163490?uo=4",
+        "status": 200
+      },
+      {
+        "url": "https://ndlsearch.ndl.go.jp/books/R100000136-I1971993809714825879",
+        "status": 200
+      }
+    ]
+  },
+  "shiteki": [
+    {
+      "id": "P-01",
+      "location": "items[2] 本文1行目「有山輝雄『情報覇権と帝国日本1 海底ケーブルと通信社の誕生』」",
+      "severity": "minor",
+      "type": "表記統一",
+      "genzai": "本文中の書名表記が「情報覇権と帝国日本1 海底ケーブルと通信社の誕生」(数字の前にスペースなし、副題を括弧でくくらない)",
+      "teisei": "見出し・DATA欄の表記「情報覇権と帝国日本 1 (海底ケーブルと通信社の誕生)」に合わせ、「情報覇権と帝国日本 1 (海底ケーブルと通信社の誕生)」とする"
+    }
+  ]
+}
