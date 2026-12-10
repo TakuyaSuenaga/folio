@@ -1,0 +1,542 @@
+{
+  "vol": 121,
+  "genres": [
+    {
+      "genre": "restaurant",
+      "candidates": [
+        {
+          "cand_id": "rest-01",
+          "source_api": "google_places",
+          "source_id": "ChIJoylsI9-LGGAREFepCWo2oeM",
+          "title": "すしざんまい 本店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒104-0045 東京都中央区築地４丁目１１−９",
+            "primary_type": "寿司店"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfE_5RXMlM62SHn7s0BiinXOnF1my-08RkxKEChbEchSoLY6IJKVORNvWvYE4m7twL7SfBleIIcfS_vtDkvkqfBj-o0nVhTjUNOrbvs6fFSFpJlg6VvLdns1RsfHPX8-AQVPbM=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              {
+                "name": "すしざんまい 本店",
+                "uri": "https://maps.google.com/maps/contrib/105079398838563571356"
+              }
+            ]
+          },
+          "links": [
+            {
+              "label": "Googleマップで見る",
+              "url": "https://maps.google.com/?cid=16402451146916583184&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "kind": "map"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-10T05:39:59+00:00"
+          },
+          "researcher_note": "毎年初競りで本マグロに記録的な値を付けて落札することで知られる店舗として検索。"
+        },
+        {
+          "cand_id": "rest-02",
+          "source_api": "google_places",
+          "source_id": "ChIJ2XoCO9mLGGARlulkZtm4R2Q",
+          "title": "大和寿司 東京 豊洲市場",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒135-0061 東京都江東区豊洲６丁目３−２",
+            "primary_type": "寿司店"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc6zSCJWAB0oRqVYGJVAZkYlDwIrc4LTnoCkil7lAVr8dlTIjLNZb8mIOJ8-ImBHnuwffELD3Gnd1NbPonO0y7-Kmh-qje0Ic-Tj7RVxuTGP6b667p4J-Pv0mdI7ittkVbtRuqLrA=s4800-w1125",
+            "source": "google-places",
+            "attributions": [
+              {
+                "name": "大和寿司 東京 豊洲市場",
+                "uri": "https://maps.google.com/maps/contrib/101132276875580070018"
+              }
+            ]
+          },
+          "links": [
+            {
+              "label": "Googleマップで見る",
+              "url": "https://maps.google.com/?cid=7225947371004553622&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "kind": "map"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-10T05:39:59+00:00"
+          },
+          "researcher_note": "豊洲市場の仲卸直結の寿司店として「豊洲市場 初競り」検索に合致。"
+        },
+        {
+          "cand_id": "rest-03",
+          "source_api": "google_places",
+          "source_id": "ChIJIw1YEtmLGGARb8Yp3lsy50U",
+          "title": "つきぢ神楽寿司 豊洲市場店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒135-0061 東京都江東区豊洲６丁目６−１ 管理施設棟 314",
+            "primary_type": "寿司店"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdccGFBFioEN2hPr84vEtDjSoQKhVfRuaRkTEATje5vS5xS6I90m0ZklG6bbOQwL7LUBrGPulEOXM8lDNT-YItXsUbUHsVdswmkg3fnTk7yWOhFIzo_nG6qIAVK_M3D7DrFFvW1bfAJbewW=s4800-w679",
+            "source": "google-places",
+            "attributions": [
+              {
+                "name": "つきぢ神楽寿司 豊洲市場店",
+                "uri": "https://maps.google.com/maps/contrib/115734827628074233858"
+              }
+            ]
+          },
+          "links": [
+            {
+              "label": "Googleマップで見る",
+              "url": "https://maps.google.com/?cid=5037050078387881583&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "kind": "map"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-10T05:39:59+00:00"
+          },
+          "researcher_note": "豊洲市場内の寿司店として検索に合致。"
+        },
+        {
+          "cand_id": "rest-04",
+          "source_api": "google_places",
+          "source_id": "ChIJSaD-yOiJGGAR8iv0B-ZdOk8",
+          "title": "鮨晶（Sushi Shou）豊洲市場内店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒135-0061 東京都江東区豊洲６丁目５−１ 水産仲卸棟 3F",
+            "primary_type": "寿司店"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfD2jMnX3BjyWxI-FaR2iR3y5NFdo3C1ESUO25dCV_QR0Y1S3h1EY7Z6qj3IVzN7LA5XoClwNMLPsXfalm3a8sT57kSNmH-PGIjR0xUq8Ud82zDZDBMcYUxECYyo5m-mWiQ8K7Xrw=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              {
+                "name": "鮨晶（Sushi Shou）豊洲市場内店",
+                "uri": "https://maps.google.com/maps/contrib/101380954022738356154"
+              }
+            ]
+          },
+          "links": [
+            {
+              "label": "Googleマップで見る",
+              "url": "https://maps.google.com/?cid=5708978720202828786&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "kind": "map"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-10T05:39:59+00:00"
+          },
+          "researcher_note": "豊洲市場内、水産仲卸棟の寿司店として検索に合致。"
+        },
+        {
+          "cand_id": "rest-05",
+          "source_api": "google_places",
+          "source_id": "ChIJE6NVO9mLGGARUiKvcRmKzN4",
+          "title": "寿司大",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒135-0061 東京都江東区豊洲６丁目５−１",
+            "primary_type": "寿司店"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcBvokgXYfm9lrN8ZYnoYTU1QxzZc6WBh-MEdKFimRWxxwfgT_TokGQ_1_FjK0N2S8jDKwq-W8C_1P9gWnb0QKrTygDvWbtgCatEiM6P_TjAXVoWL84qvQxVLv2kbNDpEscg7Ne=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              {
+                "name": "ジョニーデップ",
+                "uri": "https://maps.google.com/maps/contrib/110035672577618425377"
+              }
+            ]
+          },
+          "links": [
+            {
+              "label": "Googleマップで見る",
+              "url": "https://maps.google.com/?cid=16054358613555094098&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "kind": "map"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-10T05:39:59+00:00"
+          },
+          "researcher_note": "豊洲市場の人気寿司店として検索に合致。"
+        },
+        {
+          "cand_id": "rest-06",
+          "source_api": "google_places",
+          "source_id": "ChIJBWQmY8OJGGAR-yc9fjnudJs",
+          "title": "すし処おかめ 豊洲市場店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒135-0061 東京都江東区豊洲６丁目６−１",
+            "primary_type": "寿司店"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe8TuLI8-pS6jf5ZV7OdluhhMa5wbs5pupyk3xA7yzay_0HQf0WWfBIvEt5EGUiJoDafvcCmTM7G0XGVEVFoTJWuOcI_eRDHFzlrWTgz1ijCAKOhPdGCtd0izC7OxHRNlZElhKtlUz6kxgb=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              {
+                "name": "Tosh",
+                "uri": "https://maps.google.com/maps/contrib/104220370058651482865"
+              }
+            ]
+          },
+          "links": [
+            {
+              "label": "Googleマップで見る",
+              "url": "https://maps.google.com/?cid=11201840103875749883&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "kind": "map"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-10T05:39:59+00:00"
+          },
+          "researcher_note": "豊洲市場内の寿司店として検索に合致。"
+        },
+        {
+          "cand_id": "rest-07",
+          "source_api": "google_places",
+          "source_id": "ChIJIdkWHt-LGGARo_9SgMqcDJs",
+          "title": "市場鮨",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒135-0061 東京都江東区豊洲６丁目６−１ 管理施設棟 3階",
+            "primary_type": "寿司店"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfEQ1-3DVC2XI4EfRWh3rw8PZAgvJlog1_KxyArei8mw1i5Z_8-Z1GO_FbCLLWyIFZ11iGQSJMWecOeJY1JiSbH8mNty3tzZWZNHrXkBMTBV_ax8fpu5xmP5lkCnAPVstTnFjXk=s4800-w789",
+            "source": "google-places",
+            "attributions": [
+              {
+                "name": "市場鮨",
+                "uri": "https://maps.google.com/maps/contrib/103205060295721418525"
+              }
+            ]
+          },
+          "links": [
+            {
+              "label": "Googleマップで見る",
+              "url": "https://maps.google.com/?cid=11172477169149607843&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "kind": "map"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-10T05:39:59+00:00"
+          },
+          "researcher_note": "豊洲市場、管理施設棟内の寿司店として検索に合致。"
+        },
+        {
+          "cand_id": "rest-08",
+          "source_api": "google_places",
+          "source_id": "ChIJu_kcPNmLGGARfZRTjUQKQ7E",
+          "title": "弁富すし",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒135-0061 東京都江東区豊洲６丁目５−１ 豊洲市場 3F",
+            "primary_type": "寿司店"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc6yl2HU-kaGckqgiIg5j9MtUv86YUQHBnvW6GkXrw4XEicLIRXOt8cLhUVTpC2WxgH8bPOTVEazh25KBYoQoh-2O6-LvqFRI_s3hcR5WJuHsmBo_KWbtE-8tw1IuquHfP0HUrwKoLoSpQM=s4800-w640",
+            "source": "google-places",
+            "attributions": [
+              {
+                "name": "弁富すし",
+                "uri": "https://maps.google.com/maps/contrib/102004147748662213944"
+              }
+            ]
+          },
+          "links": [
+            {
+              "label": "Googleマップで見る",
+              "url": "https://maps.google.com/?cid=12773064257697977469&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "kind": "map"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-10T05:39:59+00:00"
+          },
+          "researcher_note": "豊洲市場内の寿司店として検索に合致。"
+        }
+      ]
+    },
+    {
+      "genre": "music",
+      "candidates": [
+        {
+          "cand_id": "mus-01",
+          "source_api": "itunes",
+          "source_id": 6781023399,
+          "title": "A Night At The Opera",
+          "creator": "クイーン",
+          "year": 1975,
+          "publisher": "",
+          "meta": {
+            "primaryGenreName": "ロック"
+          },
+          "image": {
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dd/86/92/dd86925d-484d-8ee7-3985-ef3264214269/602527644264.jpg/600x600bb.jpg",
+            "source": "itunes"
+          },
+          "links": [
+            {
+              "label": "iTunesで見る",
+              "url": "https://music.apple.com/jp/album/a-night-at-the-opera/6781023399?uo=4",
+              "kind": "stream"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-10T05:40:18+00:00"
+          },
+          "researcher_note": "フレディ・マーシュリー直筆の「ボヘミアン・ラプソディ」歌詞原稿がサザビーズのオークションで記録的価格で落札された来歴を持つ収録アルバムとして検索。"
+        },
+        {
+          "cand_id": "mus-02",
+          "source_api": "itunes",
+          "source_id": 1441133180,
+          "title": "The Beatles (The White Album)",
+          "creator": "ビートルズ",
+          "year": 1968,
+          "publisher": "",
+          "meta": {
+            "primaryGenreName": "ロック"
+          },
+          "image": {
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fa/5b/89/fa5b898d-bad6-e053-4195-260e5c74f2bb/00602567725466.rgb.jpg/600x600bb.jpg",
+            "source": "itunes"
+          },
+          "links": [
+            {
+              "label": "iTunesで見る",
+              "url": "https://music.apple.com/jp/album/the-beatles-the-white-album/1441133180?uo=4",
+              "kind": "stream"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-10T05:40:18+00:00"
+          },
+          "researcher_note": "リンゴ・スター旧蔵のナンバー0000001番のプレス盤がオークションで高額落札された来歴を持つアルバムとして検索。"
+        },
+        {
+          "cand_id": "mus-03",
+          "source_api": "itunes",
+          "source_id": 1440847446,
+          "title": "Double Fantasy",
+          "creator": "ジョン・レノン & オノ・ヨーコ",
+          "year": 1980,
+          "publisher": "",
+          "meta": {
+            "primaryGenreName": "ロック"
+          },
+          "image": {
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/67/f1/4d/67f14daa-7b2d-814c-d301-8b4c928e633e/16UMGIM17510.rgb.jpg/600x600bb.jpg",
+            "source": "itunes"
+          },
+          "links": [
+            {
+              "label": "iTunesで見る",
+              "url": "https://music.apple.com/jp/album/double-fantasy/1440847446?uo=4",
+              "kind": "stream"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-10T05:40:18+00:00"
+          },
+          "researcher_note": "ジョン・レノンが射殺された当日に自ら署名した同作のジャケットがオークションで取引された来歴を持つアルバムとして検索。"
+        },
+        {
+          "cand_id": "mus-04",
+          "source_api": "itunes",
+          "source_id": 201281514,
+          "title": "Highway 61 Revisited",
+          "creator": "ボブ・ディラン",
+          "year": 1965,
+          "publisher": "",
+          "meta": {
+            "primaryGenreName": "ロック"
+          },
+          "image": {
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f8/ff/c0/f8ffc056-55b4-2033-657d-32492d1eea25/827969239926.jpg/600x600bb.jpg",
+            "source": "itunes"
+          },
+          "links": [
+            {
+              "label": "iTunesで見る",
+              "url": "https://music.apple.com/jp/album/highway-61-revisited/201281514?uo=4",
+              "kind": "stream"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-10T05:40:18+00:00"
+          },
+          "researcher_note": "ボブ・ディランがニューポート・フォーク・フェスティバルで使用したエレキギターがオークションで記録的価格で落札された時期のスタジオ作として検索。"
+        },
+        {
+          "cand_id": "mus-05",
+          "source_api": "itunes",
+          "source_id": 1440892370,
+          "title": "MTV Unplugged In New York (Live Acoustic)",
+          "creator": "ニルヴァーナ",
+          "year": 1994,
+          "publisher": "",
+          "meta": {
+            "primaryGenreName": "オルタナティブ"
+          },
+          "image": {
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/46/24/33/462433f9-ee74-2d60-4538-859826a7bed7/00720642472729.rgb.jpg/600x600bb.jpg",
+            "source": "itunes"
+          },
+          "links": [
+            {
+              "label": "iTunesで見る",
+              "url": "https://music.apple.com/jp/album/mtv-unplugged-in-new-york-live-acoustic/1440892370?uo=4",
+              "kind": "stream"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-10T05:40:18+00:00"
+          },
+          "researcher_note": "カート・コバーンがこの収録ライブで弾いたマーティン製アコースティックギターがオークションで記録的価格で落札された来歴を持つアルバムとして検索。"
+        },
+        {
+          "cand_id": "mus-06",
+          "source_api": "itunes",
+          "source_id": 269572838,
+          "title": "Thriller",
+          "creator": "マイケル・ジャクソン",
+          "year": 1982,
+          "publisher": "",
+          "meta": {
+            "primaryGenreName": "ポップ"
+          },
+          "image": {
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/32/4f/fd/324ffda2-9e51-8f6a-0c2d-c6fd2b41ac55/074643811224.jpg/600x600bb.jpg",
+            "source": "itunes"
+          },
+          "links": [
+            {
+              "label": "iTunesで見る",
+              "url": "https://music.apple.com/jp/album/thriller/269572838?uo=4",
+              "kind": "stream"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-10T05:40:18+00:00"
+          },
+          "researcher_note": "収録曲「ビリー・ジーン」のモータウン25周年公演でマイケル・ジャクソンが着用した手袋がオークションで高額落札された来歴を持つアルバムとして検索。"
+        },
+        {
+          "cand_id": "mus-07",
+          "source_api": "itunes",
+          "source_id": 304704950,
+          "title": "Sunrise",
+          "creator": "エルヴィス・プレスリー",
+          "year": 1999,
+          "publisher": "",
+          "meta": {
+            "primaryGenreName": "ロック"
+          },
+          "image": {
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/31/50/1c/31501c72-3bfb-80be-5898-318329885ace/078636767529.jpg/600x600bb.jpg",
+            "source": "itunes"
+          },
+          "links": [
+            {
+              "label": "iTunesで見る",
+              "url": "https://music.apple.com/jp/album/sunrise/304704950?uo=4",
+              "kind": "stream"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-10T05:40:18+00:00"
+          },
+          "researcher_note": "初期サン・レコード録音を収めたコンピレーションで、当該原盤に連なる肉筆資料・テープ類がオークションで取引された来歴を持つ作として検索。"
+        }
+      ]
+    },
+    {
+      "genre": "book",
+      "candidates": [
+        {
+          "cand_id": "book-01",
+          "source_api": "ndl+openbd",
+          "source_id": "9784490204704",
+          "title": "近代詩人・歌人自筆原稿集",
+          "creator": "保昌,正夫,1925-2002 青木,正美,1933-",
+          "year": 2002,
+          "publisher": "東京堂出版",
+          "meta": {
+            "pubdate": "200206"
+          },
+          "links": [
+            {
+              "label": "NDLサーチで見る",
+              "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000004235076",
+              "kind": "catalog"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-10T05:37:13+00:00"
+          },
+          "researcher_note": "近代の詩人・歌人の自筆原稿を蒐集家が収集・解説した資料集。収集・解説を担う青木正美は古書展の資料会(入札形式の古書市場)で現物を発掘することを著書で記す人物であり、各原稿の来歴記述を含む構成。openBDでの実在登録を確認。"
+        }
+      ]
+    }
+  ],
+  "ng": [
+    {
+      "hacchu": "book: 稀覯書・原稿・資料が競売やオークションで競り落とされた経緯を持つ、あるいはその来歴が記録されている書物を一点。",
+      "reason": "候補1点(近代詩人・歌人自筆原稿集)はopenBDで実在確認できたが、他に複数検索した関連候補(レオナルド・ダ・ヴィンチ『レスター手稿』日本初公開展カタログ=ISBN 4470801410、慶應義塾大学グーテンベルク聖書収蔵関連カタログ、反町茂雄『一古書肆の思い出』、青木正美『古書市場が私の大学だった』『作家の手紙は秘話の森』、東京古典会『古典籍下見展観大入札会目録』各年版)はNDLサーチ上に実在を確認したが、いずれもopenBDに登録がなく(null応答)、候補として採用しなかった。"
+    }
+  ]
+}
