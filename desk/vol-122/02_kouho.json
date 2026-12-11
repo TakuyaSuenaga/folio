@@ -1,0 +1,582 @@
+{
+  "vol": 122,
+  "genres": [
+    {
+      "genre": "photo",
+      "candidates": [
+        {
+          "cand_id": "photo-01",
+          "source_api": "ndl+openbd",
+          "source_id": "9784751529416",
+          "title": "キャパとゲルダ ふたりの戦場カメラマン",
+          "creator": "マーク・アロンソン＆マリナ・ブドーズ／著 原田勝／訳",
+          "year": 2019,
+          "publisher": "あすなろ書房",
+          "meta": {},
+          "image": {
+            "url": "https://cover.openbd.jp/9784751529416.jpg",
+            "source": "openbd"
+          },
+          "links": [
+            {
+              "label": "NDLサーチで見る",
+              "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I029957539",
+              "kind": "reference"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-11T08:07:38+00:00"
+          },
+          "researcher_note": "2007年発見の『メキシカン・スーツケース』ネガにより、キャパ単独とされてきた戦場写真の一部がゲルダ・タロー撮影と再検証された経緯を扱う評伝。「キャパ ゲルダ・タロー」検索で合致。"
+        },
+        {
+          "cand_id": "photo-02",
+          "source_api": "ndl+openbd",
+          "source_id": "9784396650551",
+          "title": "ゲルダ : キャパが愛した女性写真家の生涯",
+          "creator": "Schaber,Irme / 高田,ゆみ子 訳",
+          "year": 2015,
+          "publisher": "祥伝社",
+          "meta": {},
+          "links": [
+            {
+              "label": "NDLサーチで見る",
+              "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I026814216",
+              "kind": "reference"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-11T08:07:38+00:00"
+          },
+          "researcher_note": "同じくゲルダ・タローの評伝。「キャパ ゲルダ・タロー」検索で合致。openBDに書影なし。"
+        },
+        {
+          "cand_id": "photo-03",
+          "source_api": "ndl+openbd",
+          "source_id": "9784560095065",
+          "title": "ゲルダ・タロー : ロバート・キャパを創った女性",
+          "creator": "Rogoyska,Jane / 木下,哲夫 訳",
+          "year": 2016,
+          "publisher": "白水社",
+          "meta": {},
+          "links": [
+            {
+              "label": "NDLサーチで見る",
+              "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I027544458",
+              "kind": "reference"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-11T08:07:38+00:00"
+          },
+          "researcher_note": "ゲルダ・タローの評伝。原題の直訳は『ロバート・キャパを創った女性』で、キャパという名の成立自体にタローが関与したとする立場。「キャパ ゲルダ・タロー」検索で合致。openBDに書影なし。"
+        },
+        {
+          "cand_id": "photo-04",
+          "source_api": "ndl+openbd",
+          "source_id": "9784480689559",
+          "title": "写真のなかの「わたし」 : ポートレイトの歴史を読む",
+          "creator": "鳥原学",
+          "year": 2016,
+          "publisher": "筑摩書房",
+          "meta": {
+            "series": "ちくまプリマー新書 ; 251"
+          },
+          "image": {
+            "url": "https://cover.openbd.jp/9784480689559.jpg",
+            "source": "openbd"
+          },
+          "links": [
+            {
+              "label": "NDLサーチで見る",
+              "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I027129147",
+              "kind": "reference"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-11T08:07:38+00:00"
+          },
+          "researcher_note": "ポートレイト写真史の概説書。「ヴィヴィアン・マイヤー」検索で合致したが、NDL/openBDのメタデータには本文がマイヤーの身元特定経緯に触れているか確認できる記述がなく、発注との適合は本文確認待ち。"
+        }
+      ]
+    },
+    {
+      "genre": "music",
+      "candidates": [
+        {
+          "cand_id": "mus-01",
+          "source_api": "itunes",
+          "source_id": 1776030835,
+          "title": "Giazotto: Adagio in G Minor \"Albinoni's Adagio\" (Arr. Awadis for Piano) - Single",
+          "creator": "マリー・アワディス",
+          "year": 2024,
+          "publisher": "",
+          "meta": {
+            "primaryGenreName": "クラシック"
+          },
+          "image": {
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fc/14/d2/fc14d282-52a7-f047-80ad-c69f3b7e7097/24UM1IM05785.rgb.jpg/600x600bb.jpg",
+            "source": "itunes"
+          },
+          "links": [
+            {
+              "label": "iTunesで見る",
+              "url": "https://music.apple.com/jp/album/giazotto-adagio-in-g-minor-albinonis-adagio-arr-awadis/1776030835?uo=4",
+              "kind": "stream"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-11T08:07:58+00:00"
+          },
+          "researcher_note": "長くアルビノーニ作として流通した『アダージョ ト短調』を、作曲者クレジットでジャゾット単独表記にした版。「Giazotto Albinoni」検索で合致。"
+        },
+        {
+          "cand_id": "mus-02",
+          "source_api": "itunes",
+          "source_id": 948424600,
+          "title": "Giazotto, Albinoni: Adagio - Bach: Aria extrait de la Suite orchestrale No. 3 (Mono Version) - Single",
+          "creator": "Xavier Darasse, トゥールーズ室内管弦楽団 & ルイ・オーリアコンブ",
+          "year": 1963,
+          "publisher": "",
+          "meta": {
+            "primaryGenreName": "管弦楽"
+          },
+          "image": {
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/21/79/fb/2179fbba-39c5-f642-9ade-08a0c555575c/cover.jpg/600x600bb.jpg",
+            "source": "itunes"
+          },
+          "links": [
+            {
+              "label": "iTunesで見る",
+              "url": "https://music.apple.com/jp/album/giazotto-albinoni-adagio-bach-aria-extrait-de-la/948424600?uo=4",
+              "kind": "stream"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-11T08:07:58+00:00"
+          },
+          "researcher_note": "1963年録音のモノラル盤。ジャゾットとアルビノーニを並記するクレジット表記。「Giazotto Albinoni」検索で合致。"
+        },
+        {
+          "cand_id": "mus-03",
+          "source_api": "itunes",
+          "source_id": 1052161000,
+          "title": "Giazotto, Albinoni: Adagio - Bach: Aria de la Suite orchestrale No. 3 - Mozart: Sérénade nocturne & Une petite musique de nuit (Mono Version)",
+          "creator": "Xavier Darasse, トゥールーズ室内管弦楽団 & ルイ・オーリアコンブ",
+          "year": 1963,
+          "publisher": "",
+          "meta": {
+            "primaryGenreName": "クラシック"
+          },
+          "image": {
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/46/7e/72/467e7211-e350-a959-5ae7-19c549591f3b/cover.jpg/600x600bb.jpg",
+            "source": "itunes"
+          },
+          "links": [
+            {
+              "label": "iTunesで見る",
+              "url": "https://music.apple.com/jp/album/giazotto-albinoni-adagio-bach-aria-de-la-suite/1052161000?uo=4",
+              "kind": "stream"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-11T08:07:58+00:00"
+          },
+          "researcher_note": "mus-02と同録音の収録曲違い版。同じくジャゾット/アルビノーニ併記クレジット。"
+        },
+        {
+          "cand_id": "mus-04",
+          "source_api": "itunes",
+          "source_id": 1802097290,
+          "title": "Albinoni: Adagio - Single",
+          "creator": "Javier García Verdugo, Deion Cho, トマゾ・アルビノーニ & レーモ・ジャゾット",
+          "year": 2025,
+          "publisher": "",
+          "meta": {
+            "primaryGenreName": "イージーリスニング"
+          },
+          "image": {
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/95/51/96/955196f5-bd7f-f3fe-65c7-e587d93d4f1d/8447352726523.jpg/600x600bb.jpg",
+            "source": "itunes"
+          },
+          "links": [
+            {
+              "label": "iTunesで見る",
+              "url": "https://music.apple.com/jp/album/albinoni-adagio-single/1802097290?uo=4",
+              "kind": "stream"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-11T08:07:58+00:00"
+          },
+          "researcher_note": "2025年リリースの新録音。アーティスト欄にアルビノーニとジャゾットが並記。「Giazotto Albinoni」検索で合致。"
+        },
+        {
+          "cand_id": "mus-05",
+          "source_api": "itunes",
+          "source_id": 1625209188,
+          "title": "Albinoni: Adagio in G Minor / Pachelbel: Canon",
+          "creator": "ベルリン・フィルハーモニー管弦楽団 & ヘルベルト・フォン・カラヤン",
+          "year": 1984,
+          "publisher": "",
+          "meta": {
+            "primaryGenreName": "クラシック"
+          },
+          "image": {
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/fd/74/7a/fd747a99-54e5-dafb-8866-d44d2f09fe83/22UMGIM47136.rgb.jpg/600x600bb.jpg",
+            "source": "itunes"
+          },
+          "links": [
+            {
+              "label": "iTunesで見る",
+              "url": "https://music.apple.com/jp/album/albinoni-adagio-in-g-minor-pachelbel-canon/1625209188?uo=4",
+              "kind": "stream"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-11T08:07:58+00:00"
+          },
+          "researcher_note": "アルビノーニ単独クレジットの版。mus-01〜04のジャゾット併記版との対照として「Albinoni Adagio」検索で収集。"
+        },
+        {
+          "cand_id": "mus-06",
+          "source_api": "itunes",
+          "source_id": 196076803,
+          "title": "Jelly Roll Morton - The Library of Congress Recordings (Vol. 2)",
+          "creator": "ジェリー・ロール・モートン",
+          "year": 2006,
+          "publisher": "",
+          "meta": {
+            "primaryGenreName": "ジャズ"
+          },
+          "image": {
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/b8/55/a5/mzi.astdsupp.jpg/600x600bb.jpg",
+            "source": "itunes"
+          },
+          "links": [
+            {
+              "label": "iTunesで見る",
+              "url": "https://music.apple.com/jp/album/jelly-roll-morton-the-library-of-congress-recordings-vol-2/196076803?uo=4",
+              "kind": "stream"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-11T08:07:58+00:00"
+          },
+          "researcher_note": "1938年にアラン・ロマックスが議会図書館で収録した音源の編集盤。発注の『偽作・作者不明として伝承』との適合は限定的で、編集部判断を要する控え候補。"
+        }
+      ]
+    },
+    {
+      "genre": "architecture",
+      "candidates": [
+        {
+          "cand_id": "arch-01",
+          "source_api": "google_places",
+          "source_id": "ChIJT4_DYfUvAWAR_NviFfadTOk",
+          "title": "法隆寺",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒636-0115 奈良県生駒郡斑鳩町法隆寺山内１−１−１",
+            "primary_type": "仏教寺院"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdnb6rbS1nW418gJUQ0mxSDMH1c5oZWfR5yR0KhrQGfDKW8DbSCro9pZf82FUBVA3wQ-arHCs04bhCY23mCzvCp9xmyi2rl6g4YONT1m9L3JurfvH-YdY51aNTrKK0cv6sOZ4K7d9Dl6UQ=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              {
+                "name": "Y Yoshimoto",
+                "uri": "https://maps.google.com/maps/contrib/100104676389737632762"
+              }
+            ]
+          },
+          "links": [
+            {
+              "label": "Googleマップで見る",
+              "url": "https://maps.google.com/?cid=16810985189321923580&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "kind": "map"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-11T08:00:01+00:00"
+          },
+          "researcher_note": "五重塔中心柱の年輪年代測定(伐採594年)が、創建当初の建物か再建かという長年の論争に資料面の手がかりを与えた寺院として検索。"
+        },
+        {
+          "cand_id": "arch-02",
+          "source_api": "google_places",
+          "source_id": "ChIJUyBoKwA7AWARYbib3bEaLnQ",
+          "title": "東塔",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒630-8042 奈良県奈良市西ノ京町４５７ 東塔",
+            "primary_type": "仏教寺院"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc69b-iF9lxeKDxVEuMuzbsn_HvPLrW7_swFZZQykoBau5iUWDzQZny9DeUZKw7cJQ97WAJzfNeXM6XSNLX1jOLnSoT5P4xsxrcPvcJEr2eel6B6w4Fek2-rZbvSfo1hbIKbSYmx67X7g=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              {
+                "name": "山脇孝之",
+                "uri": "https://maps.google.com/maps/contrib/102199167995442852539"
+              }
+            ]
+          },
+          "links": [
+            {
+              "label": "Googleマップで見る",
+              "url": "https://maps.google.com/?cid=8371658108557834337&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "kind": "map"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-11T08:00:01+00:00"
+          },
+          "researcher_note": "薬師寺東塔。新築か本薬師寺からの移築かで長く論争された建立年代が、建材調査や様式比較の対象となってきた塔として検索。"
+        },
+        {
+          "cand_id": "arch-03",
+          "source_api": "google_places",
+          "source_id": "ChIJARY9Nf3NBmARRq2eG7aBtFw",
+          "title": "本薬師寺東塔跡",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒634-0033 奈良県橿原市城殿町２８６",
+            "primary_type": "史跡"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcTqIiMaKgNzY2y1voQGdJWOVE-p8dwFC1dUatAKN_j3eqOghlKM1Ehook-9225PXkpt9ZQnC7y97EifRM7MC-tfZg56VIjSZq3ukq9sY6R3jBg-dETCuGtcUS2XQPJ6qInPC9j=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              {
+                "name": "forte piano",
+                "uri": "https://maps.google.com/maps/contrib/102135239797198198588"
+              }
+            ]
+          },
+          "links": [
+            {
+              "label": "Googleマップで見る",
+              "url": "https://maps.google.com/?cid=6680106766444703046&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "kind": "map"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-11T08:00:01+00:00"
+          },
+          "researcher_note": "薬師寺東塔の前身とされる本薬師寺の東塔跡。発掘調査が移築説/非移築説の資料面の対象となっている遺構として検索。"
+        },
+        {
+          "cand_id": "arch-04",
+          "source_api": "google_places",
+          "source_id": "ChIJmVmaCoUOHWARVPa8-iAOLZA",
+          "title": "松本城",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒390-0873 長野県松本市丸の内４−１",
+            "primary_type": "城"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeGIYl-gYBPD-bdzbR-lgFKpzBQJ56tzXTKirSqibBmc3uGfcSYGNipffFmohuZB2TCLQYZblvCMh6rqhmxVu44gznp6fcVXWaxaDho3fvKjwYSW5k0Yt9PoUCczaGlE45XpTsBbMi688u7=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              {
+                "name": "政権一撃",
+                "uri": "https://maps.google.com/maps/contrib/117304497556540098530"
+              }
+            ]
+          },
+          "links": [
+            {
+              "label": "Googleマップで見る",
+              "url": "https://maps.google.com/?cid=10388975450222032468&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "kind": "map"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-11T08:00:01+00:00"
+          },
+          "researcher_note": "天守の築造年代が史料不足で長く確定していなかった城として検索。"
+        },
+        {
+          "cand_id": "arch-05",
+          "source_api": "google_places",
+          "source_id": "ChIJPRlWKpRcVzUR74S6_K5qanA",
+          "title": "出雲大社",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒699-0701 島根県出雲市大社町杵築東１９５",
+            "primary_type": "神社"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeRmGnIDRjyz5poVFs6vJd0i6x281n5ON7ZuLL9cJnHmlf0ZWmb6PW5x-mAeOG_xZ1-VOqcyuo-bLQFDRx4uffaBGR9HaROHhwWtLCH2dz8liHy07uZjF8-zbc_5yu3GlR_zdlcCg=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              {
+                "name": "永嶺朝子",
+                "uri": "https://maps.google.com/maps/contrib/117255053291976618307"
+              }
+            ]
+          },
+          "links": [
+            {
+              "label": "Googleマップで見る",
+              "url": "https://maps.google.com/?cid=8100404179576194287&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "kind": "map"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-11T08:07:38+00:00"
+          },
+          "researcher_note": "2000年の境内遺跡発掘で出土した宇豆柱が、伝承(金輪造営図)のみとされてきた古代本殿の巨大な規模を裏付ける資料となった神社として検索。"
+        },
+        {
+          "cand_id": "arch-06",
+          "source_api": "google_places",
+          "source_id": "ChIJe2dMBKl-AWAR5wWMavHRo8k",
+          "title": "安土城跡",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒521-1311 滋賀県近江八幡市安土町下豊浦",
+            "primary_type": "史跡"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd5D-LQQ6t567zS24Wut6vfJ9Tn4b9dW-pa2irBgFeZR8FVFisJ4RzPx2qJQpac9WsF1LUZznLFtiQs648eTCsMqeTrJFFBCrEwLAeUpFOiq0MlSUBDK96QULbuxCuM74rfGCaE5g=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              {
+                "name": "ルート66の起点",
+                "uri": "https://maps.google.com/maps/contrib/111119389760412191208"
+              }
+            ]
+          },
+          "links": [
+            {
+              "label": "Googleマップで見る",
+              "url": "https://maps.google.com/?cid=14529687657632237031&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "kind": "map"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-11T08:07:38+00:00"
+          },
+          "researcher_note": "焼失・破却により地上に建物が残らず、発掘調査によって天主の構造・規模が明らかにされてきた城跡として検索。"
+        },
+        {
+          "cand_id": "arch-07",
+          "source_api": "ndl+openbd",
+          "source_id": "9784840626002",
+          "title": "橿原考古学研究所論集 第16",
+          "creator": "橿原考古学研究所(奈良県立)",
+          "year": 2013,
+          "publisher": "八木書店",
+          "meta": {},
+          "links": [
+            {
+              "label": "NDLサーチで見る",
+              "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I025069161",
+              "kind": "reference"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-11T08:00:14+00:00"
+          },
+          "researcher_note": "「法隆寺 年輪年代」検索で合致した奈良県立橿原考古学研究所の研究論集。年輪年代調査報告を収録している可能性があるが、個別論文の内容はメタデータから確認できていない。"
+        },
+        {
+          "cand_id": "arch-08",
+          "source_api": "ndl+openbd",
+          "source_id": "9784395321612",
+          "title": "伝統のディテール : 日本建築の詳細と技術の変遷",
+          "creator": "伝統のディテール研究会 / 広瀬,鎌二 / 矢野,和之 / 藤井,恵介 / 佐々木,健 ほか",
+          "year": 2021,
+          "publisher": "彰国社",
+          "meta": {},
+          "links": [
+            {
+              "label": "NDLサーチで見る",
+              "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I031184412",
+              "kind": "reference"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-11T08:00:14+00:00"
+          },
+          "researcher_note": "日本建築の細部・技術の変遷を通史的に扱う書籍。「法隆寺 年輪年代」検索で合致。"
+        },
+        {
+          "cand_id": "arch-09",
+          "source_api": "ndl+openbd",
+          "source_id": "9784806716211",
+          "title": "年輪で読む世界史 : チンギス・ハーンの戦勝の秘密から失われた海賊の財宝、ローマ帝国の崩壊まで",
+          "creator": "Trouet,Valerie / 佐野,弘好 訳",
+          "year": 2021,
+          "publisher": "築地書館",
+          "meta": {},
+          "links": [
+            {
+              "label": "NDLサーチで見る",
+              "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I031505426",
+              "kind": "reference"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-11T08:00:14+00:00"
+          },
+          "researcher_note": "年輪年代学(デンドロクロノロジー)を世界史の実例から解説する一般書。「法隆寺 年輪年代」検索で合致したが、法隆寺を直接扱う章があるかはメタデータから確認できていない。"
+        }
+      ]
+    }
+  ],
+  "ng": []
+}

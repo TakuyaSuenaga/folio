@@ -1,0 +1,34 @@
+{
+  "vol": 122,
+  "machine": {
+    "genko_match": true,
+    "links_ok": true,
+    "html_ok": true,
+    "pr_labels_ok": true,
+    "okuzuke_ok": true,
+    "url_status": [
+      {
+        "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I029957539",
+        "status": 200
+      },
+      {
+        "url": "https://music.apple.com/jp/album/giazotto-adagio-in-g-minor-albinonis-adagio-arr-awadis/1776030835?uo=4",
+        "status": 200
+      },
+      {
+        "url": "https://maps.google.com/?cid=16810985189321923580&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+        "status": 200
+      }
+    ]
+  },
+  "shiteki": [
+    {
+      "id": "P-01",
+      "location": "items[1] 本文(essay)冒頭「『アダージョ ト短調』は」",
+      "severity": "minor",
+      "type": "表記統一",
+      "genzai": "本文が作品名を『アダージョ ト短調』と表記しているが、見出し(h2)とDATA欄「題名」は実在チェーン元の正式名 Giazotto: Adagio in G Minor \"Albinoni's Adagio\" (Arr. Awadis for Piano) - Single のまま",
+      "teisei": "本文側も見出し・DATA欄と同一の表記に揃える、または邦題と正式名の関係が分かる形に補う"
+    }
+  ]
+}
