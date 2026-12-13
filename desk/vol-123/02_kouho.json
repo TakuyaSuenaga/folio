@@ -1,0 +1,429 @@
+{
+  "vol": 123,
+  "genres": [
+    {
+      "genre": "architecture",
+      "candidates": [
+        {
+          "cand_id": "arch-01",
+          "source_api": "google_places",
+          "source_id": "ChIJsyQzogPgVDURsYG6bi-MT3o",
+          "title": "姫路城",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒670-0012 兵庫県姫路市本町６８",
+            "primary_type": "城"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcKMgxCmS9yTQ3gKlIZeGrBvCRj2QRlRaGIxwy4mxTnowa1dnQjxkSZxfwdOdpAx0ACJ1nqKCjeoDpsojl_FdwlXQDyfz8zQ8ngFPF4uiuZFwFP9QL7Z4OHDU4_N7eN4BJQjeFYWJo6OPc=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "Allen Z.", "uri": "https://maps.google.com/maps/contrib/108702940200365245910" }
+            ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=8813417131136418225&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-13T05:53:46+00:00" },
+          "researcher_note": "大天守に加え三棟の小天守を渡櫓で連結する連立式天守を持つ城として「姫路城」検索で合致。大小の天守が対で機能する構造の典型例。"
+        },
+        {
+          "cand_id": "arch-02",
+          "source_api": "google_places",
+          "source_id": "ChIJmVmaCoUOHWARVPa8-iAOLZA",
+          "title": "松本城",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒390-0873 長野県松本市丸の内４−１",
+            "primary_type": "城"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfNp1Kd5Z9n83RHRwsPasWdKhxkS_h0D8W6j1JRspMo1Beo8nxwvUPOHjtf7630ARLEaCZUnWl1pOYcnF1EdsWktztBWSFTDhg6A-75FVOYEER_P-3A5owHpuV02p11m8DzWhyw1puZ4SAy=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "政権一撃", "uri": "https://maps.google.com/maps/contrib/117304497556540098530" }
+            ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=10388975450222032468&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-13T05:53:46+00:00" },
+          "researcher_note": "大天守と乾小天守を渡櫓で結ぶ複合連結式天守を持つ城として「松本城」検索で合致。"
+        },
+        {
+          "cand_id": "arch-03",
+          "source_api": "google_places",
+          "source_id": "ChIJWco6Ag70QDURMOTNdshmi14",
+          "title": "熊本城",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒860-0002 熊本県熊本市中央区本丸１−１",
+            "primary_type": "城"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeZPLJxKGMKdnLHhncZJ58l-77DpelizNmwYM4YweNKQP1siNOgjg7pTfopPhPI-SmbpOHhg6iHByKKMiOX-uiiyl-i-cYaFGzpjWhOlLlyjxPN2Af3R-jlL7oOK77kmLa1I3p9RS0Mw5U=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "Ugandan Knuckles", "uri": "https://maps.google.com/maps/contrib/103547288872315708723" }
+            ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=6812651872500704304&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-13T05:53:46+00:00" },
+          "researcher_note": "大天守と小天守が並び建つ城として「熊本城」検索で合致。両天守とも2016年熊本地震後に復旧済み。"
+        },
+        {
+          "cand_id": "arch-04",
+          "source_api": "google_places",
+          "source_id": "ChIJse-wx8t2A2ARd6Z1knjp07k",
+          "title": "名古屋城",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒460-0031 愛知県名古屋市中区本丸１−１",
+            "primary_type": "城"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfZ0ciB1iBvj5m6aAfzjodGpRso83p3Nq0aDmrqF8pZFTSx-iw7WSobA0vZaWzZtb1ilA0kjQtntCasHzaAgOmqoN7ivhRMpCHBz1lGePj_4zj7VtfDKYlbhW_XyIDQCKaXQpjUxZrVFiXB=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "Rem Ka", "uri": "https://maps.google.com/maps/contrib/108177393926282249888" }
+            ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=13390302821165147767&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-13T05:53:46+00:00" },
+          "researcher_note": "大天守と小天守を橋台で結ぶ構造を持つ城として「名古屋城」検索で合致。大天守は非公開中(木造復元計画)だが小天守との対構造自体は史実として確認できる。"
+        },
+        {
+          "cand_id": "arch-05",
+          "source_api": "google_places",
+          "source_id": "ChIJxdJgocGyAGARk2yAa2IxAOE",
+          "title": "和歌山城",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒640-8146 和歌山県和歌山市一番丁３−３",
+            "primary_type": "城"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeRvITkR7gSvWUw57nFZVraCnSR5uJO_n6qqZWsR7mC2-o6AA3TrLC6no31i78DF-1TiSrqCmXJS8_vWG3vrtpEzgVJQEtDSAoWUlOebRYlLnnvlRVb1jflRcXkiDjs9FyDab1fVLvBwiwR=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "Benjamin Chou", "uri": "https://maps.google.com/maps/contrib/106129137391605040206" }
+            ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=16213012957313920147&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-13T05:53:46+00:00" },
+          "researcher_note": "大天守・小天守・櫓を多門櫓で連結する連立式天守を持つ城として「和歌山城」検索で合致。"
+        },
+        {
+          "cand_id": "arch-06",
+          "source_api": "google_places",
+          "source_id": "ChIJG4z5T-vlTzURgnujh60lGEo",
+          "title": "松山城",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒790-0008 愛媛県松山市丸之内１",
+            "primary_type": "城"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf6Lx99jbBlTfiigwan_0syLAsOtmESnMJHMLjJV0y_YClJnw4-dQwkj3RIJDswFp8DTIetjQMay2Ks78ldaQpzHtP324PFuTKDDxuNApYuVz5TTdFfb0BsMRTbmVliRt_99LtW=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "Hatakeyama Hiroshi", "uri": "https://maps.google.com/maps/contrib/113488684995835987335" }
+            ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=5339058785482931074&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-13T05:53:46+00:00" },
+          "researcher_note": "大天守に小天守・隅櫓を渡櫓で結ぶ連立式天守を持つ城(伊予松山城)として「松山城 愛媛」検索で合致。"
+        }
+      ]
+    },
+    {
+      "genre": "restaurant",
+      "candidates": [
+        {
+          "cand_id": "rest-01",
+          "source_api": "google_places",
+          "source_id": "ChIJd-mrX9qMGGARsgwCXEXM4Iw",
+          "title": "大戸屋ごはん処 新宿東口中央通り店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒160-0022 東京都新宿区新宿３丁目３４−１１ ピースビル 2F",
+            "primary_type": "和食店"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcba6e17A6JpOyoJYxFY-l3AqLFjkogNyhv9X5eYYPP3_ZDXIYS4tJ88x666s2mgG7BVRbPcadafrIVZq-efhObr9KEyNPy6yq44Mog5aF5j0jEJ2W0fAttmiwnn65OIL-NGQza=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "ぴぴねこ", "uri": "https://maps.google.com/maps/contrib/115365209007991200015" }
+            ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=10151338158361545906&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-13T05:54:20+00:00" },
+          "researcher_note": "定食のご飯を大盛・並盛・小盛から選べることで知られる和食チェーン「大戸屋」の一店舗として「大戸屋」検索で合致。量の呼称自体はPlacesレスポンスには含まれず、メニュー面の確認は編集部判断を要する。"
+        },
+        {
+          "cand_id": "rest-02",
+          "source_api": "google_places",
+          "source_id": "ChIJ5Wn4iJwIAWARZGIwlcLCKAs",
+          "title": "やよい軒 四条烏丸店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒600-8314 京都府京都市下京区四条通西洞院東入新釜座町７１６−１ ２",
+            "primary_type": "和食店"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcpa5_YvJmXtmSCc2kDrNJQ3NU-tuUjGvTKER6AbaiafIozWmUzycJC8TqyZ-eM78pXYQ8PKgGOepNBY3N1csNoOPjoOpUEIn_NA_fQ08psKMOzRtHO_OBWtkHCiVjxuVO-Bc993iCzZiQq=s4800-w1080",
+            "source": "google-places",
+            "attributions": [
+              { "name": "やよい軒 四条烏丸店", "uri": "https://maps.google.com/maps/contrib/101517524384321111153" }
+            ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=804106674468053604&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-13T05:54:20+00:00" },
+          "researcher_note": "大戸屋と同様にご飯の量を大盛・並盛・小盛から選べる定食チェーン「やよい軒」の一店舗として検索。"
+        },
+        {
+          "cand_id": "rest-03",
+          "source_api": "google_places",
+          "source_id": "ChIJ4zdU2pDYGGARLvX2DmWsCk4",
+          "title": "古都",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒358-0005 埼玉県入間市宮前町１２−１１",
+            "primary_type": "和食店"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdaEanVf_RblmIkq0fbIGjq7nfX1HpHYGElr9Amgm78cskGhvmEEeRWh65-dC7ZRMBb8suh2ap-Z96GbRtPY4zQMh6c_DQJPkBkRGzSGKHf8S9Jy3X2jN969xzMJTks4vAelf3wOLWPa8Fz=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "SIERRA TANGO", "uri": "https://maps.google.com/maps/contrib/104969254961373867152" }
+            ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=5623496634768225582&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-13T05:54:20+00:00" },
+          "researcher_note": "「大盛り 小盛り 定食」検索で直接合致した和食店。品書きの量呼称の実態は現地メニュー確認待ち。"
+        },
+        {
+          "cand_id": "rest-04",
+          "source_api": "google_places",
+          "source_id": "ChIJRQLE-fSPAGARPjFF6e8CQqA",
+          "title": "讃岐うどん 讃松庵",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒652-0847 兵庫県神戸市兵庫区切戸町６−１８",
+            "primary_type": "和食店"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf_nrp4d6BG4e_CH8kO8QNpfIqE30SeRHvMMFloYzFF33as64CgIPhrMpjzBhRthWf2WjNCQ_0l10K-0vnBTODCKO05dFUw09b3kBK4jeJt4sCZI-UB7bJnpwHru706HQHCHdaK5xCh4eF9=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "inoch0818", "uri": "https://maps.google.com/maps/contrib/101407539502972879341" }
+            ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=11547795623965438270&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-13T05:54:20+00:00" },
+          "researcher_note": "「うどん 大盛り 小盛り」検索で直接合致した讃岐うどん店。麺の量呼称の実態は現地メニュー確認待ち。"
+        },
+        {
+          "cand_id": "rest-05",
+          "source_api": "google_places",
+          "source_id": "ChIJH6lFi5QIAWARObR9j_xpwmU",
+          "title": "松屋 四条河原町店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒604-8033 京都府京都市中京区奈良屋町305番地",
+            "primary_type": "和食店"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcQoO-NBE48AgJ2BtyyRjhRyyd1khdcYiYBizgold-N0HXACwzYGkeAeY7FawLzJRFVdCz94ySv616ACvYAH-O2MjFpQPJxD7gYQ_HCAaPfjUqh4WWq-7NgmhPfep6zDUhWEss=s4800-w687",
+            "source": "google-places",
+            "attributions": [
+              { "name": "松屋 四条河原町店", "uri": "https://maps.google.com/maps/contrib/110090035030218121801" }
+            ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=7332539676772643897&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-13T05:54:20+00:00" },
+          "researcher_note": "並盛・大盛など相対呼称の品書きで知られる牛めしチェーン「松屋」の一店舗。小盛相当の呼称(ミニ)の有無は現地確認待ち。"
+        },
+        {
+          "cand_id": "rest-06",
+          "source_api": "google_places",
+          "source_id": "ChIJo7Ejm1_hVDURKn7Rc5kGmTQ",
+          "title": "すき家 姫路辻井店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒670-0083 兵庫県姫路市辻井５丁目９−１０",
+            "primary_type": "和食店"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLclKlTt83VNK4grabXkZfCYAaA6jXxWWiyGH7HuxyJjPD9CWbXE--eYeebY0cmSNDI9dtClYSrpK-TkXYTJNxooYSIi7jpccJFODukzOqR8RbzXlL3NG5Zwz24nqIGhRPU4yrRVRA=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "てれすこすてれんきょ", "uri": "https://maps.google.com/maps/contrib/106662840655291512861" }
+            ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=3790067817551855146&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-13T05:54:20+00:00" },
+          "researcher_note": "並盛・大盛・メガ盛など相対呼称の品書きで知られる牛丼チェーン「すき家」の一店舗として検索。"
+        },
+        {
+          "cand_id": "rest-07",
+          "source_api": "google_places",
+          "source_id": "ChIJXQZDyr6LGGARV1ijEtjXegg",
+          "title": "吉野家 渋谷宮益坂店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒150-0002 東京都渋谷区渋谷２丁目１９−１７ 第１０６東京ビル",
+            "primary_type": "和食店"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeQM_CCivgEj1Nz4L-2Gm8s1uq8hbACQcpvTUb7vvWQmjvSHW7oIkM3F14Nmjf600ZQoCS06KkBCTLW3E4ZjqQdhwaZ_-FJPEIvEUH1XadM4V4q_dYrpsupfaRppRQ98hEJTdQRFw=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "吉野家 渋谷宮益坂店", "uri": "https://maps.google.com/maps/contrib/104977050237906409951" }
+            ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=611038022487726167&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-13T05:54:20+00:00" },
+          "researcher_note": "並盛・大盛・特盛の相対呼称の品書きで知られる牛丼チェーン「吉野家」の一店舗として検索。"
+        },
+        {
+          "cand_id": "rest-08",
+          "source_api": "google_places",
+          "source_id": "ChIJzcnx7-mLGGARvVKLvyFl0ws",
+          "title": "日高屋 新橋駅前店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒105-0004 東京都港区新橋３丁目２５−１９",
+            "primary_type": "中華料理店"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcH1zpzl3KDkr2bAg6Q-H-m0FRXIC6U2LiZMK6Br2-TPorN6_O6tLhSvtDcTFw1YoSvwQ0Ggoddb10JpcwU0ePugU93nMYhIsfBeSz2aDsi-6d3Z4BeyTrq3xcMCl2HtaRpHidNRuwA0O45=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "¡Vamos!", "uri": "https://maps.google.com/maps/contrib/113504838925999761121" }
+            ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=852135950125060797&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-13T05:54:20+00:00" },
+          "researcher_note": "「ラーメン 大盛り 小盛り」検索の派生で見つかった中華麺チェーン「日高屋」の一店舗。量呼称の実態は現地メニュー確認待ち。"
+        }
+      ]
+    },
+    {
+      "genre": "poetry",
+      "candidates": [
+        {
+          "cand_id": "poetry-01",
+          "source_api": "ndl+openbd",
+          "source_id": "9784044002749",
+          "title": "俳句歳時記. 冬",
+          "creator": "KADOKAWA",
+          "year": 2018,
+          "publisher": "KADOKAWA",
+          "meta": {
+            "series": "[角川ソフィア文庫] ; [D109-9]",
+            "edition": "第5版"
+          },
+          "links": [
+            { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I029320043", "kind": "reference" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-13T05:55:12+00:00" },
+          "researcher_note": "角川ソフィア文庫版の冬の巻(第5版)。「俳句歳時記 第五版」検索で合致。冬の部に大雪・小雪とも季語として並んで収録される歳時記。openBDに書影なし。"
+        },
+        {
+          "cand_id": "poetry-02",
+          "source_api": "ndl+openbd",
+          "source_id": "9784044003869",
+          "title": "俳句歳時記. 冬",
+          "creator": "KADOKAWA",
+          "year": 2018,
+          "publisher": "KADOKAWA",
+          "meta": {
+            "edition": "第5版 大活字版"
+          },
+          "links": [
+            { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I029330932", "kind": "reference" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-13T05:55:12+00:00" },
+          "researcher_note": "poetry-01と同一内容の大活字版。「俳句歳時記 第五版」検索で合致。openBDに書影なし。"
+        },
+        {
+          "cand_id": "poetry-03",
+          "source_api": "ndl+openbd",
+          "source_id": "9784044065072",
+          "title": "今はじめる人のための俳句歳時記",
+          "creator": "角川学芸出版",
+          "year": 2011,
+          "publisher": "角川グループパブリッシング",
+          "meta": {
+            "series": "角川文庫",
+            "edition": "新版"
+          },
+          "links": [
+            { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000011302326", "kind": "reference" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-13T05:58:47+00:00" },
+          "researcher_note": "四季+新年を1冊に収めた全季版の歳時記(622p)。「俳句歳時記 冬 KADOKAWA」検索で合致。全季収録のため冬の部に大雪・小雪とも収録されているとみられるが、個別季語の掲載有無はNDL/openBDのメタデータからは確認できていない。openBDに書影なし。"
+        }
+      ]
+    }
+  ],
+  "ng": [
+    {
+      "hacchu": "poetry: 歳時記・季寄せの類から、大雪と小雪が並んで収録されている一冊を選ぶ発注",
+      "reason": "角川ソフィア文庫版『俳句歳時記』冬の巻(第5版・通常版/大活字版)および角川文庫版『今はじめる人のための俳句歳時記』(全季版)の計3点をISBN照合済みで確保。他に平凡社『花鳥俳句歳時記』・角川学芸出版『角川俳句大歳時記』のシリーズ(いずれも季別分冊)も実在確認したが、NDLサーチのレート制限により該当する冬の巻のISBNを本セッション内で特定しきれず、候補として追加できなかった。"
+    }
+  ]
+}
