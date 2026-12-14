@@ -1,0 +1,426 @@
+{
+  "vol": 124,
+  "genres": [
+    {
+      "genre": "architecture",
+      "candidates": [
+        {
+          "cand_id": "arc-01",
+          "source_api": "google_places",
+          "source_id": "ChIJ0YwG28aOGGARvRKAXIBWqNk",
+          "title": "雷門",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒111-0032 東京都台東区浅草２丁目３−１",
+            "primary_type": "仏教寺院"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcrLYx0OzELWIgnNMcMJD4y6LtK2LfuQo9gZ98wep3ztb1acKb3yII6fCi7gAJ_wC_Y5G_bVNFO-8kU5RLy-OgUvDkC5T-VJ9vYVRlpvv3r-TvqDBrDIKP_bnz1puktkOGp0pg=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "Diego Silva", "uri": "https://maps.google.com/maps/contrib/101293767196911187622" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=15683880811625452221&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-14T05:27:23+00:00" },
+          "researcher_note": "浅草寺の山門。Placesレスポンスは所在地・写真のみで扁額の銘文内容は含まれない点に留意。"
+        },
+        {
+          "cand_id": "arc-02",
+          "source_api": "google_places",
+          "source_id": "ChIJNSAhU8WmH2ARfvrLWWKlxeY",
+          "title": "陽明門",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒321-1431 栃木県日光市山内２３０１ 日光東照宮内",
+            "primary_type": "神社"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdsFxuMACeFSfQbAScniJjs1_9m5cQwmdd87lsg-YSU9n2fReTHkfuQAfXgebxXCwN8XS-ejzgrs6HGlwC_jKvL4hnfRTmHUwyXMzhOV6H8VczHN4bkOx3Sg_34p1kX6tLaUbs=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "カピバラ飼育員", "uri": "https://maps.google.com/maps/contrib/105192006810295476566" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=16628879040967342718&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-14T05:27:23+00:00" },
+          "researcher_note": "日光東照宮の中心をなす門。扁額の銘文内容はPlacesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "arc-03",
+          "source_api": "google_places",
+          "source_id": "ChIJaVf1FhCLImARQrmJujm0uwk",
+          "title": "成田山新勝寺 総門",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒286-0023 千葉県成田市本町３４７",
+            "primary_type": "仏教寺院"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe6ibdsMys_5URtxzPgSfpUSv0je0C1IxDTo-FU_JXucPiKuKfuvnC4Pbe9mYvlFbMGOlgnJ2F3x4TenUnEfjX-KQ_XZyBnyjmu9lffqZV1AIfXozcESJabvO7-9ZwN-RgB3FRppXDf9NOs=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "takeo sekiguchi", "uri": "https://maps.google.com/maps/contrib/113093579386353171910" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=701352327021967682&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-14T05:27:23+00:00" },
+          "researcher_note": "成田山新勝寺の総門。扁額の銘文内容はPlacesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "arc-04",
+          "source_api": "google_places",
+          "source_id": "ChIJQ27bK3UJAWARq1tCVNRG_Ug",
+          "title": "三門",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒606-8435 京都府京都市左京区南禅寺福地町",
+            "primary_type": "仏教寺院",
+            "note": "南禅寺の三門(検索語:「南禅寺 三門」)"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd9q-NAG0B8Y2Ie341AzN949IZG1eg2lfhNvrZQRnXyfR28tZK8tD2Qt3mGQuUp-jwLFCpbwvaiat52Fd5j3fUYgm_osUpCsXS5LENz4pQ9CWjfxU1AjxWFco3dSsMmDFAhD2LagIvuEYX5=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "Michael Brand", "uri": "https://maps.google.com/maps/contrib/104149604769697982008" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=5259437817599253419&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-14T05:27:23+00:00" },
+          "researcher_note": "南禅寺の三門。扁額の銘文内容はPlacesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "arc-05",
+          "source_api": "google_places",
+          "source_id": "ChIJCRtIurtFGGARwtjqMlzCGYs",
+          "title": "三門",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒247-0062 神奈川県鎌倉市山ノ内８",
+            "primary_type": "仏教寺院",
+            "note": "建長寺の三門(検索語:「建長寺 山門」)"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfPRuM9kUe8ByjytPMHr2Sd-JcwRkr5IKuAvrBkxeHTp0MlShN1dcEjLIKL6F26I1MDXiIzCR4dJ4AW4uyOekAtyB_Lpr8MThvKzg4dyUTUDvFzbXkuh_mZqcYlTlKITM7koPLL_KWlpzPv=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "ZP yomo", "uri": "https://maps.google.com/maps/contrib/115613716226254317802" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=10023256146936780994&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-14T05:27:23+00:00" },
+          "researcher_note": "建長寺の三門。扁額の銘文内容はPlacesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "arc-06",
+          "source_api": "google_places",
+          "source_id": "ChIJGQWot0APAWARU7akl2krPQo",
+          "title": "三門",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒605-0981 京都府京都市東山区本町１５丁目",
+            "primary_type": "仏教寺院",
+            "note": "東福寺の三門(検索語:「東福寺 三門」)"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc_HH8_avQMEMLP5KIqZ-brevx4slt1JJiYVuu05z6XVmIewYRagwqdfZP5kzOQPk-Cf_d8RPPHP_BnwIESqW5yL_r0LzzjchUr6fQDj74yxo21w8fuEajSKIpAZAzEgBhQ3e4=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "N K", "uri": "https://maps.google.com/maps/contrib/117064097752561368325" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=737793646474344019&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-14T05:27:23+00:00" },
+          "researcher_note": "東福寺の三門(国宝)。扁額の銘文内容はPlacesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "arc-07",
+          "source_api": "google_places",
+          "source_id": "ChIJ1bK5J7-LGGARTbalL9Aeizg",
+          "title": "三解脱門",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒105-0011 東京都港区芝公園４丁目７",
+            "primary_type": "仏教寺院",
+            "note": "増上寺の三解脱門"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeHKf9FPqwQgaiJ5x9c12V8Nm4thEH6GgP_WUjXPu4-8zD1984CIMxs9B5eGuXzkNJF7EAILRMAwskn9JKYA7LGPpHblAyIOUl6uvYQvOGnl6veFGIU6l6OxRTnxseTX-ci7u3Qaw=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "N", "uri": "https://maps.google.com/maps/contrib/115868126732933610629" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=4074384167388165709&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-14T05:27:23+00:00" },
+          "researcher_note": "増上寺の三解脱門。扁額の銘文内容はPlacesレスポンスに無く未確認。"
+        }
+      ]
+    },
+    {
+      "genre": "book",
+      "candidates": [
+        {
+          "cand_id": "bok-01",
+          "source_api": "ndl+openbd",
+          "source_id": "9784579501939",
+          "title": "相田みつを肩書きのない人生",
+          "creator": "相田みつを 著,相田一人 編",
+          "year": 2014,
+          "publisher": "文化学園文化出版局",
+          "meta": { "ndc9": "728.21" },
+          "links": [
+            { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I025457368", "kind": "catalog" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-14T05:30:00+00:00" },
+          "researcher_note": "NDC9「728.21」(書道)分類。題字が揮毫由来の意匠であるかは本文の実物確認が要る。openBDのcoverは空文字のためimage無し。"
+        },
+        {
+          "cand_id": "bok-02",
+          "source_api": "ndl+openbd",
+          "source_id": "9784901330916",
+          "title": "いい名",
+          "creator": "紫舟 書,「いい名」取材チーム 文",
+          "year": 2007,
+          "publisher": "子どもの未来社",
+          "meta": { "ndc9": "288.12" },
+          "image": { "url": "https://cover.openbd.jp/9784901330916.jpg", "source": "openbd" },
+          "links": [
+            { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000009131979", "kind": "catalog" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-14T05:29:08+00:00" },
+          "researcher_note": "openBDの内容紹介によれば、朝日新聞連載の112人の人生と書家・紫舟の文字によるコラボレーション。紫舟はNHK番組題字等も手がける書家(openBDの紹介文より)。装丁の題字が本書の顔として機能しているかは実物確認が要る。"
+        },
+        {
+          "cand_id": "bok-03",
+          "source_api": "ndl+openbd",
+          "source_id": "9784333025985",
+          "title": "海のうた山のこえ : 書家・金澤翔子祈りの旅",
+          "creator": "金澤泰子, 金澤翔子 著",
+          "year": 2013,
+          "publisher": "佼成出版社",
+          "meta": { "ndc9": "728.216" },
+          "links": [
+            { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I024321472", "kind": "catalog" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-14T05:30:00+00:00" },
+          "researcher_note": "書家・金澤翔子の揮毫と歩みを綴る一冊。題字そのものが本の顔である度合いは一次ソースからは未確認で、編集部での確認が要る。openBDのcoverは空文字のためimage無し。"
+        }
+      ]
+    },
+    {
+      "genre": "restaurant",
+      "candidates": [
+        {
+          "cand_id": "res-01",
+          "source_api": "google_places",
+          "source_id": "ChIJY57SxceOGGAR5p8zPgOh_p4",
+          "title": "駒形どぜう 本店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒111-0043 東京都台東区駒形１丁目７−１２",
+            "primary_type": "和食店"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcWZ7trQb73ayjaOcg3DfuzMN6wHJW0gFwF9K0FG_O_yVCblp6YlTSRn6WRr5g1eHXR0CkN2XArJeKAIW0xglZxkL5e3p76LZgKMztoVpl4rrhyt-E8rTs1ToMOeYMfhO8mcfIqdWv39npj=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "駒形どぜう 本店", "uri": "https://maps.google.com/maps/contrib/100757614160252523664" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=11456771537377664998&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-14T05:27:52+00:00" },
+          "researcher_note": "どぜう料理の老舗。創業年・屋号文字の揮毫者はPlacesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "res-02",
+          "source_api": "google_places",
+          "source_id": "ChIJDz-xgyCMGGARTTlkSDiqvr8",
+          "title": "伊豆榮 本店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒110-0005 東京都台東区上野２丁目１２−２２",
+            "primary_type": "和食店"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeqtHVNlo8PWSc5pYPpLjTXJM2kI0ORQzhHClB4r6Fv8XbxQv3dUcGynQGWRXMwrxGumm7flW5YwbDCgUxTL4rKRvRi2sYtK8nxwWAUMhEIM2nl1gljGuGuF_HLrofiL0LJ43pujmDNgHJA=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "Deok Woo Kim", "uri": "https://maps.google.com/maps/contrib/106464127920542779968" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=13816667865528678733&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-14T05:32:52+00:00" },
+          "researcher_note": "上野のうなぎ料理の老舗。創業年・屋号文字の揮毫者はPlacesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "res-03",
+          "source_api": "google_places",
+          "source_id": "ChIJreMNLr2LGGARZuiWrMEdha8",
+          "title": "五代目 野田岩 麻布飯倉本店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒106-0044 東京都港区東麻布１丁目５−４",
+            "primary_type": "和食店"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf1PMmpeeh3kaUI4wcTc59jCn2ouBkK9h6WC0_vS11zQaFn_qLpPLVSUVUKjjFhXjeZU67BzuJz7TzbIkCbT-jJsB_U3Dq5gFdC49_9X-3SerVv9Hhmkbt_2Yur5-xE75dEq_-d=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "いであidea522", "uri": "https://maps.google.com/maps/contrib/105197261424325908683" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=12647547846201370726&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-14T05:27:52+00:00" },
+          "researcher_note": "「五代目」を名に持つうなぎ料理の老舗(店名はタイトルの通り)。創業年・屋号文字の揮毫者はPlacesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "res-04",
+          "source_api": "google_places",
+          "source_id": "ChIJywjRNAOMGGARCM7IpPYytRQ",
+          "title": "いせ源",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒101-0041 東京都千代田区神田須田町１丁目１１−１",
+            "primary_type": "シーフード・海鮮料理店"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc2ApK5aJElmDXWDccgG-Ik-4BjWSE-f7ZGLh42293d7stxep98hAhgCN6ugbjjz-PrvZdLiDud0MVc_jHtiKDnBvt1ipGxj_dl3AhTILHsbDOxSP0sxg4VjyQ1qVcAIgA334w=s4800-w900",
+            "source": "google-places",
+            "attributions": [
+              { "name": "いせ源", "uri": "https://maps.google.com/maps/contrib/115342010469941815304" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=1492154886451154440&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-14T05:27:52+00:00" },
+          "researcher_note": "あんこう鍋料理の老舗。創業年・屋号文字の揮毫者はPlacesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "res-05",
+          "source_api": "google_places",
+          "source_id": "ChIJOVajM56LGGARz8yztBKxm0I",
+          "title": "総本家更科堀井 本店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒106-0046 東京都港区元麻布３丁目１１−４",
+            "primary_type": "レストラン"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcsOJJ-PEKr6SzAovm4pYGHnuJEFosAvzomHYj1sYTtRbSRWT5wK2IU6x6_5HsGLdhRjpyfWj0XWKm0NBxSXgG5Am1SeXzsFrh9F2BU6MXFDbrywyISh8DWV292XMnm4LjYIYPgnJ2eJ5Ce=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "五百部恵作", "uri": "https://maps.google.com/maps/contrib/107539311144415609594" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=4799624521792605391&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-14T05:27:52+00:00" },
+          "researcher_note": "蕎麦の老舗。「総本家」を名に持つ(店名はタイトルの通り)。創業年・屋号文字の揮毫者はPlacesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "res-06",
+          "source_api": "google_places",
+          "source_id": "ChIJQ3MESwOMGGARX99d47o0V6k",
+          "title": "神田まつや 本店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒101-0041 東京都千代田区神田須田町１丁目１３",
+            "primary_type": "レストラン"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdCB7OtiQlb7mQSKcY2J8_vwwQldOU8zzO3NRvcZJLjV5VS5NgwOHYwh-vc_qaeYKaVFlcuCiLCigNw13TK1wpvs1fN4ZoJ0Frpth3Y9N0EYX_HV4Y5N0vWWhMtX6V8NHuQe0q3=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "noro si", "uri": "https://maps.google.com/maps/contrib/113927926971366832354" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=12202279692666789727&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-14T05:27:52+00:00" },
+          "researcher_note": "神田須田町の蕎麦老舗。創業年・屋号文字の揮毫者はPlacesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "res-07",
+          "source_api": "google_places",
+          "source_id": "ChIJw5-sbOAIAWAR3IVM2hFyg5A",
+          "title": "懐石料理 瓢亭",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒606-8437 京都府京都市左京区南禅寺草川町３５",
+            "primary_type": "高級料理レストラン"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLccRGQoGu6FMZGjbT8JOYm7xnIbbJpiOeFnnUI6zg4_KJYpaBP0LulZUv6hy5aiXuq6ymmbs6ReBBuiC7ZaK3gruV3hqmhVjM-HG-_Ndo_5VPfQB7kPSTnxUeKHdVf27VEhaOcs_2pl2-E=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "弁天", "uri": "https://maps.google.com/maps/contrib/113995771695250311926" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=10413292184413177308&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-14T05:27:52+00:00" },
+          "researcher_note": "primary_typeは「高級料理レストラン」。南禅寺門前の懐石料亭。創業年・屋号文字の揮毫者はPlacesレスポンスに無く未確認。"
+        }
+      ]
+    }
+  ],
+  "ng": [
+    {
+      "hacchu": "book: 装丁や扉に大きく記された題字が本の内容そのものの顔になっている一冊",
+      "reason": "NDLサーチがこの工程中、断続的に HTTP 429(レート制限)を返し続けたため、候補を5点まで広げることができなかった。確保できた3点はいずれもopenBDで実在確認済みである。"
+    }
+  ]
+}
