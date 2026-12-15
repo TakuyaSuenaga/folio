@@ -1,0 +1,362 @@
+{
+  "vol": 125,
+  "genres": [
+    {
+      "genre": "architecture",
+      "candidates": [
+        {
+          "cand_id": "arc-01",
+          "source_api": "google_places",
+          "source_id": "ChIJQwJLmGuMGGARZaD_O7oWHPI",
+          "title": "田安門",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒102-0091 東京都千代田区北の丸公園２−５",
+            "primary_type": "史跡",
+            "note": "江戸城田安門(検索語:「江戸城 田安門」)"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjSA18FVZIxbFHm3RVrHfhoBW6lXxM29N-i5EL_K3TKTg392_YjLRELoAQltw-9lusULrfTNtJtNXrkf3Sm-Zha7PO-4-2BBT02EXGiE4aZAAulgYFFgZFdr8y6l2DTs6txhFgO=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "Kumohayuni 44802", "uri": "https://maps.google.com/maps/contrib/116952399789941730904" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=17445844045652795493&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-15T11:50:58+00:00" },
+          "researcher_note": "江戸城北の丸の高麗門・渡櫓門からなる現存門。枡形を構成する二重の門かどうかはPlacesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "arc-02",
+          "source_api": "google_places",
+          "source_id": "ChIJnTMAQZcHAWARE9wQeAM_HzA",
+          "title": "東大手門",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒604-8301 京都府京都市中京区二条城町",
+            "primary_type": "",
+            "note": "二条城東大手門(検索語:「二条城 東大手門」)"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgZYBEdKRa2XdQ3hIkdo0F5RcY053ZqK7loUPzZxrSjv8rb1AlCCsk_epRnoITnDm2WO-HeNofXrHnCCMAmqKLNXRMWrtzKy6Q8PRDVnR6SneZ47kt-eVe8fUXenm201PE0RytMJw=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "Michael Medlock", "uri": "https://maps.google.com/maps/contrib/106043472257921552893" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=3467559522230393875&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-15T11:50:58+00:00" },
+          "researcher_note": "二条城の正門。高麗門と櫓門の間に枡形空間を持つ構成で知られるが、枡形の寸法等はPlacesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "arc-03",
+          "source_api": "google_places",
+          "source_id": "ChIJbcVqGADVA2ARml7LgMT_jDo",
+          "title": "天秤櫓",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒522-0061 滋賀県彦根市金亀町１",
+            "primary_type": "城",
+            "note": "彦根城天秤櫓(検索語:「彦根城 天秤櫓」)"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiY4AAwk4CjRgWiCzmknDFIOFXsS8At-p75XVgk8Dqdc9zf9VbVCmfIkJ0Wc5yQys0dQY27GzOnCzILs2ogtjbQVlEmIJIlaJGGgUOGjQ568WDDCWS_i_L_PXLy6h7e963pvdo0pWIEAC_T=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "Takafumi Hirotani", "uri": "https://maps.google.com/maps/contrib/114339338023340916671" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=4219028170378796698&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-15T11:50:58+00:00" },
+          "researcher_note": "大堀切に架かる廊下橋の先に建つ櫓門。橋を渡らせてから折り返させる動線の詳細はPlacesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "arc-04",
+          "source_api": "google_places",
+          "source_id": "ChIJPet-w4Iz-F8RxVviBOYM3UM",
+          "title": "石川門",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒920-0937 石川県金沢市丸の内１−１",
+            "primary_type": "城",
+            "note": "金沢城石川門(検索語:「金沢城 石川門」)"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjgeoFyhUu3YfVlkYlnFmZTu5-kM2LyJSj8-Z97T8TJCB8we5_tCjYkfud1zFlBUaX-hL_jp1DrwXMWRLYUsH3mHvUg7X9Y-FELXlD2DyRIZOjih6HwiwyvfHOhz1VboXC5IZE=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "欠重樹", "uri": "https://maps.google.com/maps/contrib/115813443152176429049" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=4890078952458181573&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-15T11:50:58+00:00" },
+          "researcher_note": "一の門・二の門と石垣に囲まれた枡形で構成される金沢城の搦手門。枡形内の寸法等はPlacesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "arc-05",
+          "source_api": "google_places",
+          "source_id": "ChIJzQlMXYUOHWARuLQ5meGTcCM",
+          "title": "太鼓門",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒390-0873 長野県松本市丸の内４−１",
+            "primary_type": "城",
+            "note": "松本城太鼓門(検索語:「松本城 黒門枡形」)"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhwaXwgczp3QnfkN2DzFSXb86Ba57knKb9mGtVayh0foJngYyRZ_QwLT5HTMg64yh_ntG_C20yNabVUx-H57pdBQ_-9rWh4W6H_jmqNPTuxDdm_9I_M3bLosig4ROwDVQMQKHL9=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "Tsutomu Soejima", "uri": "https://maps.google.com/maps/contrib/117113297418909482564" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=2553703585866691768&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-15T11:51:17+00:00" },
+          "researcher_note": "松本城二の丸の枡形門の一つ。黒門枡形を検索語にしたがヒットしたのは太鼓門で、両者の関係はPlacesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "arc-06",
+          "source_api": "google_places",
+          "source_id": "ChIJD_CSJuV3A2ARb2GAHCAleTQ",
+          "title": "表二之門",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒460-0031 愛知県名古屋市中区本丸１−１",
+            "primary_type": "史跡",
+            "note": "名古屋城表二之門(検索語:「名古屋城 枡形」)"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi1BOHSIM3wZiOfN48uwlKdgf21mj_TMrZqa5cfqLX3iiVbegcONUTXU1wolA20IgzlV5JFlmAiQhoerf9USM6iRUgjnixc4QA1hYceu1hid9OipL_ooQi9TFeZC5WUMHyVqw8P5Q=s4800-w949",
+            "source": "google-places",
+            "attributions": [
+              { "name": "amsang04", "uri": "https://maps.google.com/maps/contrib/106622994131327410977" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=3781094182001598831&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-15T11:51:17+00:00" },
+          "researcher_note": "名古屋城本丸の高麗門。奥の不明門との間に枡形を形成する配置で知られるが、枡形の規模はPlacesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "arc-07",
+          "source_api": "google_places",
+          "source_id": "ChIJAQAEfi3nAGARmAzuheclKUQ",
+          "title": "大手門",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒540-0002 大阪府大阪市中央区大阪城２−２",
+            "primary_type": "史跡",
+            "note": "大阪城大手門(検索語:「大阪城 大手門」)"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjNHL0VOe_ARezBanWtz7FdpU7ul0X_7_mB9FjyUuWAzaycxdwAAWPtW3F5vLvxwRxOYwBy91IgEKxuJuaDH6rZR0eC3IXnBRdBs9EWmGHJpWJK9-7EJsv_u1sa4tXHOuCGt62jew=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "ドーム!", "uri": "https://maps.google.com/maps/contrib/100342887344357745720" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=4911498544938880152&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-15T11:51:17+00:00" },
+          "researcher_note": "大阪城の正門。高麗門・渡櫓門と枡形石垣で構成される現存門だが、枡形内の折れの角度等はPlacesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "arc-08",
+          "source_api": "google_places",
+          "source_id": "ChIJO1NL5sIBm18Ri5alcA43mJw",
+          "title": "三の丸追手門",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒036-8356 青森県弘前市下白銀町１",
+            "primary_type": "史跡",
+            "note": "弘前城三の丸追手門(検索語:「弘前城 二の丸追手門」)"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg7MLVYbuYhr-ATRleAL3W09bMY47Ei63d6n7vDDOiMlATmggPg2Y8yM84TEIxsA0lhPRK5IvtAPmE2MH2H5oGUJtEJb949hGDYlxIwyFxzLjmA0Rsx1eTH6vXAMyyL2T2V_f8NPA=s4800-w800",
+            "source": "google-places",
+            "attributions": [
+              { "name": "風船願坊", "uri": "https://maps.google.com/maps/contrib/114215422041880400816" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=11283829401535747723&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-15T11:51:17+00:00" },
+          "researcher_note": "現存12天守の城のうち弘前城の三の丸正門。櫓門単体で検索ヒットし、枡形を構成する高麗門の有無はPlacesレスポンスに無く未確認。"
+        }
+      ]
+    },
+    {
+      "genre": "music",
+      "candidates": [
+        {
+          "cand_id": "mus-01",
+          "source_api": "itunes",
+          "source_id": 1674478708,
+          "title": "イムジン河 - Single",
+          "creator": "ザ・フォーク・クルセダーズ",
+          "year": 1969,
+          "publisher": "URC Records",
+          "meta": { "primaryGenreName": "J-Pop" },
+          "image": {
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/12/68/65/126865e7-d1d9-a863-8e7f-a618c7732130/4547366604399.jpg/600x600bb.jpg",
+            "source": "itunes"
+          },
+          "links": [
+            { "label": "iTunesで見る", "url": "https://music.apple.com/jp/album/%E3%82%A4%E3%83%A0%E3%82%B8%E3%83%B3%E6%B2%B3-single/1674478708?uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-15T11:52:35+00:00" },
+          "researcher_note": "「イムジン河」検索でヒット。原詩・原曲の経緯(言語圏・編成の変遷)はiTunesレスポンスに無く未確認。copyrightは「℗ 1969 URC Records」。"
+        },
+        {
+          "cand_id": "mus-02",
+          "source_api": "itunes",
+          "source_id": 1828891810,
+          "title": "Imjin River - Single",
+          "creator": "元ちとせ",
+          "year": 2025,
+          "publisher": "UNIVERSAL MUSIC LLC",
+          "meta": { "primaryGenreName": "ワールド" },
+          "image": {
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/15/71/32/157132f9-2c84-2589-c811-536ce0de1e4b/25UMGIM99127.rgb.jpg/600x600bb.jpg",
+            "source": "itunes"
+          },
+          "links": [
+            { "label": "iTunesで見る", "url": "https://music.apple.com/jp/album/imjin-river-single/1828891810?uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-15T11:52:35+00:00" },
+          "researcher_note": "同題の2025年版カバー。mus-01との関係(訳詞・編成の異同)はiTunesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "mus-03",
+          "source_api": "itunes",
+          "source_id": 1866647275,
+          "title": "夢千里/イムジン河 - EP",
+          "creator": "キム・ヨンジャ",
+          "year": 2002,
+          "publisher": "NIPPON CROWN Co., Ltd.",
+          "meta": { "primaryGenreName": "演歌" },
+          "image": {
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/78/31/a5/7831a579-06a0-809e-4b10-d044dda6f490/CRDN-839.jpg/600x600bb.jpg",
+            "source": "itunes"
+          },
+          "links": [
+            { "label": "iTunesで見る", "url": "https://music.apple.com/jp/album/%E5%A4%A2%E5%8D%83%E9%87%8C-%E3%82%A4%E3%83%A0%E3%82%B8%E3%83%B3%E6%B2%B3-ep/1866647275?uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-15T11:52:35+00:00" },
+          "researcher_note": "演歌歌手によるイムジン河収録EP。収録トラックの訳詞者等はiTunesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "mus-04",
+          "source_api": "itunes",
+          "source_id": 1537830243,
+          "title": "枯葉",
+          "creator": "ザ・グレイト・ジャズ・トリオ",
+          "year": 2005,
+          "publisher": "Sony Music Artists Inc.",
+          "meta": { "primaryGenreName": "ジャズ" },
+          "image": {
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/6e/19/ec/6e19ecaa-5d07-a0cc-06e7-c8db1474c3e8/jacket_VRXX00070B00Z_550.jpg/600x600bb.jpg",
+            "source": "itunes"
+          },
+          "links": [
+            { "label": "iTunesで見る", "url": "https://music.apple.com/jp/album/%E6%9E%AF%E8%91%89/1537830243?uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-15T11:52:35+00:00" },
+          "researcher_note": "「枯葉」検索でヒットしたジャズトリオ盤。原曲(仏語「Les Feuilles mortes」から英語版「Autumn Leaves」を経て定着した経緯)はiTunesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "mus-05",
+          "source_api": "itunes",
+          "source_id": 979089440,
+          "title": "枯葉",
+          "creator": "マッシモ・ファラオ・トリオ",
+          "year": 2015,
+          "publisher": "Venus Records, Inc.",
+          "meta": { "primaryGenreName": "ジャズ" },
+          "image": {
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fa/ba/a4/fabaa44b-ac3b-618c-b527-d7f6eaba20a3/4538182526705_cov.jpg/600x600bb.jpg",
+            "source": "itunes"
+          },
+          "links": [
+            { "label": "iTunesで見る", "url": "https://music.apple.com/jp/album/%E6%9E%AF%E8%91%89/979089440?uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-15T11:52:35+00:00" },
+          "researcher_note": "同題別盤。mus-04と同じく「枯葉」単題のジャズトリオ録音。"
+        },
+        {
+          "cand_id": "mus-06",
+          "source_api": "itunes",
+          "source_id": 1465042016,
+          "title": "Sukiyaki - EP",
+          "creator": "坂本九",
+          "year": 2011,
+          "publisher": "UNIVERSAL MUSIC LLC",
+          "meta": { "primaryGenreName": "歌謡曲" },
+          "image": {
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bb/db/74/bbdb74c6-cf97-8646-f65a-f0644c9aaaa4/16UMGIM58389.rgb.jpg/600x600bb.jpg",
+            "source": "itunes"
+          },
+          "links": [
+            { "label": "iTunesで見る", "url": "https://music.apple.com/jp/album/sukiyaki-ep/1465042016?uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-15T11:52:35+00:00" },
+          "researcher_note": "「上を向いて歩こう」の収録盤。海外流通時に英題「Sukiyaki」へ改題された経緯で知られるが、改題の経緯自体はiTunesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "mus-07",
+          "source_api": "itunes",
+          "source_id": 1552342578,
+          "title": "Ue O Muite Aruko (Sukiyaki) - Single",
+          "creator": "斉藤和義",
+          "year": 2021,
+          "publisher": "Victor Entertainment",
+          "meta": { "primaryGenreName": "J-Pop" },
+          "image": {
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/99/5f/14/995f14af-e628-d0a7-e02b-443dd16842d2/VEATP-38380.jpg/600x600bb.jpg",
+            "source": "itunes"
+          },
+          "links": [
+            { "label": "iTunesで見る", "url": "https://music.apple.com/jp/album/ue-o-muite-aruko-sukiyaki-single/1552342578?uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-15T11:52:35+00:00" },
+          "researcher_note": "「上を向いて歩こう」のカバー盤。タイトルに海外改題後の「Sukiyaki」を併記している点はmus-06と共通。"
+        }
+      ]
+    }
+  ],
+  "ng": [
+    {
+      "hacchu": "poetry: 本意を直接述べず、序詞や枕詞のような遠回りの導入を経て主題に至る和歌・俳句、またはその形式を解説する文献から一点",
+      "reason": "API障害。NDLサーチ opensearch が本工程中、「序詞」「枕詞」「和歌」等いずれのクエリに対しても断続的に HTTP 429(レート制限)および接続タイムアウトを返し続け、一度も正常応答(本文取得)を得られなかった。openBDは同時間帯に正常応答していることを9784003002018で確認済みであり、障害はNDL側に限定される。候補ゼロのため捏造せずng送りとする。"
+    }
+  ]
+}

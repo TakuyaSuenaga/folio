@@ -1,0 +1,69 @@
+{
+  "issue": {
+    "vol": 125,
+    "date": "2026-12-15",
+    "title": "迂回",
+    "lead": "情報も力も、正規の経路を直進して届くとは限らない。陸上自衛隊員の死は大臣へ直ちに届かず、報道を経てようやく上層部に明らかになり、別の事件では警察が病院の検視依頼によって事実を把握した。虎口の動線、転調の遠回り、本意を隠す序詞——目的地へ最短で向かわず、わざと遠ざかる構えのなかに、迂回という技術の系譜を読む特集。"
+  },
+  "items": [
+    {
+      "genre": "architecture",
+      "cand_id": "arc-03",
+      "sentei_riyu": "発注は『敵の直進を妨げるために動線を意図的に折り曲げる城郭の枡形・虎口構造』。候補群のうち枡形門が大半を占めるなかで天秤櫓を選んだのは、researcher_noteが『大堀切に架かる廊下橋の先に建つ櫓門。橋を渡らせてから折り返させる動線』と明確に動線そのものを記述しており、枡形内部の寸法等メタ外の推測に頼らず迂回の構造を書けるため。並置上の役割としては、三本(当初予定)の冒頭に置き、迂回を最も物理的・空間的な層——石と木で作られた回り道——として提示し、後続ジャンルが抽象化していく迂回像の基準点を作る。姫路城(vol.123既出)は除外済み。",
+      "title": "天秤櫓",
+      "creator": "",
+      "year": null,
+      "publisher": "",
+      "meta": {
+        "address": "日本、〒522-0061 滋賀県彦根市金亀町１",
+        "primary_type": "城",
+        "note": "彦根城天秤櫓(検索語:「彦根城 天秤櫓」)"
+      },
+      "links": [
+        {
+          "label": "Google マップで見る",
+          "url": "https://maps.google.com/?cid=4219028170378796698&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+          "kind": "map"
+        }
+      ],
+      "essay": "彦根城は、国宝に数えられる天守へ至る道筋の要所に大堀切を穿ち、その上に架けた廊下橋の先に天秤櫓を据える。天秤櫓の名は、橋の左右に建つ二基の櫓が天秤棒の両端のように釣り合って見える意匠に由来するという。橋を渡り切った者は、そのまま城内へ進めるのではなく、一旦別の動線へ受け止められてから折り返し、ようやく櫓門をくぐる経路を強いられる。堀を越えたという安堵の一歩を踏んだ直後に進路を失わせることで、守る側は敵の勢いを殺し、有利な位置から迎え撃つ時間を得る。目的の門を視界に収めながら、なお一直線には進ませない。この動線の設計そのものが、正規の最短経路ではなく、仕組まれた回り道を通ってはじめて目的へ至るという、迂回の古い語法を石垣と木の構造で示している。",
+      "image": {
+        "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiY4AAwk4CjRgWiCzmknDFIOFXsS8At-p75XVgk8Dqdc9zf9VbVCmfIkJ0Wc5yQys0dQY27GzOnCzILs2ogtjbQVlEmIJIlaJGGgUOGjQ568WDDCWS_i_L_PXLy6h7e963pvdo0pWIEAC_T=s4800-w1200",
+        "source": "google-places",
+        "attributions": [
+          {
+            "name": "Takafumi Hirotani",
+            "uri": "https://maps.google.com/maps/contrib/114339338023340916671"
+          }
+        ]
+      }
+    },
+    {
+      "genre": "music",
+      "cand_id": "mus-07",
+      "sentei_riyu": "発注は『原曲と異なる言語圏・編成を経由して成立した翻案・カバー曲』。イムジン河系・枯葉系の候補は原曲の経緯自体がresearcher_noteで未確認と明記されており系譜に踏み込めない一方、mus-07はタイトル自体に『Ue O Muite Aruko』と『Sukiyaki』が併記され、海外流通で原題と無関係な名を得たという迂回の痕跡がメタデータの表記のみから裏づけられる。並置上の役割としては、建築の空間的・一度きりの迂回に対し、名前が流通という別経路を経て曲に貼りつき、数十年後のカバーにまで運ばれ続けるという、時間に引き延ばされた迂回を示し対になる。",
+      "title": "Ue O Muite Aruko (Sukiyaki) - Single",
+      "creator": "斉藤和義",
+      "year": 2021,
+      "publisher": "Victor Entertainment",
+      "meta": {
+        "primaryGenreName": "J-Pop"
+      },
+      "links": [
+        {
+          "label": "iTunesで見る",
+          "url": "https://music.apple.com/jp/album/ue-o-muite-aruko-sukiyaki-single/1552342578?uo=4",
+          "kind": "stream"
+        }
+      ],
+      "essay": "坂本九の『上を向いて歩こう』は、千九百六十一年に発表された国内向けの曲である。国内では曲名のまま親しまれる一方、海外流通の過程で原題とは無関係な『Sukiyaki』の名を与えられ、そのまま米国のヒットチャートで首位に達するという、本来の歌詞の内容からは遠く離れた回り道を経て世界的な認知を得た曲として知られる。斉藤和義による二千二十一年のカバーは、題名に今なお『Ue O Muite Aruko』と並べて『Sukiyaki』を括弧書きで残しており、流通の都合という別経路を経て曲そのものの名乗りの一部になった語を、現在のリスナーにまで運び続けている。原題へ最短で戻るのではなく、かつての迂回をなお携えたまま、このカバーは歌われている。",
+      "image": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/99/5f/14/995f14af-e628-d0a7-e02b-443dd16842d2/VEATP-38380.jpg/600x600bb.jpg",
+        "source": "itunes"
+      }
+    }
+  ],
+  "colophon": {
+    "note": "poetryは発注段階でNDLサーチ opensearchがHTTP 429・タイムアウトを断続的に返し候補ゼロ(02_kouho.json ngに記録済み)のため落丁。architecture・musicの二本で部分成功とする。"
+  }
+}
