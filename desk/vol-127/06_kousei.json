@@ -1,0 +1,30 @@
+{
+  "vol": 127,
+  "machine": {
+    "genko_match": true,
+    "links_ok": true,
+    "html_ok": true,
+    "pr_labels_ok": true,
+    "okuzuke_ok": true,
+    "url_status": [
+      {
+        "url": "https://maps.google.com/?cid=4127091456824211896&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+        "status": 200
+      },
+      {
+        "url": "https://maps.google.com/?cid=14986590577989813427&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+        "status": 200
+      }
+    ]
+  },
+  "shiteki": [
+    {
+      "id": "P-01",
+      "location": "lead(縦組みリード・og:description)",
+      "severity": "blocking",
+      "type": "原稿不一致",
+      "genzai": "逆流を防ぐ水門の弁、行き過ぎを戒める書物の規制論、閉店という日常の区切り——姿も場所も違う歯止めたちの系譜を、建築・書物・飲食の三点からたどる特集。",
+      "teisei": "bookジャンルがNDLサーチAPI障害で落稿し、実際の誌面は建築・飲食の二点のみで構成されている(奥付の注記にも明記)。leadは依然『書物の規制論』『建築・書物・飲食の三点』と三ジャンル構成を名指しで約束しており、実際の二点構成と矛盾する。例:『逆流を防ぐ水門の弁、閉店という日常の区切り——姿も場所も違う歯止めたちの系譜を、建築・飲食の二点からたどる特集。』のように書物への言及と『三点』を落として二点構成に揃えるか、三点構成のまま発行するなら休刊して書物の代替候補を立て直す必要がある。"
+    }
+  ]
+}

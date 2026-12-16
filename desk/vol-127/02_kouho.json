@@ -1,0 +1,309 @@
+{
+  "vol": 127,
+  "genres": [
+    {
+      "genre": "architecture",
+      "candidates": [
+        {
+          "cand_id": "arc-01",
+          "source_api": "google_places",
+          "source_id": "ChIJuXiEA7v1hF8R5I3-EcjXgHk",
+          "title": "普代水門",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "岩手県下閉伊郡普代村第７地割明神", "primary_type": "" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgqUzy0la6gPOPgUGct54fxoANS4qWIce7_JUwAT9Ts3-xoYQqJTHx35jDlenzowXE8ClNhNs8wlN0uAnsrbyMfPgrWS_U5xyaZkoueK8DRVoQAESkrIGCnDxavE-xx_hzPQOzF=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "A アッキー A", "uri": "https://maps.google.com/maps/contrib/110063289432874506545" } ]
+          },
+          "links": [ { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=8755234929903570404&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-16T22:37:18+00:00" },
+          "researcher_note": "「津波水門」で検索。2011年の津波を実際に止めた防潮堤として著名だが、固有の逆流防止機構の仕様はPlaces情報からは確認できない。"
+        },
+        {
+          "cand_id": "arc-02",
+          "source_api": "google_places",
+          "source_id": "ChIJu8047yKHGGAR4d-41qpbnwY",
+          "title": "行徳可動堰",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "東京都江戸川区東篠崎町２丁目２５０", "primary_type": "" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgP726Pxfuvg5XNpiENhT71jB-Qm6JNCnqLsu8pQyNRW9ZpSyFM519MAYpmpcUMImdFzCcHolD2B5KXLGSwh-g8fKJ_-dsVgbzHyb5T03ULJ6BB_Fo-REzBbCFqKmEYAbAd4yPg=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "Keiichi Quriyama", "uri": "https://maps.google.com/maps/contrib/102865210874006713616" } ]
+          },
+          "links": [ { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=477200874829570017&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-16T22:37:18+00:00" },
+          "researcher_note": "「可動堰」で検索。江戸川からの逆流・塩水遡上を堰き止める施設として実在。"
+        },
+        {
+          "cand_id": "arc-03",
+          "source_api": "google_places",
+          "source_id": "ChIJoQtlba_mAGARuHmOT9BfRjk",
+          "title": "毛馬閘門",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "大阪府大阪市都島区毛馬町３丁目７−８", "primary_type": "" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgo-vUWov462Ys1XYrzgmJmDD57RhlCI9lF8Sde8QmnJcpwsoeR50Rpkd09jQ5D_v9CWwqszrJY5-8Cw83VyggKMx_vZXoSN0zduUEZW68EW-tKToh7OJRqbBghziiPmhH7E5GcKwudJo5c=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "赤星尚", "uri": "https://maps.google.com/maps/contrib/104970742774207353952" } ]
+          },
+          "links": [ { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=4127091456824211896&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-16T22:37:18+00:00" },
+          "researcher_note": "「可動堰」検索で該当。淀川と旧淀川(大川)の水位差による逆流を閘門で止める明治期からの施設。"
+        },
+        {
+          "cand_id": "arc-04",
+          "source_api": "google_places",
+          "source_id": "ChIJp5g-I7nnAGARXM2X-mt-BW4",
+          "title": "安治川水門",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "大阪府大阪市港区弁天６丁目３−１３", "primary_type": "" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WixV0qdz__9f_0gdKJZnf7_t-bQK2X4GnpfcFcjEyS3tzpHBF4ph0oJI-pMGEWm2mfW-wnbi1GSW0dgCE7dCI15kukUDo_nCsK4pu2HPMrzYJrnp6XL7-G-cUGal3pjSDzC30giUw=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "Akifumi Hirota", "uri": "https://maps.google.com/maps/contrib/111781844614951127637" } ]
+          },
+          "links": [ { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=7927881721286479196&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-16T22:37:18+00:00" },
+          "researcher_note": "「水門 大阪」検索。高潮・津波の逆流を防ぐ大阪港湾部の防潮水門群の一つ。"
+        },
+        {
+          "cand_id": "arc-05",
+          "source_api": "google_places",
+          "source_id": "ChIJaZCMaC3qGGAR0zISsQcjz8o",
+          "title": "朝霞水門",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "埼玉県朝霞市台", "primary_type": "" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjQqftIisqoFo8SVogw6jI2bno0yEq8OELSKaoLWbQun_NANq8HmjnRkiJ0R-q3W3kJDCDKGhjJ7NtzeAVCpcURNFcyLaPANBsPB5Rck-rrrMzqsibR7iueWK9XfUz8_at2hYOh=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "We We", "uri": "https://maps.google.com/maps/contrib/107415284141526328524" } ]
+          },
+          "links": [ { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=14613937831783051987&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-16T22:37:18+00:00" },
+          "researcher_note": "「水門 逆流防止」検索。荒川と新河岸川の水位差による逆流を調整する水門。"
+        },
+        {
+          "cand_id": "arc-06",
+          "source_api": "google_places",
+          "source_id": "ChIJsyt1WigZkF8R1pDapAHQyyU",
+          "title": "防潮水門",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "秋田県男鹿市船越八郎谷地２−２", "primary_type": "" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi2z_qBPJU4Huypv9kCJy-RG06bXInzI7dDhC7ZTJ_1SO1wmy8dZLbkvbYoXL9SvS-W_nSJRx74neh3qJIiSuvMp0GxZlXvOIHvln4TqlkY_p4VQzKiV5QT9W5sWcHf1EaWjIT9OqPS_0lH=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "よっし〜", "uri": "https://maps.google.com/maps/contrib/115733798420309435061" } ]
+          },
+          "links": [ { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=2723499105154928854&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-16T22:37:18+00:00" },
+          "researcher_note": "「防潮水門」検索。男鹿半島船越水道の高潮逆流を止める水門。"
+        },
+        {
+          "cand_id": "arc-07",
+          "source_api": "google_places",
+          "source_id": "ChIJV7Uu2wCTGGARxXjBNv1Z0LY",
+          "title": "荒川知水資料館アモア",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "東京都北区志茂５丁目４１−１", "primary_type": "博物館" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgaXBReGxY1cMrQifmTy6JPtRJvjsWE12xpAfY5FJXb8jBpl5yllMCeB5py8JFj_t1_ksCslMZj9bzv2H6k5mSXCSngdwWnF0fVgr3TaxBHWtfILB-VvJNjSbSL_RG_IHzJ3XaVRj5iBMYz=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "MAXスピード", "uri": "https://maps.google.com/maps/contrib/110543417178401401783" } ]
+          },
+          "links": [ { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=13173127854138947781&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-16T22:37:18+00:00" },
+          "researcher_note": "「水門資料館」検索。岩淵水門など荒川の治水施設を展示する資料館。水門そのものではなく展示館である点に留意。"
+        },
+        {
+          "cand_id": "arc-08",
+          "source_api": "google_places",
+          "source_id": "ChIJBcIRx5E5AWARbSnwb5mve9c",
+          "title": "奥村記念館",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "奈良県奈良市春日野町４", "primary_type": "博物館" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj1iKLxK1hioObnKBfBxjwoc_8IAyOXlgMzY1q1dNcRLPnSFmPKatMcKp2mBRH6ZnOtmKSC2ZMqoVkzrh2QIBVPEMwsUi33bhRXfBUb_eGTK3h0aJz2kSa1F43HXlUJS3Qz-rOo=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "Aki o24o", "uri": "https://maps.google.com/maps/contrib/108107476338455494517" } ]
+          },
+          "links": [ { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=15527197213832784237&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-16T22:37:18+00:00" },
+          "researcher_note": "「免震構造 資料館」検索。免震技術関連の記念館としてヒットしたが、免震・制震の仕様確認はPlaces情報の範囲外。"
+        }
+      ]
+    },
+    {
+      "genre": "restaurant",
+      "candidates": [
+        {
+          "cand_id": "res-01",
+          "source_api": "google_places",
+          "source_id": "ChIJ50FeZMQIAWARsUla69_wCuI",
+          "title": "和食 歳時記 年神",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "京都府京都市東山区月見町６", "primary_type": "和食店" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjm1KF1nlJrYv-fb-SSJsKzyLT4s1AyJovAkxFQdMkw9CrhyfJB2FM-wLa8l9EYVWVO3YnA3Xjmic-ZAaMxSFcOM2aVrDAGSkw929mzbkNIyzoZfgRhRQvcwzLw_bkHw39vUsEqgHFJsx0=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "和食 歳時記 年神", "uri": "https://maps.google.com/maps/contrib/114787933680085240499" } ]
+          },
+          "links": [ { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=16288095846855756209&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-16T22:37:57+00:00" },
+          "researcher_note": "「ラストオーダー 京都 和食」検索でヒット。具体的なラストオーダー運用の内容はPlaces情報からは未確認。"
+        },
+        {
+          "cand_id": "res-02",
+          "source_api": "google_places",
+          "source_id": "ChIJf_3m_b4IAWAR0nDZ9H_rFII",
+          "title": "りょうりや 御旅屋",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "京都府京都市下京区天満町４５６−２", "primary_type": "和食店" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjnoK5xVpqLLG9_v-cYtwHHDFkn7bDvN93ZrkoZdfo86OzO98YPURsi1KrALdSMutNyaYd3NGK5NVWwpR5BL-pcvj4HBu58Kz2MdAtlwCeiGHPfrCj9rYUUAZBVrDNYH8R53T_MWA=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "りょうりや 御旅屋", "uri": "https://maps.google.com/maps/contrib/100962465553518785568" } ]
+          },
+          "links": [ { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=9373375659266109650&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-16T22:37:57+00:00" },
+          "researcher_note": "「ラストオーダー 京都 和食」検索でヒット。運用詳細は未確認。"
+        },
+        {
+          "cand_id": "res-03",
+          "source_api": "google_places",
+          "source_id": "ChIJF7FjtZsIAWARtpzTgX-Y8as",
+          "title": "京都 和久傳",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "京都府京都市下京区東塩小路町 ジェイアール京都伊勢丹 11階", "primary_type": "和食店" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiNaN4_gR5a-hoisLVo_omfHetgXJu8Lk0b954JjgFtCvwliskHviuEIxvxgHyLWD25FB6UwqM37Za1TFF6yQrvNQWQSjD9u3Sw_bPvRJI_33RRshO5kmS75omMNWQ2ZLoE3XJkfw=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "京都 和久傳", "uri": "https://maps.google.com/maps/contrib/112780120642597585752" } ]
+          },
+          "links": [ { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=12389851723279342774&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-16T22:37:57+00:00" },
+          "researcher_note": "「ラストオーダー 京都 和食」検索でヒット。著名な京料理店だが、予約締切の具体的運用はPlaces情報からは未確認。"
+        },
+        {
+          "cand_id": "res-04",
+          "source_api": "google_places",
+          "source_id": "ChIJAQAAAO-LGGARKzO3OXXP_mU",
+          "title": "すし家 銀座本店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "東京都中央区銀座６丁目４−１６ 花椿ビル 2階", "primary_type": "寿司店" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgo3i4lXjrooDL6uTq7pdie1p7Gmogo7HMbNyc7CcmDjN85zKr6oP5mik_t0i1Wp-fzcCeV-JcOJ--TpjW4QF-jfQEO1zjkK63qGBULPqK1AyRR1tGpoyAPrGvd9fq4_5LuUaJB4-Z9T9f1=s4800-w660",
+            "source": "google-places",
+            "attributions": [ { "name": "すし家 銀座本店", "uri": "https://maps.google.com/maps/contrib/116314957381480775252" } ]
+          },
+          "links": [ { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=7349539744301658923&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-16T22:37:57+00:00" },
+          "researcher_note": "「寿司 完全予約制 一日一組」検索でヒット。予約制の実際の運用細部は未確認。"
+        },
+        {
+          "cand_id": "res-05",
+          "source_api": "google_places",
+          "source_id": "ChIJzWqs2n-LGGARF_-mCak4mYU",
+          "title": "六本木 鮨悠",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "東京都港区六本木７丁目１０−１ M's Bild. 地下1階-B号室", "primary_type": "寿司店" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgkPeVHkKnLcTnfmYhPQnW_cXetSh2n7LhYlBRgQaF5NPq07ojM8zAMEoFMK8UqCpVs8XF988n_S8jDFC4v5jAILy9NhAr_qeUbtwUXX5z866_x39YWsE_-lvLjhy4HkPiwlvxKYP0_lCg=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "蘇郁翔", "uri": "https://maps.google.com/maps/contrib/111765484535792997614" } ]
+          },
+          "links": [ { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=9626787977143713559&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-16T22:42:05+00:00" },
+          "researcher_note": "「寿司 完全予約制 一日一組」検索でヒット。予約制の実際の運用細部は未確認。"
+        },
+        {
+          "cand_id": "res-06",
+          "source_api": "google_places",
+          "source_id": "ChIJdYcitl-JGGARRN6dClrsF9w",
+          "title": "鮨 はしもと",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "東京都中央区新富１丁目８−２ 1F", "primary_type": "寿司店" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhjSOVyZRmjcP9pqh9ic6sWYgooCjr0hau3rHNANv5g1_VIxf3uQ8XisDn9sCEux2ErucJPcTTY_2nicMBlaJky5AXR4nmIjkAv6yThy9KoQzrLTLX3wPMwsXBA5vXKWHHfsO4=s4800-w1000",
+            "source": "google-places",
+            "attributions": [ { "name": "鮨はしもと", "uri": "https://maps.google.com/maps/contrib/105675626037733634409" } ]
+          },
+          "links": [ { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=15859404484277820996&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-16T22:37:57+00:00" },
+          "researcher_note": "「寿司 完全予約制 一日一組」検索でヒット。予約制の実際の運用細部は未確認。"
+        },
+        {
+          "cand_id": "res-07",
+          "source_api": "google_places",
+          "source_id": "ChIJyasML4rzGGARs4RMc7oQ-88",
+          "title": "LASTORDER BAR",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "東京都渋谷区本町６丁目１０−１", "primary_type": "バー" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjyHojonKSDV_Rt0lUeTY7u5N6Yso4jREj-OomdNP9iKyaUvZfiREyAIiNiPPzV11612J0s6qhzqCX_TgNzPMjtjqARssqlxkhoZJ8HxXaMeNsPp8fJFHhhLSDKrES1-pYp0VTd=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "LASTORDER BAR", "uri": "https://maps.google.com/maps/contrib/111695232033072734273" } ]
+          },
+          "links": [ { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=14986590577989813427&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-16T22:37:57+00:00" },
+          "researcher_note": "「バー ラストオーダー 深夜1時」検索でヒット。店名自体がラストオーダーを掲げるが、運用内容の裏付けはPlaces情報の範囲外。"
+        },
+        {
+          "cand_id": "res-08",
+          "source_api": "google_places",
+          "source_id": "ChIJw7EmfuONGGARwUTk6BBOTt0",
+          "title": "すし処 二ノ宮 新宿本店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "東京都新宿区歌舞伎町１丁目１５−３ 輝ビル 1階", "primary_type": "寿司店" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgxcuw395pinnVDFH18DTVM1rwfP07_mdpv6OIJ2zpQ0PdjjjH3nPgGqEeIGg4qenD1xkF0LcDsJsEbhuBfXqV9uY8UZsyDeK0r8hmEOcmu9NTH-LY9AwhKOFMTrEz-tGlBW9MyuhJN0Do6=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "すし処 二ノ宮 新宿本店", "uri": "https://maps.google.com/maps/contrib/100388657114328602999" } ]
+          },
+          "links": [ { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=15946769165099222209&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-16T22:37:57+00:00" },
+          "researcher_note": "「寿司 完全予約制 一日一組」検索でヒット。予約制の実際の運用細部は未確認。"
+        }
+      ]
+    }
+  ],
+  "ng": [
+    {
+      "hacchu": "book: 暴走や行き過ぎを防ぐための規制・手続き・制動の仕組みを主題とした実在の書籍(経済政策、安全工学、法制度などを扱うもの)から一点。",
+      "reason": "API障害。NDLサーチ opensearch API(ndlsearch.ndl.go.jp)へ複数回・数分間隔で計8回リトライしたが、HTTP 429 Too Many Requestsまたはタイムアウト(TimeoutError: The read operation timed out)が継続し、一度も200応答を得られなかった。NDLサーチが使えないため書誌検索(ISBN取得)の起点が無く、openBDへの照合にも進めなかった。候補ゼロ。"
+    }
+  ]
+}

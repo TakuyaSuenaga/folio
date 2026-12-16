@@ -126,3 +126,4 @@ vol.123 | 2026-12-13 | 大雪 | architecture,restaurant,poetry | 大小は絶対
 vol.124 | 2026-12-14 | 揮毫 | architecture,book,restaurant | 清水寺の一字揮毫を起点に、雷門・『いい名』・駒形どぜうの三点で「一筆が顔になる」系譜を読む
 vol.125 | 2026-12-15 | 迂回 | architecture,music | 彦根城天秤櫓の枡形動線と坂本九『上を向いて歩こう』の海外改題を迂回の系譜として並置。poetryはNDLサーチAPI障害で落丁、二本で部分発行。
 vol.126 | 2026-12-16 | 鋳型 | architecture,music,restaurant | 型枠・スタンパー・木型を不在/不可視/現存の三態として並置し、道具が自らを複製せず形だけを複製し続けるという主題を貫いた
+vol.127 | 2026-12-17 | 歯止め | architecture,restaurant | 逆流を止める閘門の弁と、店名に閉店の時刻を刻む一軒——歯止めの系譜を二点でたどる(bookはNDL障害で落稿)

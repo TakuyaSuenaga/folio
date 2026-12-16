@@ -1,0 +1,76 @@
+{
+  "issue": {
+    "vol": 127,
+    "date": "2026-12-17",
+    "title": "歯止め",
+    "lead": "壊れてから直すのではなく、壊れる前に止める。歯止めという装置は、暴走の予兆をとらえてあらかじめ組み込まれる仕掛けである。逆流を防ぐ水門の弁、行き過ぎを戒める書物の規制論、閉店という日常の区切り——姿も場所も違う歯止めたちの系譜を、建築・書物・飲食の三点からたどる特集。",
+    "spot_color": "#4A5660"
+  },
+  "items": [
+    {
+      "genre": "architecture",
+      "cand_id": "arc-03",
+      "sentei_riyu": "発注は『逆流や逸脱を物理的に食い止める制止機構』を『壊れる前に止める設計』であることを軸に求めている。候補中、普代水門・安治川水門・防潮水門などは津波や高潮という異常事態の発生を契機にのみ作動する防災施設であり、動作の契機が『異常事態そのもの』である点で、vol.073『見合わせ』(個別の停止判断)に接近しすぎる。対して毛馬閘門は、平常時の水位差という日常的な条件に応じて絶えず機能する構造であり、『予兆をとらえてあらかじめ組み込まれる』という企画の軸に最も合致する。明治期からの歴史を持つことで、歯止めが新しい発明ではなく蓄積された知恵であることも示し、特集全体の時間的な起点としての役割を担う。",
+      "title": "毛馬閘門",
+      "creator": "",
+      "year": null,
+      "publisher": "",
+      "meta": {
+        "address": "大阪府大阪市都島区毛馬町３丁目７−８",
+        "primary_type": ""
+      },
+      "links": [
+        {
+          "label": "Google マップで見る",
+          "url": "https://maps.google.com/?cid=4127091456824211896&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+          "kind": "map"
+        }
+      ],
+      "essay": "大阪市都島区毛馬町、淀川と大川(旧淀川)とが分かれる地点に、毛馬閘門はある。明治期に設けられたこの閘門は、二つの水面の高さが異なることから生じる逆流を、水位差そのものを扱う仕組みによって未然に止める。堤防が決壊してから補強するのではなく、水位が狂う手前の段階で扉を閉じ、川の秩序をあらかじめ保っておく設計である。閘門という形式は、船を通すための昇降装置であると同時に、都市に流れ込む水を選別する装置でもある。高潮や津波に際してのみ閉じる水門とは違い、こちらは平常時の水位差という日常的な条件のもとで絶えず働き続ける点に、この構造の性格がある。壊れた後に直す土木ではなく、壊れる前に止める土木の姿を、明治期に設けられたこの閘門は今日まで伝えている。",
+      "image": {
+        "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgo-vUWov462Ys1XYrzgmJmDD57RhlCI9lF8Sde8QmnJcpwsoeR50Rpkd09jQ5D_v9CWwqszrJY5-8Cw83VyggKMx_vZXoSN0zduUEZW68EW-tKToh7OJRqbBghziiPmhH7E5GcKwudJo5c=s4800-w1200",
+        "source": "google-places",
+        "attributions": [
+          {
+            "name": "赤星尚",
+            "uri": "https://maps.google.com/maps/contrib/104970742774207353952"
+          }
+        ]
+      }
+    },
+    {
+      "genre": "restaurant",
+      "cand_id": "res-07",
+      "sentei_riyu": "他候補(一日一組を掲げる寿司店群)は予約という事前の制限によって歯止めを示すのに対し、LASTORDER BARは店名そのものに時間的な区切りの概念を内蔵している点で特異であり、発注の『日常の運用として持つ時間的な区切り』に最も端的に応える。建築(毛馬閘門)が百年単位の、専門知識に支えられた歯止めを示すのに対し、この店は固有名詞ひとつで示される、最も軽く卑近な歯止めを示す。両者を並べることで、歯止めが土木のような大きな構築物だけでなく、呼び名という言葉の水準にも宿り得ることを特集内に示す役割を担う。",
+      "title": "LASTORDER BAR",
+      "creator": "",
+      "year": null,
+      "publisher": "",
+      "meta": {
+        "address": "東京都渋谷区本町６丁目１０−１",
+        "primary_type": "バー"
+      },
+      "links": [
+        {
+          "label": "Google マップで見る",
+          "url": "https://maps.google.com/?cid=14986590577989813427&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+          "kind": "map"
+        }
+      ],
+      "essay": "渋谷区本町の路地に、LASTORDER BARという名を掲げるバーがある。終わりを示す言葉を、店そのものの名に引き受けているところが珍しい。酒の席は際限なく延びがちなものだが、この店は看板の時点で、夜に区切りを作ることをあらかじめ宣言している。ラストオーダーとは本来、閉店の直前に一度だけ告げられる言葉であり、延長を望む客と、店を閉じたい側との双方にとっての合図である。その合図を固有名詞に変えてしまうことで、この店は区切りを一回限りの出来事から、常に掲げられた前提へと移し替えている。扉を開けた瞬間から、すでに閉じる時刻が予告されているという逆説が、この店の名には宿る。歯止めは壁や扉だけでなく、呼び名という軽いもののうちにも仕込める。",
+      "image": {
+        "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjyHojonKSDV_Rt0lUeTY7u5N6Yso4jREj-OomdNP9iKyaUvZfiREyAIiNiPPzV11612J0s6qhzqCX_TgNzPMjtjqARssqlxkhoZJ8HxXaMeNsPp8fJFHhhLSDKrES1-pYp0VTd=s4800-w1200",
+        "source": "google-places",
+        "attributions": [
+          {
+            "name": "LASTORDER BAR",
+            "uri": "https://maps.google.com/maps/contrib/111695232033072734273"
+          }
+        ]
+      }
+    }
+  ],
+  "colophon": {
+    "note": "bookジャンルはNDLサーチAPIの継続的な障害(HTTP 429/タイムアウト)により候補ゼロで落稿。architecture・restaurantの2点で成立させた。"
+  }
+}
