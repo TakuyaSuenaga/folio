@@ -1,0 +1,591 @@
+{
+  "vol": 126,
+  "genres": [
+    {
+      "genre": "architecture",
+      "candidates": [
+        {
+          "cand_id": "arc-01",
+          "source_api": "google_places",
+          "source_id": "ChIJsSK_qrv8AGARQCMiPvHroOA",
+          "title": "日本キリスト教団 茨木春日丘教会",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒567-0048 大阪府茨木市北春日丘４丁目３−５０",
+            "primary_type": "教会",
+            "note": "安藤忠雄設計「光の教会」の通称で知られる同教会の礼拝堂(検索語:「光の教会 安藤忠雄」)"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhioppipkIalKtG0qn0SCjqWFJb4KjN6Hk2W2e4RNNLp6U9F8Ad3_yOwxSblvN6Jf2oQWCQXk9-5TZ38QgdTBzDbve7bIjGVV5I0YE9TYM4OxxPynUKmjE0d46BSNKTAIH93TuABQ=s4800-w1125",
+            "source": "google-places",
+            "attributions": [ { "name": "みなみ", "uri": "https://maps.google.com/maps/contrib/107320079013788222974" } ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=16186196482131632960&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-16T07:19:02+00:00" },
+          "researcher_note": "打放しコンクリートの礼拝堂として知られる。型枠の目地・セパレーター穴の残り方など表面の痕跡の詳細はPlacesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "arc-02",
+          "source_api": "google_places",
+          "source_id": "ChIJ4WHu5yvuUzURCXiEZmVSozw",
+          "title": "地中美術館",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒761-3110 香川県香川郡直島町３４４９−１",
+            "primary_type": "Art museum",
+            "note": "安藤忠雄設計(検索語:「地中美術館」)"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhiUk8xaJ0eemsp9eFjP38B1Vga1WA9gscYHFI1Tdj1m3lGV7Je-Wde_2qRnptJi1GCVm48MKp3boRDUFDJAK5HGDZ1WXaetQaSsexqpeicTQoLkAAPSSTUnwIg7DlWpQW_HfY82v3EiOk=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "Garcia Diego", "uri": "https://maps.google.com/maps/contrib/107777945344058874964" } ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=4369426658944645129&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-16T07:19:02+00:00" },
+          "researcher_note": "地中に埋設された打放しコンクリートの展示空間を持つ美術館。型枠目地が主役と言える壁面がどこにあるかはPlacesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "arc-03",
+          "source_api": "google_places",
+          "source_id": "ChIJA1ZtLRLXAGARd0nmJim9zv0",
+          "title": "大阪府立狭山池博物館",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒589-0007 大阪府大阪狭山市池尻中２丁目",
+            "primary_type": "博物館",
+            "note": "安藤忠雄設計(検索語:「狭山池博物館」)"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjEqS_t94pCXMaJa2YNMjp0q1ZJ1-ObHz1VTn0fchSt4A8Jo_Q-i3SRlYLynYadXCjZRBQAVDMCSdHJ0RbKP7o2VqQKqytc-4qrgTsWx0mcR3jZ7vvKSb9ol7QyfZKDPM7JVQO12g=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "Deric Hono", "uri": "https://maps.google.com/maps/contrib/111676895379512124724" } ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=18288763121242098039&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-16T07:19:02+00:00" },
+          "researcher_note": "巨大な打放しコンクリート壁面と水の流れる外構で知られる。壁面の型枠目地の寸法等はPlacesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "arc-04",
+          "source_api": "google_places",
+          "source_id": "ChIJtS_k45nfAGAR6cZ5cA6sDNI",
+          "title": "司馬遼太郎記念館",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒577-0803 大阪府東大阪市下小阪３丁目１１−１８",
+            "primary_type": "博物館",
+            "note": "安藤忠雄設計(検索語:「司馬遼太郎記念館」)"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh51skb6aR2almoHFX_LCXbgfzbijF1MlGusoLM24pjS1YBUbS3Ug_DB6b37iLsKLY5BpTVQwXLNjoYmh0Lz26Qv4vVi_1gLSPO209uzECxim5hO66DaPhV44NfQqKXEDYMOsJ3MrgwrKUn=s4800-w1080",
+            "source": "google-places",
+            "attributions": [ { "name": "もっくん", "uri": "https://maps.google.com/maps/contrib/104856240996518630116" } ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=15135661625701943017&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-16T07:19:02+00:00" },
+          "researcher_note": "地下の半円形ギャラリーが打放しコンクリート壁面で囲まれる。型枠目地の見え方の詳細はPlacesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "arc-05",
+          "source_api": "google_places",
+          "source_id": "ChIJJbGZhUVhc18R6Mi4eR6CbIQ",
+          "title": "水の教会",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒079-2204 北海道勇払郡占冠村中トマム",
+            "primary_type": "教会",
+            "note": "安藤忠雄設計(検索語:「水の教会 安藤忠雄」)"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgbPIzZ-ETQ6mCeKNt3-N_3fl-36ptMCO2PJK5g9hhWGl5mbl5vZ-2K2z-jCvyWpohPqXa-b9PKmPRQ6_Syh4QM5HUQfkFx8OHwJcmw5Egkcei4cH-4F24lHt5ZomtZQ4pAssR2=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "Sika Teng", "uri": "https://maps.google.com/maps/contrib/113783215263150152675" } ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=9542144777894021352&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-16T07:19:02+00:00" },
+          "researcher_note": "十字型の壁と打放しコンクリート柱で構成される。型枠目地が主役になる面がどこかはPlacesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "arc-06",
+          "source_api": "google_places",
+          "source_id": "ChIJf8xB-pyOGGARizzhlNTcI7s",
+          "title": "国立西洋美術館",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒110-0007 東京都台東区上野公園７−７",
+            "primary_type": "Art museum",
+            "note": "ル・コルビュジエ設計、打放し仕上げ(ベトン・ブリュット)の本館で知られる(検索語:「国立西洋美術館」)"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhJOLNQqvQ_uOYg8VBmtNsx4Pcfupk_zZTiAsXiVIHWGmWccLX517_3odWHuyYpzJeOt03ysud5FPk1UeARNPa5gZ4jTt5rrnVngbJfkAFg_yJRiYwu7xYlHgcF4cClhR4FdGysXqQOJXo=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "Norton Liang", "uri": "https://maps.google.com/maps/contrib/117036702581560852542" } ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=13484864514866363531&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-16T07:19:02+00:00" },
+          "researcher_note": "本館外壁は玉石を混ぜた打放しコンクリートで、型枠板の木理が残る仕上げとして知られる。木理の残り方の詳細はPlacesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "arc-07",
+          "source_api": "google_places",
+          "source_id": "ChIJZ7BukIaOAGAR4keLi5dZh4I",
+          "title": "兵庫県立美術館",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒651-0073 兵庫県神戸市中央区脇浜海岸通１丁目１−１",
+            "primary_type": "Art museum",
+            "note": "安藤忠雄設計(検索語:「兵庫県立美術館」)"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhN5slBrqShRiSz-3Ws_zqeHdlqBv7XHNGIc727zx4tDz-wjYtCGrliDjVZfj8-TbSzOjilnd6XktAkT4QGHjUDEbOSKbiD0qdrlQovJgG4PSlG5Xr814JQIcL8TTex8kyVO1uZBgRZ1bni=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "FT", "uri": "https://maps.google.com/maps/contrib/118319614513161021806" } ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=9405584854202664930&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-16T07:19:02+00:00" },
+          "researcher_note": "海沿いの打放しコンクリート外壁を持つ。型枠目地が主役になりうる面の所在はPlacesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "arc-08",
+          "source_api": "google_places",
+          "source_id": "ChIJJWFc1-2NAGARCm4qFqKxrP8",
+          "title": "六甲の集合住宅 I",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒657-0068 兵庫県神戸市灘区篠原北町３丁目１４−１２",
+            "primary_type": "集合住宅",
+            "note": "安藤忠雄設計(検索語:「六甲の集合住宅」)"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjSW45Lo5csVfJFn3RcUaIUB2kgv9dExJLnoFmG9wt_CLW6l_UaQTpezpq-zQd2H0dUopicU_5z1i7x1ep_45q6EauES4FGKe8w7Mi36lT5Z061sCkA5cssCuzco5r4ijAz5ByQmk6l3PIt=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "Emily", "uri": "https://maps.google.com/maps/contrib/106754527319993682570" } ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=18423295485380554250&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-16T07:19:02+00:00" },
+          "researcher_note": "斜面に段状に積まれた打放しコンクリート集合住宅。住居棟のため外から型枠目地を見られる範囲はPlacesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "arc-09",
+          "source_api": "google_places",
+          "source_id": "ChIJP9JaI3wpAWARU_xJng2JjmY",
+          "title": "大阪府立近つ飛鳥博物館",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒585-0001 大阪府南河内郡河南町東山２９９",
+            "primary_type": "博物館",
+            "note": "安藤忠雄設計(検索語:「近つ飛鳥博物館」)"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WirWSWK3XBNSY5JzrujbFZeSpgH0hAUk03FIMUlEaK1r0OkFv5omJIxhq1ws1wJdd1Tg-IqsGIyTL760KAgkLxrbNWez-EUxIOMRqYSF7XpMWPBL780vFaoQiDevK-z3FUhWuxM=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "Kazuo Okumoto", "uri": "https://maps.google.com/maps/contrib/100502748539834285948" } ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=7389994730144791635&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-16T07:19:02+00:00" },
+          "researcher_note": "古墳を模した階段状の打放しコンクリート建築。型枠目地が仕上げとして残る面の規模はPlacesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "arc-10",
+          "source_api": "google_places",
+          "source_id": "ChIJCx6jgqGMGGARpfB5UIap15k",
+          "title": "表参道ヒルズ",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒150-0001 東京都渋谷区神宮前４丁目１２−１０",
+            "primary_type": "ショッピング モール",
+            "note": "安藤忠雄設計、内部のスロープ回廊が打放しコンクリートで知られる(検索語:「表参道ヒルズ 安藤忠雄」)"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjIN8OhUDDPZ_kiOmbIQ9yJG4xR8r1InqhysiA8KHNEGbXSvhKZXhOCpioxOLCjhu2kBiR6vBTEU7fl5s9dSC8iQ5WzMFdOcJUsgfBtnOezMb6Qf4qRXaq-0g6okd_-wFACb04eJw=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "表参道ヒルズ", "uri": "https://maps.google.com/maps/contrib/105638237262789697570" } ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=11085515402136645797&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-16T07:19:02+00:00" },
+          "researcher_note": "商業施設であり外観は多くがガラス・金属仕上げのため、打放しコンクリートが主役となるのは内部のスロープ回廊に限られる。その点はPlacesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "arc-11",
+          "source_api": "google_places",
+          "source_id": "ChIJq6rq_BuJGGARh1qAooLX-as",
+          "title": "東京都現代美術館",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒135-0022 東京都江東区三好４丁目１−１",
+            "primary_type": "Art museum",
+            "note": "柳澤孝彦設計(検索語:「東京都現代美術館 打放し」)"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi9OW2jnFUGsqoZiRBzMbFsDvM1zK6tf-72BtP4p05Ug4ZXVG1EnhXMnzD_-D87h0LaacCBRoEusDEppZPpYQwwgbC8lwGnVHUqBTVTzYYdPHz1_S5jnB4e-4-L3T8Gx6OX0soh=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "Yarden", "uri": "https://maps.google.com/maps/contrib/109036235627860607620" } ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=12392172805758671495&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-16T07:19:02+00:00" },
+          "researcher_note": "外観の大半はガラス・金属仕上げで、打放しコンクリート面が主役になる箇所の有無・規模はPlacesレスポンスに無く未確認。発注との適合度は他候補より低い。"
+        }
+      ]
+    },
+    {
+      "genre": "music",
+      "candidates": [
+        {
+          "cand_id": "mus-01",
+          "source_api": "itunes",
+          "source_id": 1538790131,
+          "title": "PACIFIC",
+          "creator": "細野晴臣, 鈴木茂 & 山下達郎",
+          "year": 1978,
+          "publisher": "Sony Music Entertainment (Japan) Inc.",
+          "meta": { "primaryGenreName": "ポップ", "copyright": "℗ 2013 Sony Music Entertainment (Japan) Inc.(本リリースはリマスター配信。原盤年はreleaseDateに拠る)" },
+          "image": {
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/71/26/d8/7126d88b-7cf5-5ba5-7043-f1d26a8dd87f/jacket_MHXX00766B00Z_550.jpg/600x600bb.jpg",
+            "source": "itunes"
+          },
+          "links": [
+            { "label": "iTunesで見る", "url": "https://music.apple.com/jp/album/pacific/1538790131?uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-16T07:19:21+00:00" },
+          "researcher_note": "1978年発表のアナログLPアルバム。原盤・マザーテープからのプレス工程の詳細はiTunesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "mus-02",
+          "source_api": "itunes",
+          "source_id": 1556260397,
+          "title": "A LONG VACATION",
+          "creator": "大滝詠一",
+          "year": 1981,
+          "publisher": "THE NIAGARA ENTERPRISES.",
+          "meta": { "primaryGenreName": "J-Pop" },
+          "image": {
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/3f/06/49/3f0649cf-8943-3842-d718-f3dff208aca3/4547366498417.jpg/600x600bb.jpg",
+            "source": "itunes"
+          },
+          "links": [
+            { "label": "iTunesで見る", "url": "https://music.apple.com/jp/album/a-long-vacation/1556260397?uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-16T07:19:21+00:00" },
+          "researcher_note": "1981年発表のアナログLPアルバム。累計出荷枚数の多い盤として知られるが、プレス枚数等はiTunesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "mus-03",
+          "source_api": "itunes",
+          "source_id": 1536757049,
+          "title": "ソリッド・ステイト・サヴァイヴァー",
+          "creator": "YELLOW MAGIC ORCHESTRA",
+          "year": 1979,
+          "publisher": "ALFA MUSIC,INC.",
+          "meta": { "primaryGenreName": "エレクトロニカ" },
+          "image": {
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1d/cd/17/1dcd1769-0e41-b0fa-c6a5-ceff198c9517/jacket_MHCL20103B00Z_550.jpg/600x600bb.jpg",
+            "source": "itunes"
+          },
+          "links": [
+            { "label": "iTunesで見る", "url": "https://music.apple.com/jp/album/%E3%82%BD%E3%83%AA%E3%83%83%E3%83%89-%E3%82%B9%E3%83%86%E3%82%A4%E3%83%88-%E3%82%B5%E3%83%B4%E3%82%A1%E3%82%A4%E3%83%B4%E3%82%A1%E3%83%BC/1536757049?uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-16T07:19:21+00:00" },
+          "researcher_note": "1979年発表のオリジナル盤。同一検索でBob Ludwigによる2018年リマスター盤(別source_id)もヒットしており、どちらを採るかは選定判断。"
+        },
+        {
+          "cand_id": "mus-04",
+          "source_api": "itunes",
+          "source_id": 1403212957,
+          "title": "HOSONO HOUSE",
+          "creator": "細野晴臣",
+          "year": 1973,
+          "publisher": "King Record Co.,Ltd.",
+          "meta": { "primaryGenreName": "J-Pop", "copyright": "℗ 1973 King Record Co.,Ltd." },
+          "image": {
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/35/2a/45/352a4587-e019-4b73-372b-4af7d0a79268/KICS-1138-1400.jpg/600x600bb.jpg",
+            "source": "itunes"
+          },
+          "links": [
+            { "label": "iTunesで見る", "url": "https://music.apple.com/jp/album/hosono-house/1403212957?uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-16T07:19:21+00:00" },
+          "researcher_note": "1973年発表のアナログLPアルバム。自邸録音で知られるが、カッティング・プレス工程の詳細はiTunesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "mus-05",
+          "source_api": "itunes",
+          "source_id": 1591437245,
+          "title": "VARIETY - 30th Anniversary Edition",
+          "creator": "竹内まりや",
+          "year": 1984,
+          "publisher": "WARNER MUSIC JAPAN INC.",
+          "meta": { "primaryGenreName": "J-Pop", "copyright": "℗ 1984(Tr.1-11), 2014(Tr.12-18) TENDERBERRY & HARVEST INC. UNDER EXCLUSIVE LICENSE TO WARNER MUSIC JAPAN INC." },
+          "image": {
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c9/8c/a6/c98ca691-2006-6116-81f6-52ec22f5e25c/825646183807.jpg/600x600bb.jpg",
+            "source": "itunes"
+          },
+          "links": [
+            { "label": "iTunesで見る", "url": "https://music.apple.com/jp/album/variety-30th-anniversary-edition/1591437245?uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-16T07:19:21+00:00" },
+          "researcher_note": "1984年発表盤に2014年のボーナストラックを加えた30周年エディション。原盤年と本配信との異同はcopyright欄の併記のみで、プレス工程の詳細はiTunesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "mus-06",
+          "source_api": "itunes",
+          "source_id": 1675259114,
+          "title": "風街ろまん",
+          "creator": "はっぴいえんど",
+          "year": 1971,
+          "publisher": "URC Records",
+          "meta": { "primaryGenreName": "ロック", "copyright": "℗ 1971 URC Records" },
+          "image": {
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2f/7a/1b/2f7a1bc6-d06c-decd-f87f-fa30f5ccee2b/4547366604283.jpg/600x600bb.jpg",
+            "source": "itunes"
+          },
+          "links": [
+            { "label": "iTunesで見る", "url": "https://music.apple.com/jp/album/%E9%A2%A8%E8%A1%97%E3%82%8D%E3%81%BE%E3%82%93/1675259114?uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-16T07:19:21+00:00" },
+          "researcher_note": "1971年発表のアナログLPアルバム。国内ロック史上の評価の高さで知られるが、原盤・プレス工程の詳細はiTunesレスポンスに無く未確認。"
+        }
+      ]
+    },
+    {
+      "genre": "restaurant",
+      "candidates": [
+        {
+          "cand_id": "res-01",
+          "source_api": "google_places",
+          "source_id": "ChIJv-6Vu2Q0-F8RnbeHzXAFJyQ",
+          "title": "落雁諸江屋本店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒921-8031 石川県金沢市野町１丁目３−５９",
+            "primary_type": "菓子店",
+            "note": "落雁専門の老舗菓子店(検索語:「落雁 老舗 木型」)"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhPeeuBjWtzoxlDYuagWoGwgGZabfQy8hdEYUl-_Uw5v0LIuf7gACkqbpnVz5njDjVQdIRD-msZ1nQIdw0PUGJbJ-KDmP0kg5SbiXlE7wpsW8VE7r1jaZvdCErcS0HgWR6hvAIOpw=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "もろちゃん", "uri": "https://maps.google.com/maps/contrib/102751895558365974882" } ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=2605056891499820957&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-16T07:19:47+00:00" },
+          "researcher_note": "店名に「落雁」を冠する専門店。木型の継承・創業年等の沿革はPlacesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "res-02",
+          "source_api": "google_places",
+          "source_id": "ChIJ6bRbzbgJAWARlkZ9-WYjhrc",
+          "title": "種嘉商店 京都最中",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒604-0841 京都府京都市中京区仁王門突抜町３１７",
+            "primary_type": "菓子店",
+            "note": "最中種(もなかの皮)専門店(検索語:「最中種 老舗」)"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whpc7gd_VUt-GxGqgqWdCknKr5yGnRMGVCRcvXZEDGInbKFCgVxjlN_4377bCdg8dAD-MeW7MR9mZeidX1NREMWeXEqiVD_eU2A_QTQvuzswqgn5wWLx7_ypKpSuGTDR6dCDkni=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "西野トヲル", "uri": "https://maps.google.com/maps/contrib/101968612901041027963" } ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=13224296280999413398&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-16T07:19:47+00:00" },
+          "researcher_note": "最中の皮そのものを木型で焼く専門店。木型を用いる工程そのものが店の主業だが、創業年・木型継承の経緯はPlacesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "res-03",
+          "source_api": "google_places",
+          "source_id": "ChIJqfbrAOaLGGARjRJSt5urSCQ",
+          "title": "空也もなか",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒104-0061 東京都中央区銀座６丁目７−１９",
+            "primary_type": "菓子店",
+            "note": "最中専門の老舗(検索語:「空也 最中」)"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiOFC-zqeXhDOdpDKxihpszjVh6w9FBW_tlLOFLDVUOWReHFbI3cB4T4vONzn7Ssf3uQXvmTu95iqdiCsvLUchNqtdrt_MjDX7M5QUx8LZAfQNDI14h03b3sf6Bagok_crLOOInzw=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "Naoko Eguchi", "uri": "https://maps.google.com/maps/contrib/106701454584449526055" } ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=2614528268972462733&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-16T07:19:47+00:00" },
+          "researcher_note": "明治創業として知られる銀座の最中専門店だが、創業年・木型使用の有無はPlacesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "res-04",
+          "source_api": "google_places",
+          "source_id": "ChIJ6zU6eMiRQTUR7EQ8viREEcc",
+          "title": "鈴懸本店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒812-0026 福岡県福岡市博多区上川端町１２−２０ １階",
+            "primary_type": "菓子店",
+            "note": "鈴の意匠の最中「鈴乃最中」等で知られる和菓子店(検索語:「鈴懸 落雁」)"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjFfaSJaqtAeQZ3nTV6CyPwGSwRqCh0XaF1uJYyVvvbA-tuRqdmaJAkiGdrR1OX4dyM3SyaAVyKwZQzZl00mmk_CaqnOy8v9TXkHmiBb4eIRTQCCAQcKcNk8uZpssV8J8qinJM=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "鈴懸本店", "uri": "https://maps.google.com/maps/contrib/111426598334250941278" } ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=14344321212752872684&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-16T07:19:47+00:00" },
+          "researcher_note": "意匠性の高い最中で知られるが、木型の使用・継承に関する記述はPlacesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "res-05",
+          "source_api": "google_places",
+          "source_id": "ChIJE__QM1Wo9V8R9q_DgGpc-2Y",
+          "title": "越乃雪本舗 大和屋 本店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒940-0072 新潟県長岡市柳原町３−３",
+            "primary_type": "菓子店",
+            "note": "打ち物の落雁菓子「越乃雪」の老舗(検索語:「越乃雪 落雁」)"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whhk3YmqyjZ0dlCsfU-UL8NtmGlUldzzPeHyRx3PqnbQHZOwMbV0CVMnC1nTVy2YWoZqLJzBozQGFF_FFHF6OaRDKSLnPk0UXttSl6czDMZk3s3FBjEoY2GaG28K7A582jh46o=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "Taku Tsukada", "uri": "https://maps.google.com/maps/contrib/104880642258932321565" } ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=7420626423519621110&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-16T07:19:47+00:00" },
+          "researcher_note": "江戸期創業と伝わる老舗として知られるが、創業年・木型継承の詳細はPlacesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "res-06",
+          "source_api": "google_places",
+          "source_id": "ChIJObYJEAh2GWARg3zTQLKBIrA",
+          "title": "とらや工房",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒412-0024 静岡県御殿場市東山１０２２−１",
+            "primary_type": "菓子店",
+            "note": "老舗和菓子店の製造拠点(検索語:「とらや 落雁」)"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhgVllKWENpESVL1h9N4yzu3IbeTKf8k0_7zLnbgCbIFWGd6GCHea3SmZR6r88k55sfp08DNzsSHTWc_7XBSLLtVn383_2vNIkSlSVxxzQTrA3nKm0ufAx9zJAFP5eaUAtoGJSe=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "Kazuya Yamashita", "uri": "https://maps.google.com/maps/contrib/109070556252405626634" } ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=12691849302475242627&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-16T07:19:47+00:00" },
+          "researcher_note": "本店(東京)とは別の製造・体験拠点。木型を用いた落雁・和三盆の実演で知られるが、その詳細はPlacesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "res-07",
+          "source_api": "google_places",
+          "source_id": "ChIJ37DLDeaLGGAR8lVrlVa_fZA",
+          "title": "銀座 松﨑煎餅 本店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒104-0061 東京都中央区銀座３丁目１４−１５",
+            "primary_type": "菓子店",
+            "note": "煎餅の木型を用いる老舗(検索語:「煎餅 木型 老舗」)。発注は最中・落雁の例示だが「など」の範囲内の候補として収集"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjh7-9i8TqfF5UMIxyBOjfdGnn_MqqEscV1j5AeMkjorc6lUm2V-OrQYDCM4kWcqV1EZ4ZyxTFDFJfG3qJJ0IXTDSYSKxEFJW8CFrTHbWVU2s6nl1eppoA81COUMbpzmljFNtdSEw=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "MATSUZAKI SHOTEN 松崎煎餅 本店", "uri": "https://maps.google.com/maps/contrib/115973816333947288756" } ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=10411688292145386994&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-16T07:19:47+00:00" },
+          "researcher_note": "銀座の老舗煎餅店。最中・落雁ではなく煎餅の焼き型(木型)であり発注の例示そのものとはジャンルが異なる。木型継承の詳細はPlacesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "res-08",
+          "source_api": "google_places",
+          "source_id": "ChIJo9_K-6RgGGARqeXui2x2Vyc",
+          "title": "堂本 元木 本店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒210-0021 神奈川県川崎市川崎区元木１丁目２−４",
+            "primary_type": "菓子店",
+            "note": "煎餅の木型を用いる老舗(検索語:「煎餅 木型 老舗」)。res-07同様、発注の例示(最中・落雁)とはジャンルが異なる参考候補"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh9-NpNVp-GH3rtkvpj_8QZ2u9j_JnENeJzv19m5_6jforC9zgQ7KH3-alMXpnt-4Q__6KjoWQ8WrAKDAhTP6IgzyhKwCNu2VK1fpViDEwkannudTec4L2TmdH7mog1zfqczmSbbw=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "Keisuke Inaba", "uri": "https://maps.google.com/maps/contrib/103261439819415820272" } ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=2834864699029251497&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-16T07:19:47+00:00" },
+          "researcher_note": "川崎の老舗煎餅店。木型継承の経緯・創業年等はPlacesレスポンスに無く未確認。"
+        }
+      ]
+    }
+  ],
+  "ng": []
+}
