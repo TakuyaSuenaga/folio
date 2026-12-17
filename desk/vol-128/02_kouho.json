@@ -1,0 +1,525 @@
+{
+  "vol": 128,
+  "genres": [
+    {
+      "genre": "architecture",
+      "candidates": [
+        {
+          "cand_id": "arch-01",
+          "source_api": "google_places",
+          "source_id": "ChIJgRaozOfmAGARmWOBQQdKkDU",
+          "title": "大阪市中央公会堂",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒530-0005 大阪府大阪市北区中之島１丁目１−２７",
+            "primary_type": "イベント会場",
+            "note": "「大阪市中央公会堂」で検索。指名懸賞競技による原案決定(基本設計=大綱)と、その後の実施設計(細目)が別工程であったことを示す文献がNDLに複数所在する(ndl_refsを参照)。各文献の本文内容そのものはAPIレスポンスに無く未確認。",
+            "ndl_refs": [
+              {
+                "title": "大阪市公会堂(現・大阪市中央公会堂)の指名懸賞競技図案原図について",
+                "creator": "酒井 一光",
+                "url": "https://ndlsearch.ndl.go.jp/books/R000000004-I033059075"
+              },
+              {
+                "title": "大阪市中央公会堂の建築",
+                "creator": "山形 政昭",
+                "url": "https://ndlsearch.ndl.go.jp/books/R000000004-I4922752"
+              },
+              {
+                "title": "岩本栄之助と大阪市中央公会堂 : 特別展",
+                "creator": "",
+                "url": "https://ndlsearch.ndl.go.jp/books/R100000001-I2711B10931866"
+              }
+            ]
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wiuq-LC9zp9nfctORYQZM6T6tNqOadSF6v9rVOyJbTqoebCePPfwkb_lIQ3IlLJpyVdK-CWHfbPIEJXZS23aH3Q88lXP9orzibn2wLhs-JjsHRaLtk-PYV63UD5MZ7ALTKFLfZUs8mYP6bl=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              {
+                "name": "Hidesato Ozawa",
+                "uri": "https://maps.google.com/maps/contrib/108556726063651873612"
+              }
+            ]
+          },
+          "links": [
+            {
+              "label": "Google マップで見る",
+              "url": "https://maps.google.com/?cid=3859666275680740249&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "kind": "map"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-17T19:36:51+00:00"
+          },
+          "researcher_note": "指名懸賞競技(基本設計を先に決める工程)を経た実在建築として発注に最も近い。競技当選案と施工に至る実施設計の分離に関する一次的な経緯の確定はPlaces・NDLとも不可で、別途の裏取りが要る。"
+        },
+        {
+          "cand_id": "arch-02",
+          "source_api": "google_places",
+          "source_id": "ChIJ6YuFdgCLGGARJaqmkyLYs50",
+          "title": "国会議事堂",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒100-0014 東京都千代田区永田町１丁目７−１",
+            "primary_type": "政府機関",
+            "note": "「国会議事堂」で検索。設計競技の当選案(大綱)と、後年の政府営繕部門による実施設計(細目)が分かれていた旨は一般に知られるが、その経緯を裏付ける文献はこの検索では見つけられていない(未確認)。"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjNqV10VaM8gEHZVWTDJqTeoJHmYZYXV5UgHmE7c05Xf6sZDxA4m8nzAiQgVMkpLAf3ndE57LgpS-k66_uencG0Hy6-Q08xY_R8umQQ-3R4in59rgi0blgBZ47DxkRvkvkBSPVOJ1IwSl6l=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              {
+                "name": "sessan",
+                "uri": "https://maps.google.com/maps/contrib/108711727393036315125"
+              }
+            ]
+          },
+          "links": [
+            {
+              "label": "Google マップで見る",
+              "url": "https://maps.google.com/?cid=11363663927803554341&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "kind": "map"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-17T19:46:04+00:00"
+          },
+          "researcher_note": "発注と一般に結び付けられやすい建物だが、裏付け文献をAPIで確認できておらず、採否は編集部の判断に委ねる。"
+        },
+        {
+          "cand_id": "arch-03",
+          "source_api": "google_places",
+          "source_id": "ChIJEX3XFIOOGGAR3XdJvRjWLyM",
+          "title": "東京国立博物館",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒110-8712 東京都台東区上野公園１３−９",
+            "primary_type": "博物館",
+            "note": "「東京国立博物館本館」で検索、ヒットは本館を含む施設全体のPlacesエントリ。設計競技当選案と実施段階の変更に関する経緯はこの検索では裏付けを確認できていない(未確認)。"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjGRi9EXdZc-bznAuIS7idbgiVS_Frb1AdupHnQSbMdtRNzw1cEHqrFPz0-Rb7-H9e4vNwCURnW3sl1Ny7jr87zhY7P_YL3c2PkNtkq34ZpLgPPlKf8INwQSZ-Md8QrArbP2hwA=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              {
+                "name": "USS BLUE RIDGE",
+                "uri": "https://maps.google.com/maps/contrib/104980064004282753265"
+              }
+            ]
+          },
+          "links": [
+            {
+              "label": "Google マップで見る",
+              "url": "https://maps.google.com/?cid=2535480516976146397&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "kind": "map"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-17T19:46:04+00:00"
+          },
+          "researcher_note": "Placesのヒットは本館単体でなく施設名(東京国立博物館)。本館の設計競技経緯の裏付けは未確認。"
+        },
+        {
+          "cand_id": "arch-04",
+          "source_api": "google_places",
+          "source_id": "ChIJ42urufCLGGARjDu21SoAR1g",
+          "title": "明治生命館",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒100-0005 東京都千代田区丸の内２丁目１−１",
+            "primary_type": "",
+            "note": "「明治生命館」で検索。基本設計・実施設計の分離を示す文献はこの検索では見つけられていない(未確認)。"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi0EItsly5aMOs7pdypIhn9WfQ2oonEIZOVOtvYeIuqOP7wcNkYi2epc0BnvsNkDnjwtYPnB941-Mh9UsDStT3TKMVlsVm4SI3S6AC9wOi5XmVA1yO9w9xe-_vZlUvbJ8Cv5BS6=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              {
+                "name": "梅",
+                "uri": "https://maps.google.com/maps/contrib/116895550169341939027"
+              }
+            ]
+          },
+          "links": [
+            {
+              "label": "Google マップで見る",
+              "url": "https://maps.google.com/?cid=6361053182658231180&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "kind": "map"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-17T19:46:04+00:00"
+          },
+          "researcher_note": "重要文化財の近代建築として候補に加えたが、発注の二段階設計を裏付ける文献はこの検索では未確認。四候補中もっとも発注との距離がある。"
+        }
+      ]
+    },
+    {
+      "genre": "music",
+      "candidates": [
+        {
+          "cand_id": "mus-01",
+          "source_api": "itunes",
+          "source_id": 1452292490,
+          "title": "Mussorgsky: Pictures At An Exhibition / Ravel: Le Tombeau de Couperin",
+          "creator": "サー・ゲオルク・ショルティ & シカゴ交響楽団",
+          "year": 1980,
+          "publisher": "Decca Music Group Limited",
+          "meta": {
+            "primaryGenreName": "クラシック",
+            "trackCount": 14
+          },
+          "image": {
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/98/0f/1e/980f1ea4-f997-d29e-ce20-852fb7f5c746/00028948331109.rgb.jpg/600x600bb.jpg",
+            "source": "itunes"
+          },
+          "links": [
+            {
+              "label": "iTunesで見る",
+              "url": "https://music.apple.com/jp/album/mussorgsky-pictures-at-an-exhibition-ravel-le/1452292490?uo=4",
+              "kind": "stream"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-17T19:45:21+00:00"
+          },
+          "researcher_note": "collectionNameに「Ravel」の記載があり、ムソルグスキーのピアノ原曲(大綱)をラヴェルが管弦楽編曲した版であることをタイトルから確認できる。編曲依頼の経緯・年代はiTunesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "mus-02",
+          "source_api": "itunes",
+          "source_id": 1452397913,
+          "title": "Mussorgsky: Pictures at an Exhibition - Ravel: La Valse",
+          "creator": "アンドレ・プレヴィン & ウィーン・フィルハーモニー管弦楽団",
+          "year": 1986,
+          "publisher": "Universal International Music B.V.",
+          "meta": {
+            "primaryGenreName": "クラシック",
+            "trackCount": 16
+          },
+          "image": {
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ab/4b/c1/ab4bc11f-7bc0-1879-5914-d2a1f149d782/00028948310838.rgb.jpg/600x600bb.jpg",
+            "source": "itunes"
+          },
+          "links": [
+            {
+              "label": "iTunesで見る",
+              "url": "https://music.apple.com/jp/album/mussorgsky-pictures-at-an-exhibition-ravel-la-valse/1452397913?uo=4",
+              "kind": "stream"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-17T19:45:21+00:00"
+          },
+          "researcher_note": "mus-01と同じ原曲・編曲者の組み合わせの別録音。カップリング曲(La Valse)はラヴェル自身の作のため、同タイトル内の二曲を混同しないよう注意。"
+        },
+        {
+          "cand_id": "mus-03",
+          "source_api": "itunes",
+          "source_id": 995354135,
+          "title": "Pictures at an Exhibition",
+          "creator": "ミネソタ管弦楽団 & 大植英次",
+          "year": 2012,
+          "publisher": "Reference Recordings",
+          "meta": {
+            "primaryGenreName": "クラシック",
+            "trackCount": 23
+          },
+          "image": {
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/0f/2b/e0/0f2be062-cc6e-ef61-a3c0-a4004a5c3165/030911107925.jpg/600x600bb.jpg",
+            "source": "itunes"
+          },
+          "links": [
+            {
+              "label": "iTunesで見る",
+              "url": "https://music.apple.com/jp/album/pictures-at-an-exhibition/995354135?uo=4",
+              "kind": "stream"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-17T19:45:21+00:00"
+          },
+          "researcher_note": "タイトルのみでは編曲者名が確認できない。ラヴェル編曲版かどうかはこのレスポンスだけでは未確認で、採否前に版の確認が要る。"
+        },
+        {
+          "cand_id": "mus-04",
+          "source_api": "itunes",
+          "source_id": 714868459,
+          "title": "Bach By Stokowski",
+          "creator": "レオポルド・ストコフスキー",
+          "year": 2011,
+          "publisher": "EMI CLASSICS",
+          "meta": {
+            "primaryGenreName": "クラシック",
+            "trackCount": 11
+          },
+          "image": {
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/ce/11/32/ce11327d-1c86-ede5-083a-ef2f6160765c/05099909571358.jpg/600x600bb.jpg",
+            "source": "itunes"
+          },
+          "links": [
+            {
+              "label": "iTunesで見る",
+              "url": "https://music.apple.com/jp/album/bach-by-stokowski/714868459?uo=4",
+              "kind": "stream"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-17T19:45:21+00:00"
+          },
+          "researcher_note": "タイトルに「Stokowski」と明記され、バッハが鍵盤(オルガン等)用に書いた原曲をストコフスキーが後年管弦楽編曲した版群であることを確認できる。個々の曲の原曲・編曲年代はトラック単位ではiTunesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "mus-05",
+          "source_api": "itunes",
+          "source_id": 1889002756,
+          "title": "Bach: The Transcriptions by Stokowski (Toccata & Fugue, Passacaglia, Air on the G string ..) [Remastered 2021]",
+          "creator": "レオポルド・ストコフスキー & レオポルド・ストコフスキー交響楽団",
+          "year": 2021,
+          "publisher": "Alexandre Bak - Classical Music Reference Recording",
+          "meta": {
+            "primaryGenreName": "クラシック",
+            "trackCount": 11
+          },
+          "image": {
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/19/1c/a8/191ca888-7da8-8615-3a98-8c6300d032c9/5903600341786.jpg/600x600bb.jpg",
+            "source": "itunes"
+          },
+          "links": [
+            {
+              "label": "iTunesで見る",
+              "url": "https://music.apple.com/jp/album/bach-the-transcriptions-by-stokowski-toccata-fugue/1889002756?uo=4",
+              "kind": "stream"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-17T19:45:21+00:00"
+          },
+          "researcher_note": "タイトルに編曲対象として「Toccata & Fugue」が明記され、トッカータとフーガ ニ短調(原曲=オルガン独奏)を含む編曲集であることをタイトルから確認できる。2021年リマスター盤。"
+        },
+        {
+          "cand_id": "mus-06",
+          "source_api": "itunes",
+          "source_id": 1761612875,
+          "title": "Stokowski's Symphonic Bach",
+          "creator": "マティアス・バーメルト & BBCフィルハーモニック・オーケストラ",
+          "year": 1993,
+          "publisher": "Chandos Records",
+          "meta": {
+            "primaryGenreName": "クラシック",
+            "trackCount": 14
+          },
+          "image": {
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6c/d3/35/6cd335f7-8563-2758-b0f9-661e003e5ead/5059864925931.png/600x600bb.jpg",
+            "source": "itunes"
+          },
+          "links": [
+            {
+              "label": "iTunesで見る",
+              "url": "https://music.apple.com/jp/album/stokowskis-symphonic-bach/1761612875?uo=4",
+              "kind": "stream"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-17T19:45:21+00:00"
+          },
+          "researcher_note": "ストコフスキー自身の指揮ではなく、他指揮者(バーメルト)による「ストコフスキー編曲版」の再演盤。編曲者(大綱を肉付けした者)と演奏者が分かれる層がさらに一段加わる点に留意。"
+        }
+      ]
+    },
+    {
+      "genre": "poetry",
+      "candidates": [
+        {
+          "cand_id": "poe-01",
+          "source_api": "ndl+openbd",
+          "source_id": "9784305600301",
+          "title": "久保田淳座談集 暁の明星 歌の流れ、歌のひろがり",
+          "creator": "久保田淳／編著 藤平春男／著 佐藤謙三／著 丸谷才一／著 岡野弘彦／著 佐佐木幸綱／著 ほか",
+          "year": 2012,
+          "publisher": "笠間書院",
+          "meta": {
+            "pubdate": "20120227"
+          },
+          "image": {
+            "url": "https://cover.openbd.jp/9784305600301.jpg",
+            "source": "openbd"
+          },
+          "links": [
+            {
+              "label": "NDLサーチで見る",
+              "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I023418541",
+              "kind": "catalog"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-17T19:48:16+00:00"
+          },
+          "researcher_note": "歌道の碩学らによる和歌史座談集。題詠・歌合など制度面を主題とした章があるかはopenBDの要約に記載が無く未確認。"
+        },
+        {
+          "cand_id": "poe-02",
+          "source_api": "ndl+openbd",
+          "source_id": "9784023316553",
+          "title": "あなたと短歌",
+          "creator": "永田,和宏,1947- 知花,くらら",
+          "year": 2018,
+          "publisher": "朝日新聞出版",
+          "meta": {
+            "pubdate": "201801"
+          },
+          "links": [
+            {
+              "label": "NDLサーチで見る",
+              "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I028716248",
+              "kind": "catalog"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-17T19:48:16+00:00"
+          },
+          "researcher_note": "短歌の対談形式の入門書。題詠・歌会始の制度を主題とした記述かはopenBDの要約に無く未確認。openBDのcoverは空文字のためimage無し。"
+        },
+        {
+          "cand_id": "poe-03",
+          "source_api": "ndl+openbd",
+          "source_id": "9784305102621",
+          "title": "和泉式部の研究 日記・歌集を中心に",
+          "creator": "小松登美／著",
+          "year": 1995,
+          "publisher": "笠間書院",
+          "meta": {
+            "pubdate": "19950501",
+            "note": "NDL検索で『和泉式部百首歌』(事前に定められた百の題に沿って詠む形式)を扱う関連論文群とともに所在が確認できた書籍。"
+          },
+          "links": [
+            {
+              "label": "NDLサーチで見る",
+              "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000002420581",
+              "kind": "catalog"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-17T19:48:16+00:00"
+          },
+          "researcher_note": "和泉式部の日記・家集(歌集)研究書。百首歌(外部から与えられた題に沿って詠む形式)への言及の有無はopenBDの要約に無く未確認。openBDのcoverは空文字のためimage無し。"
+        },
+        {
+          "cand_id": "poe-04",
+          "source_api": "ndl+openbd",
+          "source_id": "9784480097545",
+          "title": "藤原定家全歌集 上",
+          "creator": "藤原定家／著 久保田淳／解説",
+          "year": 2017,
+          "publisher": "筑摩書房",
+          "meta": {
+            "pubdate": "20170807"
+          },
+          "image": {
+            "url": "https://cover.openbd.jp/9784480097545.jpg",
+            "source": "openbd"
+          },
+          "links": [
+            {
+              "label": "NDLサーチで見る",
+              "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I028387217",
+              "kind": "catalog"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-17T19:48:16+00:00"
+          },
+          "researcher_note": "藤原定家の全詠歌を収める全歌集。定家は数々の応製百首・歌合に外部から与えられた題で出詠しており、本書はその実作を収める一次資料にあたる。個々の歌の制作背景の詳細はopenBDの要約に無く未確認。"
+        },
+        {
+          "cand_id": "poe-05",
+          "source_api": "ndl+openbd",
+          "source_id": "9784757609457",
+          "title": "院政期和歌文学の基層と周縁",
+          "creator": "佐藤,明浩,1961-",
+          "year": 2020,
+          "publisher": "和泉書院",
+          "meta": {
+            "pubdate": "202002"
+          },
+          "links": [
+            {
+              "label": "NDLサーチで見る",
+              "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I030251711",
+              "kind": "catalog"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-17T19:48:16+00:00"
+          },
+          "researcher_note": "歌合・百首歌(題詠)が制度として確立した院政期の和歌文学を扱う研究書。題詠そのものを論じた章の有無はopenBDの要約に無く未確認。openBDのcoverは空文字のためimage無し。"
+        },
+        {
+          "cand_id": "poe-06",
+          "source_api": "ndl+openbd",
+          "source_id": "9784831877765",
+          "title": "歌合の本質と展開 : 中世・近世から近代へ",
+          "creator": "安井,重雄",
+          "year": 2024,
+          "publisher": "法藏館",
+          "meta": {
+            "pubdate": "202402"
+          },
+          "links": [
+            {
+              "label": "NDLサーチで見る",
+              "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I033361547",
+              "kind": "catalog"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-17T19:48:16+00:00"
+          },
+          "researcher_note": "題があらかじめ与えられ歌を後から詠む制度である歌合そのものを主題とした研究書。発注の『その制度自体を扱った書物』に直接該当する。openBDのcoverは空文字のためimage無し。"
+        }
+      ]
+    }
+  ],
+  "ng": []
+}

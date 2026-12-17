@@ -1,0 +1,51 @@
+{
+  "vol": 128,
+  "machine": {
+    "genko_match": true,
+    "genko_detail": {
+      "lead": true,
+      "items[0].essay": true,
+      "items[1].essay": true,
+      "items[2].essay": true
+    },
+    "links_ok": true,
+    "links_detail": {
+      "present": {
+        "https://maps.google.com/?cid=3859666275680740249&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA": true,
+        "https://music.apple.com/jp/album/mussorgsky-pictures-at-an-exhibition-ravel-le/1452292490?uo=4": true,
+        "https://ndlsearch.ndl.go.jp/books/R100000002-I033361547": true
+      },
+      "unknown_external": [],
+      "unsafe_schemes": [],
+      "event_handlers": [],
+      "meta_refresh": false,
+      "css_external": []
+    },
+    "pr_labels_ok": true,
+    "html_ok": true,
+    "okuzuke_ok": true,
+    "url_status": [
+      { "url": "https://maps.google.com/?cid=3859666275680740249&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "status": 200 },
+      { "url": "https://music.apple.com/jp/album/mussorgsky-pictures-at-an-exhibition-ravel-le/1452292490?uo=4", "status": 200 },
+      { "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I033361547", "status": 200 }
+    ]
+  },
+  "shiteki": [
+    {
+      "id": "P-01",
+      "location": "items[0](大阪市中央公会堂) DATA欄「ndl_refs」行",
+      "severity": "minor",
+      "type": "組版",
+      "genzai": "[{&#x27;title&#x27;: &#x27;大阪市公会堂(現・大阪市中央公会堂)の指名懸賞競技図案原図について&#x27;, &#x27;creator&#x27;: &#x27;酒井 一光&#x27;, &#x27;url&#x27;: &#x27;...&#x27;}, {...}, {...}] というPythonのlist/dictをそのまま文字列化した表示になっており、読者に内部データ構造がそのまま露出している",
+      "teisei": "ndl_refsを「・酒井一光『大阪市公会堂(現・大阪市中央公会堂)の指名懸賞競技図案原図について』」のような箇条書き・整形済みテキストで表示するか、検証用途に留めるならDATA欄から除外する(scripts/render_issue.pyの_metadata_rowsがlist値をstr()でそのまま文字列化しているための表示崩れ)"
+    },
+    {
+      "id": "P-02",
+      "location": "items[0](大阪市中央公会堂) essay本文 / DATA欄「ndl_refs」内creator",
+      "severity": "minor",
+      "type": "表記統一",
+      "genzai": "essay本文「酒井一光や山形政昭ら複数の書き手」(姓名間スペース無し)",
+      "teisei": "DATA欄ndl_refsの表記「酒井 一光」「山形 政昭」(姓名間に半角スペース有り)に合わせ、本文側も「酒井 一光」「山形 政昭」に統一する(またはDATA欄側をスペース無しに統一する)"
+    }
+  ]
+}
