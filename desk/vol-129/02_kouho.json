@@ -1,0 +1,791 @@
+{
+  "vol": 129,
+  "genres": [
+    {
+      "genre": "architecture",
+      "candidates": [
+        {
+          "cand_id": "arc-01",
+          "source_api": "google_places",
+          "source_id": "ChIJz2wz5m6LGGARKht4Q6kzL7E",
+          "title": "霞が関ビルディング",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒100-6001 東京都千代田区霞が関３丁目２−５",
+            "primary_type": "ビジネス センター"
+          },
+          "links": [
+            {
+              "label": "Google マップで見る",
+              "url": "https://maps.google.com/?cid=12767480270693079850&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "kind": "map"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-18T19:32:19+00:00"
+          },
+          "researcher_note": "超高層ビル。『耐震基準改定の系譜』の発注に対し、所在・実在をPlacesで確認。具体的な竣工年・改定年譜はAPI外のためエディター側での確認が必要。",
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjDNxeDpw_mXkxR2ylAkeOWv16214YlchOy5x1DMSaFpymrDBjtkbYuvuSM596CxlTT6KGtV2MFmCI_LT9ukM2k6HlWidVJFufvwJmYyAf9jTuiB_AI58QP3jcxWEshT8b7r257gpQ9OfQ=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              {
+                "name": "Keiichi MATSUZAKI",
+                "uri": "https://maps.google.com/maps/contrib/111817578113824651468"
+              }
+            ]
+          }
+        },
+        {
+          "cand_id": "arc-02",
+          "source_api": "google_places",
+          "source_id": "ChIJCewJkL2LGGAR3Qmk0vCTGkg",
+          "title": "東京タワー",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒105-0011 東京都港区芝公園４丁目２−８",
+            "primary_type": "展望台"
+          },
+          "links": [
+            {
+              "label": "Google マップで見る",
+              "url": "https://maps.google.com/?cid=5195627782660688349&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "kind": "map"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-18T19:32:19+00:00"
+          },
+          "researcher_note": "展望塔建築。発注の候補として所在・実在をPlacesで確認。改修史の詳細はAPI外のため未検証。",
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi9c8zLtat9fDFnxUq0lUKGmgbgga7PSsa_XTv2iZb24gnJjGyYakBH-mKwM5vaYfAJhyTx4CyJqYoqQmiYsI0NoiTxRoS0yZBq-G_Yts-_4er76jXj6NeTGiM7Ulz0FL4qs9iy3g=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              {
+                "name": "David Johnston",
+                "uri": "https://maps.google.com/maps/contrib/115712675762590348454"
+              }
+            ]
+          }
+        },
+        {
+          "cand_id": "arc-03",
+          "source_api": "google_places",
+          "source_id": "ChIJ35ov0dCOGGARKvdDH7NPHX0",
+          "title": "東京スカイツリー",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒131-0045 東京都墨田区押上１丁目１−２",
+            "primary_type": "展望台"
+          },
+          "links": [
+            {
+              "label": "Google マップで見る",
+              "url": "https://maps.google.com/?cid=9015449659807889194&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "kind": "map"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-18T19:32:19+00:00"
+          },
+          "researcher_note": "展望塔建築。発注の候補として所在・実在をPlacesで確認。耐震技術の詳細はAPI外のため未検証。",
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg_ABDudrIa5dujml0QKlbGg3kl42l8B1-SA8dFMrOF-j5bi4G9cpV_jV-lAI-EmWX-cfP2spxwv6wzWpeJk5Fsj6w5vPqs0X3I2-exQvmFtiRGFUwPgV9zpnxNIr7g9O7EcdcGAA=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              {
+                "name": "Ian Burry",
+                "uri": "https://maps.google.com/maps/contrib/115476787733424217879"
+              }
+            ]
+          }
+        },
+        {
+          "cand_id": "arc-04",
+          "source_api": "google_places",
+          "source_id": "ChIJE6mKW_Cy9V8Rk_XO9Pq3zi4",
+          "title": "東京電力ホールディングス株式会社 柏崎刈羽原子力発電所 サービスホール",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒945-0307 新潟県刈羽郡刈羽村刈羽４２３６−１",
+            "primary_type": "博物館"
+          },
+          "links": [
+            {
+              "label": "Google マップで見る",
+              "url": "https://maps.google.com/?cid=3372835459423991187&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "kind": "map"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-18T19:32:19+00:00"
+          },
+          "researcher_note": "原子力発電施設の見学施設。耐震基準の見直し事例の候補として所在・実在をPlacesで確認。被災・改修史の詳細はAPI外のため未検証。",
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiwPOZlMnyVWcbnCh7Y6-zEDoofi8qTyyOCIMhe3bX4hpoTnZaJoN8oVqvtmL_ObR9Fe9XYIwkHDpIz2w3fFJnzAwpON3vRO8efs94-nFHD5rDI5ezeNBREjCwYvOGjIOqK-j2_=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              {
+                "name": "amaseu",
+                "uri": "https://maps.google.com/maps/contrib/102101960913216520715"
+              }
+            ]
+          }
+        },
+        {
+          "cand_id": "arc-05",
+          "source_api": "google_places",
+          "source_id": "ChIJjbHp7QKz9V8REICQVwsAlC0",
+          "title": "東京電力ホールディングス株式会社 柏崎刈羽原子力発電所・サービスホール・見学受付",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒945-0016 新潟県柏崎市青山町１６−４６",
+            "primary_type": "サービス"
+          },
+          "links": [
+            {
+              "label": "Google マップで見る",
+              "url": "https://maps.google.com/?cid=3284250076973662224&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "kind": "map"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-18T19:32:19+00:00"
+          },
+          "researcher_note": "原子力発電施設の見学施設。耐震基準の見直し事例の候補として所在・実在をPlacesで確認。被災・改修史の詳細はAPI外のため未検証。",
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgUOPAeviSLMd8UNAhNmq7L1XNQfylLan2OvzHRQJCrdQQ8rzJf4i9fs_rx_iHNzm4YyPxXZJTQfEKfe2mAt-a6QkqyfyjG1DCyv35ph3G50j1-PDF99y15B_e4JOBDowbqmdTZGpBIl3JH=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              {
+                "name": "cola seran",
+                "uri": "https://maps.google.com/maps/contrib/107982237772033129856"
+              }
+            ]
+          }
+        },
+        {
+          "cand_id": "arc-06",
+          "source_api": "google_places",
+          "source_id": "ChIJ6YuFdgCLGGARJaqmkyLYs50",
+          "title": "国会議事堂",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒100-0014 東京都千代田区永田町１丁目７−１",
+            "primary_type": "政府機関"
+          },
+          "links": [
+            {
+              "label": "Google マップで見る",
+              "url": "https://maps.google.com/?cid=11363663927803554341&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "kind": "map"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-18T19:32:19+00:00"
+          },
+          "researcher_note": "官庁建築。発注の候補として所在・実在をPlacesで確認。改修史の詳細はAPI外のため未検証。",
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgcitq197biRa8b-DBaEfQfSwobOxMBIZGIK4E_-5NDmez7YesXdacmysW4lmOUSRTcLpgcHfVUtAEWttW5zRDVCoPeLzs-Wi8zCHAXDLmihJeHrh5ecHkhltnvaebo9G_IQ0Apz0HkPBMv=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              {
+                "name": "sessan",
+                "uri": "https://maps.google.com/maps/contrib/108711727393036315125"
+              }
+            ]
+          }
+        },
+        {
+          "cand_id": "arc-07",
+          "source_api": "google_places",
+          "source_id": "ChIJWco6Ag70QDURMOTNdshmi14",
+          "title": "熊本城",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒860-0002 熊本県熊本市中央区本丸１−１",
+            "primary_type": "城"
+          },
+          "links": [
+            {
+              "label": "Google マップで見る",
+              "url": "https://maps.google.com/?cid=6812651872500704304&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "kind": "map"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-18T19:32:19+00:00"
+          },
+          "researcher_note": "城郭建築。被災・復旧を伴う候補として所在・実在をPlacesで確認。復旧基準の詳細はAPI外のため未検証。",
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgt9vimJHydkvalMQwJDWQgBV5rGh4ITVDUix-5xQ93e-OQlLPip92AtFMQ0Mky1sInNh8mCTpbmc9r03nltkDa8_IKPd8IQug3MMPzhSu3LsBhrY5vtCqdLuRHsi2JpgcjJH_4BDOB7j0=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              {
+                "name": "Ugandan Knuckles",
+                "uri": "https://maps.google.com/maps/contrib/103547288872315708723"
+              }
+            ]
+          }
+        },
+        {
+          "cand_id": "arc-08",
+          "source_api": "google_places",
+          "source_id": "ChIJed3mI_DdAGARJyFcpACSbwc",
+          "title": "あべのハルカス",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒545-6016 大阪府大阪市阿倍野区阿倍野筋１丁目１−４３",
+            "primary_type": "サービス"
+          },
+          "links": [
+            {
+              "label": "Google マップで見る",
+              "url": "https://maps.google.com/?cid=535807412135534887&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "kind": "map"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-18T19:32:19+00:00"
+          },
+          "researcher_note": "超高層ビル。発注の候補として所在・実在をPlacesで確認。構造詳細はAPI外のため未検証。",
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgIJ4McZqcKpM1Yx_ozPB91AaTbjJ7dzu5IXvfVLri4FxePGpQXdTx8sUNNnE41b4Y-3To52cNC759jZfwW8aHnfhPK77i5CQzST6FMEEiLsH9YXfHsJpou0tuALraDpiiAc0Q8aLljf6lr=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              {
+                "name": "Jong doo Choi",
+                "uri": "https://maps.google.com/maps/contrib/114860267039631454906"
+              }
+            ]
+          }
+        },
+        {
+          "cand_id": "arc-09",
+          "source_api": "google_places",
+          "source_id": "ChIJDx7mUtxgGmARaW_bfSi6P7Y",
+          "title": "中部電力(株) 浜岡原子力発電所",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒437-1604 静岡県御前崎市佐倉５５６１",
+            "primary_type": "製造元"
+          },
+          "links": [
+            {
+              "label": "Google マップで見る",
+              "url": "https://maps.google.com/?cid=13132419721508646761&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "kind": "map"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-18T19:32:19+00:00"
+          },
+          "researcher_note": "原子力発電施設。耐震基準見直し事例の候補として所在・実在をPlacesで確認。詳細はAPI外のため未検証。",
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiISQioxJJ4fBemra22qdA6TApw4i34nf83skxtH9wM-ji_nUMz14leiziNqyLUZ329gYH9tb2OQd51MMJ-R171EOZOEs5CPb7T0xSZ6vDm0ZrveirkYJJvPKuaSQqG9UHxLi24=s4800-w512",
+            "source": "google-places",
+            "attributions": [
+              {
+                "name": "Tourist Attraction",
+                "uri": "https://maps.google.com/maps/contrib/111468564568606018646"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "genre": "music",
+      "candidates": [
+        {
+          "cand_id": "mus-01",
+          "source_api": "itunes",
+          "source_id": 269572838,
+          "title": "Thriller",
+          "creator": "マイケル・ジャクソン",
+          "year": 1982,
+          "publisher": "",
+          "meta": {
+            "trackCount": 9,
+            "copyright": "℗ 1982 MJJ Productions Inc.",
+            "primaryGenreName": "ポップ"
+          },
+          "image": {
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/32/4f/fd/324ffda2-9e51-8f6a-0c2d-c6fd2b41ac55/074643811224.jpg/600x600bb.jpg",
+            "source": "itunes"
+          },
+          "links": [
+            {
+              "label": "Apple Musicで見る",
+              "url": "https://music.apple.com/jp/album/thriller/269572838?uo=4",
+              "kind": "stream"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-18T19:31:59+00:00"
+          },
+          "researcher_note": "1982年発表の原盤。後続の増補・記念盤群の起点。"
+        },
+        {
+          "cand_id": "mus-02",
+          "source_api": "itunes",
+          "source_id": 273048762,
+          "title": "Thriller (25th Anniversary) [Deluxe Edition]",
+          "creator": "マイケル・ジャクソン",
+          "year": 1982,
+          "publisher": "",
+          "meta": {
+            "trackCount": 35,
+            "copyright": "℗ 1982, 2001, 2008 MJJ Productions Inc.",
+            "primaryGenreName": "ポップ"
+          },
+          "image": {
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b5/58/d3/b558d32f-24fd-c889-d544-bc4c96f6113e/dj.oinzmlgt.jpg/600x600bb.jpg",
+            "source": "itunes"
+          },
+          "links": [
+            {
+              "label": "Apple Musicで見る",
+              "url": "https://music.apple.com/jp/album/thriller-25th-anniversary-deluxe-edition/273048762?uo=4",
+              "kind": "stream"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-18T19:31:59+00:00"
+          },
+          "researcher_note": "2001・2008年の音源を加えた25周年記念デラックス版。原盤に続く増補の一例。"
+        },
+        {
+          "cand_id": "mus-03",
+          "source_api": "itunes",
+          "source_id": 1641780996,
+          "title": "Thriller 40",
+          "creator": "マイケル・ジャクソン",
+          "year": 2022,
+          "publisher": "",
+          "meta": {
+            "trackCount": 34,
+            "copyright": "℗ 2022 Sony Music Entertainment",
+            "primaryGenreName": "ポップ"
+          },
+          "image": {
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/73/8c/e1/738ce1db-60bd-eb25-0059-18778c1ca9b3/196589412409.jpg/600x600bb.jpg",
+            "source": "itunes"
+          },
+          "links": [
+            {
+              "label": "Apple Musicで見る",
+              "url": "https://music.apple.com/jp/album/thriller-40/1641780996?uo=4",
+              "kind": "stream"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-18T19:31:59+00:00"
+          },
+          "researcher_note": "2022年発表の40周年記念盤。原盤から40年を経てなお版が重ねられている例。"
+        },
+        {
+          "cand_id": "mus-04",
+          "source_api": "itunes",
+          "source_id": 594061854,
+          "title": "Rumours",
+          "creator": "フリートウッド・マック",
+          "year": 1977,
+          "publisher": "",
+          "meta": {
+            "trackCount": 11,
+            "copyright": "℗ 2004 Warner Records Inc.",
+            "primaryGenreName": "ロック"
+          },
+          "image": {
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4d/13/ba/4d13bac3-d3d5-7581-2c74-034219eadf2b/081227970949.jpg/600x600bb.jpg",
+            "source": "itunes"
+          },
+          "links": [
+            {
+              "label": "Apple Musicで見る",
+              "url": "https://music.apple.com/jp/album/rumours/594061854?uo=4",
+              "kind": "stream"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-18T19:31:59+00:00"
+          },
+          "researcher_note": "1977年発表の原盤。後続のリマスター・デラックス版群の起点。"
+        },
+        {
+          "cand_id": "mus-05",
+          "source_api": "itunes",
+          "source_id": 651871544,
+          "title": "Rumours (Deluxe Edition)",
+          "creator": "フリートウッド・マック",
+          "year": 1977,
+          "publisher": "",
+          "meta": {
+            "trackCount": 40,
+            "copyright": "℗ 2013 Warner Records Inc. Marketed by Rhino Entertainment Company, a Warner Music Group Company.",
+            "primaryGenreName": "ロック"
+          },
+          "image": {
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/dd/77/35/dd773533-06a7-4566-bef4-2c43c24d08f6/603497925759.jpg/600x600bb.jpg",
+            "source": "itunes"
+          },
+          "links": [
+            {
+              "label": "Apple Musicで見る",
+              "url": "https://music.apple.com/jp/album/rumours-deluxe-edition/651871544?uo=4",
+              "kind": "stream"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-18T19:31:59+00:00"
+          },
+          "researcher_note": "2013年発表のデラックス版(ボーナストラック・ライブ音源を増補)。"
+        },
+        {
+          "cand_id": "mus-06",
+          "source_api": "itunes",
+          "source_id": 651879763,
+          "title": "Rumours (Super Deluxe Edition)",
+          "creator": "フリートウッド・マック",
+          "year": 1977,
+          "publisher": "",
+          "meta": {
+            "trackCount": 59,
+            "copyright": "℗ 2013 Warner Records Inc. Marketed by Rhino Entertainment Company, a Warner Music Group Company.",
+            "primaryGenreName": "ロック"
+          },
+          "image": {
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2a/eb/dc/2aebdc18-c2c0-0fdd-fb85-07538a925700/603497925766.jpg/600x600bb.jpg",
+            "source": "itunes"
+          },
+          "links": [
+            {
+              "label": "Apple Musicで見る",
+              "url": "https://music.apple.com/jp/album/rumours-super-deluxe-edition/651879763?uo=4",
+              "kind": "stream"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-18T19:31:59+00:00"
+          },
+          "researcher_note": "2013年発表のスーパーデラックス版(未発表音源・ライブ盤を含む大幅増補)。"
+        },
+        {
+          "cand_id": "mus-07",
+          "source_api": "itunes",
+          "source_id": 1483708628,
+          "title": "Rumours (2001 Remaster)",
+          "creator": "フリートウッド・マック",
+          "year": 1977,
+          "publisher": "",
+          "meta": {
+            "trackCount": 11,
+            "copyright": "℗ 2019 Warner Records Inc. Marketed by Rhino Entertainment Company, A Warner Music Group Company.",
+            "primaryGenreName": "ロック"
+          },
+          "image": {
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d3/94/13/d39413b7-f646-e6a6-17b6-de58e899ddc2/603497848416.jpg/600x600bb.jpg",
+            "source": "itunes"
+          },
+          "links": [
+            {
+              "label": "Apple Musicで見る",
+              "url": "https://music.apple.com/jp/album/rumours-2001-remaster/1483708628?uo=4",
+              "kind": "stream"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-18T19:31:59+00:00"
+          },
+          "researcher_note": "2001年リマスター音源による再発盤。"
+        },
+        {
+          "cand_id": "mus-08",
+          "source_api": "itunes",
+          "source_id": 1441164604,
+          "title": "Sgt. Pepper's Lonely Hearts Club Band",
+          "creator": "ビートルズ",
+          "year": 1967,
+          "publisher": "",
+          "meta": {
+            "trackCount": 15,
+            "copyright": "℗ 2009 Calderstone Productions Limited (a division of Universal Music Group)",
+            "primaryGenreName": "ロック"
+          },
+          "image": {
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/6f/79/8d/6f798d84-7475-8525-fc91-f7b51b2b5a9b/00602567725428.rgb.jpg/600x600bb.jpg",
+            "source": "itunes"
+          },
+          "links": [
+            {
+              "label": "Apple Musicで見る",
+              "url": "https://music.apple.com/jp/album/sgt-peppers-lonely-hearts-club-band/1441164604?uo=4",
+              "kind": "stream"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-18T19:31:59+00:00"
+          },
+          "researcher_note": "1967年発表の原盤(2009年リマスター配信)。後続の増補版群の起点。"
+        },
+        {
+          "cand_id": "mus-09",
+          "source_api": "itunes",
+          "source_id": 1440883320,
+          "title": "Sgt. Pepper's Lonely Hearts Club Band (Deluxe Edition) [2017 Remix & Remaster]",
+          "creator": "ビートルズ",
+          "year": 1967,
+          "publisher": "",
+          "meta": {
+            "trackCount": 32,
+            "copyright": "℗ 2017 Calderstone Productions Limited (a Division of Universal Music Group) / Apple Corps Limited",
+            "primaryGenreName": "ロック"
+          },
+          "image": {
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/fb/9d/02/fb9d02a4-2f7d-5b4a-2022-57deb888beca/17UMGIM10500.rgb.jpg/600x600bb.jpg",
+            "source": "itunes"
+          },
+          "links": [
+            {
+              "label": "Apple Musicで見る",
+              "url": "https://music.apple.com/jp/album/sgt-peppers-lonely-hearts-club-band-deluxe-edition/1440883320?uo=4",
+              "kind": "stream"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-18T19:31:59+00:00"
+          },
+          "researcher_note": "2017年発表の50周年記念デラックス版(2017リミックス・未発表音源を増補)。"
+        },
+        {
+          "cand_id": "mus-10",
+          "source_api": "itunes",
+          "source_id": 1435552131,
+          "title": "Sgt. Pepper's Lonely Hearts Club Band (Super Deluxe Edition) [2017 Remix & Remaster]",
+          "creator": "ビートルズ",
+          "year": 1967,
+          "publisher": "",
+          "meta": {
+            "trackCount": 65,
+            "copyright": "This Compilation ℗ 2017 Calderstone Productions Limited (a Division of Universal Music Group) / Apple Corps Limited",
+            "primaryGenreName": "ロック"
+          },
+          "image": {
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/92/e3/a7/92e3a7bf-ec90-ff7b-efbb-8c26cb9b2c5c/18UMGIM49153.rgb.jpg/600x600bb.jpg",
+            "source": "itunes"
+          },
+          "links": [
+            {
+              "label": "Apple Musicで見る",
+              "url": "https://music.apple.com/jp/album/sgt-peppers-lonely-hearts-club-band-super-deluxe-edition/1435552131?uo=4",
+              "kind": "stream"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-18T19:31:59+00:00"
+          },
+          "researcher_note": "2017年発表の50周年記念スーパーデラックス版(未発表音源・セッション音源を大幅増補)。"
+        },
+        {
+          "cand_id": "mus-11",
+          "source_api": "itunes",
+          "source_id": 1573250333,
+          "title": "Sgt. Pepper's Lonely Hearts Club Band (2017 Mix)",
+          "creator": "ビートルズ",
+          "year": 1967,
+          "publisher": "",
+          "meta": {
+            "trackCount": 13,
+            "copyright": "℗ 2021 Calderstone Productions Limited (a Division of Universal Music Group) / Apple Corps Limited",
+            "primaryGenreName": "ロック"
+          },
+          "image": {
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/64/85/d2/6485d219-91ac-5481-2668-7eab1320436d/21UMGIM57007.rgb.jpg/600x600bb.jpg",
+            "source": "itunes"
+          },
+          "links": [
+            {
+              "label": "Apple Musicで見る",
+              "url": "https://music.apple.com/jp/album/sgt-peppers-lonely-hearts-club-band-2017-mix/1573250333?uo=4",
+              "kind": "stream"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-18T19:31:59+00:00"
+          },
+          "researcher_note": "2017ミックスを単体収録した再発盤。"
+        }
+      ]
+    },
+    {
+      "genre": "book",
+      "candidates": [
+        {
+          "cand_id": "bok-01",
+          "source_api": "ndl+openbd",
+          "source_id": "9784000801010",
+          "title": "広辞苑",
+          "creator": "新村,出,1876-1967",
+          "year": 1991,
+          "publisher": "岩波書店",
+          "meta": {
+            "pubdate": "199111"
+          },
+          "links": [
+            {
+              "label": "NDLサーチで見る",
+              "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000002233103",
+              "kind": "catalog"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-18T19:31:50+00:00"
+          },
+          "researcher_note": "1991年刊の第4版。初版(1955年)以降、改訂を重ねてきた版の一つ。"
+        },
+        {
+          "cand_id": "bok-02",
+          "source_api": "ndl+openbd",
+          "source_id": "9784001300154",
+          "title": "広辞苑 第4版 : CD-ROM版 : EPWING",
+          "creator": "",
+          "year": 1994,
+          "publisher": "岩波書店",
+          "meta": {
+            "pubdate": "1994"
+          },
+          "links": [
+            {
+              "label": "NDLサーチで見る",
+              "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000008583943",
+              "kind": "catalog"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-18T19:31:50+00:00"
+          },
+          "researcher_note": "第4版のCD-ROM版(EPWING)。紙の改訂に伴い電子版としても再編集・刊行された例。"
+        },
+        {
+          "cand_id": "bok-03",
+          "source_api": "ndl+openbd",
+          "source_id": "9784000801232",
+          "title": "広辞苑",
+          "creator": "",
+          "year": 2009,
+          "publisher": "岩波書店",
+          "meta": {
+            "pubdate": "200901"
+          },
+          "links": [
+            {
+              "label": "NDLサーチで見る",
+              "url": "https://ndlsearch.ndl.go.jp/books/R100000001-I12211000800339577",
+              "kind": "catalog"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-18T19:31:50+00:00"
+          },
+          "researcher_note": "収録内容に「第６版の序」とあり、2009年刊の第6版にあたる。初版以降の改訂系譜の後続。"
+        },
+        {
+          "cand_id": "bok-04",
+          "source_api": "ndl+openbd",
+          "source_id": "9784130601092",
+          "title": "新編日本被害地震総覧",
+          "creator": "宇佐美,竜夫,1924-",
+          "year": 1987,
+          "publisher": "東京大学出版会",
+          "meta": {
+            "pubdate": "198703"
+          },
+          "links": [
+            {
+              "label": "NDLサーチで見る",
+              "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000001851096",
+              "kind": "catalog"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-18T19:31:50+00:00"
+          },
+          "researcher_note": "1987年刊『新編 日本被害地震総覧』。1975年刊『資料 日本被害地震総覧』の後、新たな地震の知見を反映して改訂・改題のうえ刊行された版。"
+        }
+      ]
+    }
+  ],
+  "ng": [
+    {
+      "hacchu": "book: 初版刊行後、新たな出来事や知見を反映して改訂版・続刊・増補版が重ねて刊行されている実在の書物",
+      "reason": "『広辞苑』第七版(2018年)および『日本被害地震総覧』の2003年版・2014年版について、NDLサーチがこのセッション中にたびたびHTTP 429/タイムアウトを返し、ISBNを確認できなかった(API障害)。openBD照合できたのは広辞苑の第4版(紙・CD-ROM)・第6版、および新編日本被害地震総覧の4点にとどまる。候補として5点をやや下回るが、いずれも実在チェーン検証済み。"
+    }
+  ]
+}
