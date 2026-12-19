@@ -9,9 +9,9 @@
   "links_ok": true,
   "links_detail": {
     "present": {
-      "https://maps.google.com/?cid=12767480270693079850&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA": true,
-      "https://music.apple.com/jp/album/thriller-25th-anniversary-deluxe-edition/273048762?uo=4": true,
-      "https://ndlsearch.ndl.go.jp/books/R100000002-I000001851096": true
+      "https://maps.google.com/?cid=14422227045585788994&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA": true,
+      "https://music.apple.com/jp/album/shinkai/1375009919?uo=4": true,
+      "https://maps.google.com/?cid=7446808597160830469&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA": true
     },
     "unknown_external": [],
     "unsafe_schemes": [],
@@ -24,15 +24,15 @@
   "okuzuke_ok": true,
   "url_status": [
     {
-      "url": "https://maps.google.com/?cid=12767480270693079850&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "url": "https://maps.google.com/?cid=14422227045585788994&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
       "status": 200
     },
     {
-      "url": "https://music.apple.com/jp/album/thriller-25th-anniversary-deluxe-edition/273048762?uo=4",
+      "url": "https://music.apple.com/jp/album/shinkai/1375009919?uo=4",
       "status": 200
     },
     {
-      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000001851096",
+      "url": "https://maps.google.com/?cid=7446808597160830469&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
       "status": 200
     }
   ]

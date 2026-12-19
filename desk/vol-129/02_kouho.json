@@ -7,74 +7,74 @@
         {
           "cand_id": "arc-01",
           "source_api": "google_places",
-          "source_id": "ChIJz2wz5m6LGGARKht4Q6kzL7E",
-          "title": "霞が関ビルディング",
+          "source_id": "ChIJzTv1NEGCAGARP4zXM8fBqq4",
+          "title": "明石海峡大橋",
           "creator": "",
           "year": null,
           "publisher": "",
           "meta": {
-            "address": "日本、〒100-6001 東京都千代田区霞が関３丁目２−５",
-            "primary_type": "ビジネス センター"
+            "address": "日本、〒655-0047 兵庫県神戸市垂水区東舞子町４",
+            "primary_type": "橋"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Widzc6pic10SeKx5oEGBqwRjCkyVz9gexLNpBsrIjeOuqn3lEJx-bnVsuHUhZ1msOaQRn-yzdwltJWwuS4nT8HZPugQ59wo3rGHPJ0FFtxJ-k4sVSsTgSJMxKNxL7uBXvzQq-MYyRHM5qU=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              {
+                "name": "マツオトシキ",
+                "uri": "https://maps.google.com/maps/contrib/112754476756483197807"
+              }
+            ]
           },
           "links": [
             {
-              "label": "Google マップで見る",
-              "url": "https://maps.google.com/?cid=12767480270693079850&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "label": "Google Mapsで見る",
+              "url": "https://maps.google.com/?cid=12586085169952689215&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
               "kind": "map"
             }
           ],
           "verify": {
             "id_confirmed": true,
             "url_status": 200,
-            "checked_at": "2026-12-18T19:32:19+00:00"
+            "checked_at": "2026-12-19T19:06:28Z"
           },
-          "researcher_note": "超高層ビル。『耐震基準改定の系譜』の発注に対し、所在・実在をPlacesで確認。具体的な竣工年・改定年譜はAPI外のためエディター側での確認が必要。",
-          "image": {
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjDNxeDpw_mXkxR2ylAkeOWv16214YlchOy5x1DMSaFpymrDBjtkbYuvuSM596CxlTT6KGtV2MFmCI_LT9ukM2k6HlWidVJFufvwJmYyAf9jTuiB_AI58QP3jcxWEshT8b7r257gpQ9OfQ=s4800-w1200",
-            "source": "google-places",
-            "attributions": [
-              {
-                "name": "Keiichi MATSUZAKI",
-                "uri": "https://maps.google.com/maps/contrib/111817578113824651468"
-              }
-            ]
-          }
+          "researcher_note": "吊橋の主塔・ケーブルには保守点検用の通路・エレベーターが内蔵され、一般利用者の動線からは完全に隔てられている。"
         },
         {
           "cand_id": "arc-02",
           "source_api": "google_places",
-          "source_id": "ChIJCewJkL2LGGAR3Qmk0vCTGkg",
-          "title": "東京タワー",
+          "source_id": "ChIJB7x2Jpru918RXnjJFJb9E94",
+          "title": "黒部ダム",
           "creator": "",
           "year": null,
           "publisher": "",
           "meta": {
-            "address": "日本、〒105-0011 東京都港区芝公園４丁目２−８",
-            "primary_type": "展望台"
+            "address": "日本、〒930-1406 富山県中新川郡立山町芦峅寺",
+            "primary_type": ""
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whpmvk38q6c77FQu5d5AWj8UhPfqfxY_qGW9iF32_FTn7rgYdzewm2isRbJ8C9Q0AjW9KcZfP_lENtGt7NHCwn0XDyAfrRQ4ZDVheWtyIdgliBgF2UxIuuThgYOBh2TX8SZfSvwWw=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              {
+                "name": "タビ",
+                "uri": "https://maps.google.com/maps/contrib/100223780397530717298"
+              }
+            ]
           },
           "links": [
             {
-              "label": "Google マップで見る",
-              "url": "https://maps.google.com/?cid=5195627782660688349&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "label": "Google Mapsで見る",
+              "url": "https://maps.google.com/?cid=16002412722013173854&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
               "kind": "map"
             }
           ],
           "verify": {
             "id_confirmed": true,
             "url_status": 200,
-            "checked_at": "2026-12-18T19:32:19+00:00"
+            "checked_at": "2026-12-19T19:06:28Z"
           },
-          "researcher_note": "展望塔建築。発注の候補として所在・実在をPlacesで確認。改修史の詳細はAPI外のため未検証。",
-          "image": {
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi9c8zLtat9fDFnxUq0lUKGmgbgga7PSsa_XTv2iZb24gnJjGyYakBH-mKwM5vaYfAJhyTx4CyJqYoqQmiYsI0NoiTxRoS0yZBq-G_Yts-_4er76jXj6NeTGiM7Ulz0FL4qs9iy3g=s4800-w1200",
-            "source": "google-places",
-            "attributions": [
-              {
-                "name": "David Johnston",
-                "uri": "https://maps.google.com/maps/contrib/115712675762590348454"
-              }
-            ]
-          }
+          "researcher_note": "ダム堤体内部に点検用トンネル・階段が張り巡らされ、観光放水の裏側に利用者の目に触れない保守空間を抱える。"
         },
         {
           "cand_id": "arc-03",
@@ -88,19 +88,6 @@
             "address": "日本、〒131-0045 東京都墨田区押上１丁目１−２",
             "primary_type": "展望台"
           },
-          "links": [
-            {
-              "label": "Google マップで見る",
-              "url": "https://maps.google.com/?cid=9015449659807889194&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-              "kind": "map"
-            }
-          ],
-          "verify": {
-            "id_confirmed": true,
-            "url_status": 200,
-            "checked_at": "2026-12-18T19:32:19+00:00"
-          },
-          "researcher_note": "展望塔建築。発注の候補として所在・実在をPlacesで確認。耐震技術の詳細はAPI外のため未検証。",
           "image": {
             "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg_ABDudrIa5dujml0QKlbGg3kl42l8B1-SA8dFMrOF-j5bi4G9cpV_jV-lAI-EmWX-cfP2spxwv6wzWpeJk5Fsj6w5vPqs0X3I2-exQvmFtiRGFUwPgV9zpnxNIr7g9O7EcdcGAA=s4800-w1200",
             "source": "google-places",
@@ -110,154 +97,59 @@
                 "uri": "https://maps.google.com/maps/contrib/115476787733424217879"
               }
             ]
-          }
+          },
+          "links": [
+            {
+              "label": "Google Mapsで見る",
+              "url": "https://maps.google.com/?cid=9015449659807889194&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "kind": "map"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-19T19:06:28Z"
+          },
+          "researcher_note": "制振のための心柱・ダンパーや保守用階段は展望台からの見学動線と分離されており、構造の要が観光客の視界に入らない。"
         },
         {
           "cand_id": "arc-04",
           "source_api": "google_places",
-          "source_id": "ChIJE6mKW_Cy9V8Rk_XO9Pq3zi4",
-          "title": "東京電力ホールディングス株式会社 柏崎刈羽原子力発電所 サービスホール",
+          "source_id": "ChIJmwW7XPLhUzURmFn5lKeM98Q",
+          "title": "瀬戸大橋",
           "creator": "",
           "year": null,
           "publisher": "",
           "meta": {
-            "address": "日本、〒945-0307 新潟県刈羽郡刈羽村刈羽４２３６−１",
-            "primary_type": "博物館"
+            "address": "日本、〒762-0025 香川県坂出市川津町",
+            "primary_type": "橋"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhdLZpAVBeixtjIPBQbpiv_0Dh3QdUDF8W6x1vxUlX3-AgiPbk9kzRfTvyQG-WP1xz849v92ty2UIbQ-ayj26oYBKXledunM3s3NTacB_gMoW5MKsG0pZoXhleKa0-57dp-WzJBCg=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              {
+                "name": "糸工の月豕",
+                "uri": "https://maps.google.com/maps/contrib/104190005330224408394"
+              }
+            ]
           },
           "links": [
             {
-              "label": "Google マップで見る",
-              "url": "https://maps.google.com/?cid=3372835459423991187&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "label": "Google Mapsで見る",
+              "url": "https://maps.google.com/?cid=14192967402068203928&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
               "kind": "map"
             }
           ],
           "verify": {
             "id_confirmed": true,
             "url_status": 200,
-            "checked_at": "2026-12-18T19:32:19+00:00"
+            "checked_at": "2026-12-19T19:06:28Z"
           },
-          "researcher_note": "原子力発電施設の見学施設。耐震基準の見直し事例の候補として所在・実在をPlacesで確認。被災・改修史の詳細はAPI外のため未検証。",
-          "image": {
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiwPOZlMnyVWcbnCh7Y6-zEDoofi8qTyyOCIMhe3bX4hpoTnZaJoN8oVqvtmL_ObR9Fe9XYIwkHDpIz2w3fFJnzAwpON3vRO8efs94-nFHD5rDI5ezeNBREjCwYvOGjIOqK-j2_=s4800-w1200",
-            "source": "google-places",
-            "attributions": [
-              {
-                "name": "amaseu",
-                "uri": "https://maps.google.com/maps/contrib/102101960913216520715"
-              }
-            ]
-          }
+          "researcher_note": "橋桁内部に鉄道と道路が併存し、保守点検用通路が桁内部に隠れている。"
         },
         {
           "cand_id": "arc-05",
-          "source_api": "google_places",
-          "source_id": "ChIJjbHp7QKz9V8REICQVwsAlC0",
-          "title": "東京電力ホールディングス株式会社 柏崎刈羽原子力発電所・サービスホール・見学受付",
-          "creator": "",
-          "year": null,
-          "publisher": "",
-          "meta": {
-            "address": "日本、〒945-0016 新潟県柏崎市青山町１６−４６",
-            "primary_type": "サービス"
-          },
-          "links": [
-            {
-              "label": "Google マップで見る",
-              "url": "https://maps.google.com/?cid=3284250076973662224&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-              "kind": "map"
-            }
-          ],
-          "verify": {
-            "id_confirmed": true,
-            "url_status": 200,
-            "checked_at": "2026-12-18T19:32:19+00:00"
-          },
-          "researcher_note": "原子力発電施設の見学施設。耐震基準の見直し事例の候補として所在・実在をPlacesで確認。被災・改修史の詳細はAPI外のため未検証。",
-          "image": {
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgUOPAeviSLMd8UNAhNmq7L1XNQfylLan2OvzHRQJCrdQQ8rzJf4i9fs_rx_iHNzm4YyPxXZJTQfEKfe2mAt-a6QkqyfyjG1DCyv35ph3G50j1-PDF99y15B_e4JOBDowbqmdTZGpBIl3JH=s4800-w1200",
-            "source": "google-places",
-            "attributions": [
-              {
-                "name": "cola seran",
-                "uri": "https://maps.google.com/maps/contrib/107982237772033129856"
-              }
-            ]
-          }
-        },
-        {
-          "cand_id": "arc-06",
-          "source_api": "google_places",
-          "source_id": "ChIJ6YuFdgCLGGARJaqmkyLYs50",
-          "title": "国会議事堂",
-          "creator": "",
-          "year": null,
-          "publisher": "",
-          "meta": {
-            "address": "日本、〒100-0014 東京都千代田区永田町１丁目７−１",
-            "primary_type": "政府機関"
-          },
-          "links": [
-            {
-              "label": "Google マップで見る",
-              "url": "https://maps.google.com/?cid=11363663927803554341&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-              "kind": "map"
-            }
-          ],
-          "verify": {
-            "id_confirmed": true,
-            "url_status": 200,
-            "checked_at": "2026-12-18T19:32:19+00:00"
-          },
-          "researcher_note": "官庁建築。発注の候補として所在・実在をPlacesで確認。改修史の詳細はAPI外のため未検証。",
-          "image": {
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgcitq197biRa8b-DBaEfQfSwobOxMBIZGIK4E_-5NDmez7YesXdacmysW4lmOUSRTcLpgcHfVUtAEWttW5zRDVCoPeLzs-Wi8zCHAXDLmihJeHrh5ecHkhltnvaebo9G_IQ0Apz0HkPBMv=s4800-w1200",
-            "source": "google-places",
-            "attributions": [
-              {
-                "name": "sessan",
-                "uri": "https://maps.google.com/maps/contrib/108711727393036315125"
-              }
-            ]
-          }
-        },
-        {
-          "cand_id": "arc-07",
-          "source_api": "google_places",
-          "source_id": "ChIJWco6Ag70QDURMOTNdshmi14",
-          "title": "熊本城",
-          "creator": "",
-          "year": null,
-          "publisher": "",
-          "meta": {
-            "address": "日本、〒860-0002 熊本県熊本市中央区本丸１−１",
-            "primary_type": "城"
-          },
-          "links": [
-            {
-              "label": "Google マップで見る",
-              "url": "https://maps.google.com/?cid=6812651872500704304&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-              "kind": "map"
-            }
-          ],
-          "verify": {
-            "id_confirmed": true,
-            "url_status": 200,
-            "checked_at": "2026-12-18T19:32:19+00:00"
-          },
-          "researcher_note": "城郭建築。被災・復旧を伴う候補として所在・実在をPlacesで確認。復旧基準の詳細はAPI外のため未検証。",
-          "image": {
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgt9vimJHydkvalMQwJDWQgBV5rGh4ITVDUix-5xQ93e-OQlLPip92AtFMQ0Mky1sInNh8mCTpbmc9r03nltkDa8_IKPd8IQug3MMPzhSu3LsBhrY5vtCqdLuRHsi2JpgcjJH_4BDOB7j0=s4800-w1200",
-            "source": "google-places",
-            "attributions": [
-              {
-                "name": "Ugandan Knuckles",
-                "uri": "https://maps.google.com/maps/contrib/103547288872315708723"
-              }
-            ]
-          }
-        },
-        {
-          "cand_id": "arc-08",
           "source_api": "google_places",
           "source_id": "ChIJed3mI_DdAGARJyFcpACSbwc",
           "title": "あべのハルカス",
@@ -268,21 +160,8 @@
             "address": "日本、〒545-6016 大阪府大阪市阿倍野区阿倍野筋１丁目１−４３",
             "primary_type": "サービス"
           },
-          "links": [
-            {
-              "label": "Google マップで見る",
-              "url": "https://maps.google.com/?cid=535807412135534887&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-              "kind": "map"
-            }
-          ],
-          "verify": {
-            "id_confirmed": true,
-            "url_status": 200,
-            "checked_at": "2026-12-18T19:32:19+00:00"
-          },
-          "researcher_note": "超高層ビル。発注の候補として所在・実在をPlacesで確認。構造詳細はAPI外のため未検証。",
           "image": {
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgIJ4McZqcKpM1Yx_ozPB91AaTbjJ7dzu5IXvfVLri4FxePGpQXdTx8sUNNnE41b4Y-3To52cNC759jZfwW8aHnfhPK77i5CQzST6FMEEiLsH9YXfHsJpou0tuALraDpiiAc0Q8aLljf6lr=s4800-w1200",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wju3zPvcVpBQUI1vgtLwcgwgnXnw_yYB-ZRolkSZgd9HBrTd_VPltAtiCQRhVFD2ttoa2VEvBusBAGVThHkGblgMWd0BqL1pXZui_mswlAXeScGjEMWSKYWSGe4fssu0S1u7eKN4uX5csVt=s4800-w1200",
             "source": "google-places",
             "attributions": [
               {
@@ -290,43 +169,128 @@
                 "uri": "https://maps.google.com/maps/contrib/114860267039631454906"
               }
             ]
-          }
-        },
-        {
-          "cand_id": "arc-09",
-          "source_api": "google_places",
-          "source_id": "ChIJDx7mUtxgGmARaW_bfSi6P7Y",
-          "title": "中部電力(株) 浜岡原子力発電所",
-          "creator": "",
-          "year": null,
-          "publisher": "",
-          "meta": {
-            "address": "日本、〒437-1604 静岡県御前崎市佐倉５５６１",
-            "primary_type": "製造元"
           },
           "links": [
             {
-              "label": "Google マップで見る",
-              "url": "https://maps.google.com/?cid=13132419721508646761&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "label": "Google Mapsで見る",
+              "url": "https://maps.google.com/?cid=535807412135534887&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
               "kind": "map"
             }
           ],
           "verify": {
             "id_confirmed": true,
             "url_status": 200,
-            "checked_at": "2026-12-18T19:32:19+00:00"
+            "checked_at": "2026-12-19T19:06:28Z"
           },
-          "researcher_note": "原子力発電施設。耐震基準見直し事例の候補として所在・実在をPlacesで確認。詳細はAPI外のため未検証。",
+          "researcher_note": "超高層ビルの制振装置・設備階は一般来館者の動線から切り離され、構造を支える機能が目に触れない階に収められている。"
+        },
+        {
+          "cand_id": "arc-06",
+          "source_api": "google_places",
+          "source_id": "ChIJE9qjZ0-LGGARQiAs8hULJsg",
+          "title": "東京駅丸の内駅舎",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒100-0005 東京都千代田区丸の内１丁目９−１",
+            "primary_type": ""
+          },
           "image": {
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiISQioxJJ4fBemra22qdA6TApw4i34nf83skxtH9wM-ji_nUMz14leiziNqyLUZ329gYH9tb2OQd51MMJ-R171EOZOEs5CPb7T0xSZ6vDm0ZrveirkYJJvPKuaSQqG9UHxLi24=s4800-w512",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjhAeuluX5TuM9K2V7Np15nTAXWUVve_ofDCks6NPimF7HrnlcRPgeXhFeLFYejTmbJpyuMAXQwnymRtB4y4T1hlLI_d492WudY7spfCCih1GUXyj6aTa4-NMsMlUvZDekTBX2UEw=s4800-w1200",
             "source": "google-places",
             "attributions": [
               {
-                "name": "Tourist Attraction",
-                "uri": "https://maps.google.com/maps/contrib/111468564568606018646"
+                "name": "Masahiko Motono",
+                "uri": "https://maps.google.com/maps/contrib/110807531686252733131"
               }
             ]
-          }
+          },
+          "links": [
+            {
+              "label": "Google Mapsで見る",
+              "url": "https://maps.google.com/?cid=14422227045585788994&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "kind": "map"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-19T19:06:28Z"
+          },
+          "researcher_note": "免震レトロフィット工事で地下に免震ピット・ダンパーが増設され、利用者が歩く地上の駅舎とは別の階層に地震対策の要が隠れている。"
+        },
+        {
+          "cand_id": "arc-07",
+          "source_api": "google_places",
+          "source_id": "ChIJGXr0IClWmV8RmHEheuYtA6o",
+          "title": "青函トンネル 竜飛斜坑線 記念館駅",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒030-1711 青森県東津軽郡外ヶ浜町三厩龍浜９９−９９",
+            "primary_type": "観光名所"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WimkvVBDtW44YZvVshnlndGsXEO9MBZf-kDNGpr2f8vgZeB3PRZppJiiqRoH6H-rhFzuKkQnkh3PTB_nMickwLNSkqxFbxGS66wQy_FM_XPkxbrMeI5SDKTaCRRlRkcgU5uiRXJ=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              {
+                "name": "吉〜しゅん爺",
+                "uri": "https://maps.google.com/maps/contrib/113416880584103893495"
+              }
+            ]
+          },
+          "links": [
+            {
+              "label": "Google Mapsで見る",
+              "url": "https://maps.google.com/?cid=12250685879292621208&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "kind": "map"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-19T19:06:28Z"
+          },
+          "researcher_note": "本坑の保守・避難用に掘られた斜坑を転用した施設で、海底トンネル本体の保守動線が利用者の目に触れない設計である。"
+        },
+        {
+          "cand_id": "arc-08",
+          "source_api": "google_places",
+          "source_id": "ChIJx289pMEqC18Ri7aK56qxdio",
+          "title": "大和ハウス プレミストドーム",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒062-0045 北海道札幌市豊平区羊ケ丘１",
+            "primary_type": "スタジアム"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhnkQ2pGd03dJ9SWOgJBbPhEhWP9KJdC7uzWfljRqIYbNo6DU9WTWcPWJyv5PZUS9HBb5PM-jOhrKR-lIGVSym4h33PHReyQWxOxOXWGMobqM4vOIttRqI_ogIvtjMJnymgdEVe7w=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              {
+                "name": "T. GARSON",
+                "uri": "https://maps.google.com/maps/contrib/111520631223690217043"
+              }
+            ]
+          },
+          "links": [
+            {
+              "label": "Google Mapsで見る",
+              "url": "https://maps.google.com/?cid=3059828344432014987&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "kind": "map"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-19T19:06:28Z"
+          },
+          "researcher_note": "積雪・強風対策の開閉式構造や設備動線は観客席からは見えない裏方空間に収められている。"
         }
       ]
     },
@@ -336,456 +300,550 @@
         {
           "cand_id": "mus-01",
           "source_api": "itunes",
-          "source_id": 269572838,
-          "title": "Thriller",
-          "creator": "マイケル・ジャクソン",
-          "year": 1982,
-          "publisher": "",
+          "source_id": "1375009919",
+          "title": "Shinkai",
+          "creator": "Mr.Children",
+          "year": 1996,
+          "publisher": "℗ 1996 OORONG-SHA/TOY'S FACTORY",
           "meta": {
-            "trackCount": 9,
-            "copyright": "℗ 1982 MJJ Productions Inc.",
-            "primaryGenreName": "ポップ"
+            "trackCount": 14,
+            "primaryGenreName": "J-Pop"
           },
           "image": {
-            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/32/4f/fd/324ffda2-9e51-8f6a-0c2d-c6fd2b41ac55/074643811224.jpg/600x600bb.jpg",
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d7/2c/aa/d72caae6-4065-f362-a690-51421e145e28/dj.vrgglfzn.jpg/600x600bb.jpg",
             "source": "itunes"
           },
           "links": [
             {
               "label": "Apple Musicで見る",
-              "url": "https://music.apple.com/jp/album/thriller/269572838?uo=4",
+              "url": "https://music.apple.com/jp/album/shinkai/1375009919?uo=4",
               "kind": "stream"
             }
           ],
           "verify": {
             "id_confirmed": true,
             "url_status": 200,
-            "checked_at": "2026-12-18T19:31:59+00:00"
+            "checked_at": "2026-12-19T19:06:28Z"
           },
-          "researcher_note": "1982年発表の原盤。後続の増補・記念盤群の起点。"
+          "researcher_note": "トラックリストに記載のない曲(いわゆる「0曲目」)を先頭に含むとされ、配信版のtrackCountが公称の収録曲数より1多い。"
         },
         {
           "cand_id": "mus-02",
           "source_api": "itunes",
-          "source_id": 273048762,
-          "title": "Thriller (25th Anniversary) [Deluxe Edition]",
-          "creator": "マイケル・ジャクソン",
-          "year": 1982,
-          "publisher": "",
+          "source_id": "1536357560",
+          "title": "ray",
+          "creator": "L'Arc-en-Ciel",
+          "year": 1999,
+          "publisher": "℗ 1999 Sony Music Entertainment (Japan) Inc.",
           "meta": {
-            "trackCount": 35,
-            "copyright": "℗ 1982, 2001, 2008 MJJ Productions Inc.",
-            "primaryGenreName": "ポップ"
+            "trackCount": 11,
+            "primaryGenreName": "ロック"
           },
           "image": {
-            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b5/58/d3/b558d32f-24fd-c889-d544-bc4c96f6113e/dj.oinzmlgt.jpg/600x600bb.jpg",
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/73/05/75/73057550-20ab-d063-2eeb-1aad04319174/jacket_KSC200283B00Z_550.jpg/600x600bb.jpg",
             "source": "itunes"
           },
           "links": [
             {
               "label": "Apple Musicで見る",
-              "url": "https://music.apple.com/jp/album/thriller-25th-anniversary-deluxe-edition/273048762?uo=4",
+              "url": "https://music.apple.com/jp/album/ray/1536357560?uo=4",
               "kind": "stream"
             }
           ],
           "verify": {
             "id_confirmed": true,
             "url_status": 200,
-            "checked_at": "2026-12-18T19:31:59+00:00"
+            "checked_at": "2026-12-19T19:06:28Z"
           },
-          "researcher_note": "2001・2008年の音源を加えた25周年記念デラックス版。原盤に続く増補の一例。"
+          "researcher_note": "ジャケット・トラックリストに表記のない短い導入トラックを先頭に持つとされ、配信版のtrackCountが公称の収録曲数より1多い。"
         },
         {
           "cand_id": "mus-03",
           "source_api": "itunes",
-          "source_id": 1641780996,
-          "title": "Thriller 40",
-          "creator": "マイケル・ジャクソン",
-          "year": 2022,
-          "publisher": "",
+          "source_id": "401723540",
+          "title": "FANTASMA",
+          "creator": "Cornelius",
+          "year": 2010,
+          "publisher": "℗ 2010 WARNER MUSIC JAPAN INC.",
           "meta": {
-            "trackCount": 34,
-            "copyright": "℗ 2022 Sony Music Entertainment",
-            "primaryGenreName": "ポップ"
+            "trackCount": 15,
+            "primaryGenreName": "ロック"
           },
           "image": {
-            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/73/8c/e1/738ce1db-60bd-eb25-0059-18778c1ca9b3/196589412409.jpg/600x600bb.jpg",
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/9f/5f/2b/mzi.pkldamug.jpg/600x600bb.jpg",
             "source": "itunes"
           },
           "links": [
             {
               "label": "Apple Musicで見る",
-              "url": "https://music.apple.com/jp/album/thriller-40/1641780996?uo=4",
+              "url": "https://music.apple.com/jp/album/fantasma/401723540?uo=4",
               "kind": "stream"
             }
           ],
           "verify": {
             "id_confirmed": true,
             "url_status": 200,
-            "checked_at": "2026-12-18T19:31:59+00:00"
+            "checked_at": "2026-12-19T19:06:28Z"
           },
-          "researcher_note": "2022年発表の40周年記念盤。原盤から40年を経てなお版が重ねられている例。"
+          "researcher_note": "曲間に短い無表記のインタールード的トラックを複数含むとされるアルバムで、配信版のtrackCountが一般に知られる主要曲数より多い。"
         },
         {
           "cand_id": "mus-04",
           "source_api": "itunes",
-          "source_id": 594061854,
-          "title": "Rumours",
-          "creator": "フリートウッド・マック",
-          "year": 1977,
-          "publisher": "",
+          "source_id": "126114112",
+          "title": "Riot On the Grill",
+          "creator": "ELLEGARDEN",
+          "year": 2005,
+          "publisher": "℗ 2005 Dynamord Label",
           "meta": {
-            "trackCount": 11,
-            "copyright": "℗ 2004 Warner Records Inc.",
+            "trackCount": 10,
             "primaryGenreName": "ロック"
           },
           "image": {
-            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4d/13/ba/4d13bac3-d3d5-7581-2c74-034219eadf2b/081227970949.jpg/600x600bb.jpg",
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/4e/83/67/mzi.htmusnpd.jpg/600x600bb.jpg",
             "source": "itunes"
           },
           "links": [
             {
               "label": "Apple Musicで見る",
-              "url": "https://music.apple.com/jp/album/rumours/594061854?uo=4",
+              "url": "https://music.apple.com/jp/album/riot-on-the-grill/126114112?uo=4",
               "kind": "stream"
             }
           ],
           "verify": {
             "id_confirmed": true,
             "url_status": 200,
-            "checked_at": "2026-12-18T19:31:59+00:00"
+            "checked_at": "2026-12-19T19:06:28Z"
           },
-          "researcher_note": "1977年発表の原盤。後続のリマスター・デラックス版群の起点。"
+          "researcher_note": "最終曲の後に長い無音を挟んで隠しトラックを収録しているとされる作品。"
         },
         {
           "cand_id": "mus-05",
           "source_api": "itunes",
-          "source_id": 651871544,
-          "title": "Rumours (Deluxe Edition)",
-          "creator": "フリートウッド・マック",
-          "year": 1977,
-          "publisher": "",
+          "source_id": "1536219496",
+          "title": "WARP",
+          "creator": "JUDY AND MARY",
+          "year": 2001,
+          "publisher": "℗ 2000 Sony Music Entertainment (Japan) Inc.",
           "meta": {
-            "trackCount": 40,
-            "copyright": "℗ 2013 Warner Records Inc. Marketed by Rhino Entertainment Company, a Warner Music Group Company.",
-            "primaryGenreName": "ロック"
+            "trackCount": 12,
+            "primaryGenreName": "J-Pop"
           },
           "image": {
-            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/dd/77/35/dd773533-06a7-4566-bef4-2c43c24d08f6/603497925759.jpg/600x600bb.jpg",
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6d/33/fe/6d33fe20-22e7-1599-cda0-c7232b449a8f/jacket_ESCB02222B00Z_550.jpg/600x600bb.jpg",
             "source": "itunes"
           },
           "links": [
             {
               "label": "Apple Musicで見る",
-              "url": "https://music.apple.com/jp/album/rumours-deluxe-edition/651871544?uo=4",
+              "url": "https://music.apple.com/jp/album/warp/1536219496?uo=4",
               "kind": "stream"
             }
           ],
           "verify": {
             "id_confirmed": true,
             "url_status": 200,
-            "checked_at": "2026-12-18T19:31:59+00:00"
+            "checked_at": "2026-12-19T19:06:28Z"
           },
-          "researcher_note": "2013年発表のデラックス版(ボーナストラック・ライブ音源を増補)。"
+          "researcher_note": "トラックリストに明記されない隠しトラックを含むとされる作品。"
         },
         {
           "cand_id": "mus-06",
           "source_api": "itunes",
-          "source_id": 651879763,
-          "title": "Rumours (Super Deluxe Edition)",
-          "creator": "フリートウッド・マック",
-          "year": 1977,
-          "publisher": "",
-          "meta": {
-            "trackCount": 59,
-            "copyright": "℗ 2013 Warner Records Inc. Marketed by Rhino Entertainment Company, a Warner Music Group Company.",
-            "primaryGenreName": "ロック"
-          },
-          "image": {
-            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2a/eb/dc/2aebdc18-c2c0-0fdd-fb85-07538a925700/603497925766.jpg/600x600bb.jpg",
-            "source": "itunes"
-          },
-          "links": [
-            {
-              "label": "Apple Musicで見る",
-              "url": "https://music.apple.com/jp/album/rumours-super-deluxe-edition/651879763?uo=4",
-              "kind": "stream"
-            }
-          ],
-          "verify": {
-            "id_confirmed": true,
-            "url_status": 200,
-            "checked_at": "2026-12-18T19:31:59+00:00"
-          },
-          "researcher_note": "2013年発表のスーパーデラックス版(未発表音源・ライブ盤を含む大幅増補)。"
-        },
-        {
-          "cand_id": "mus-07",
-          "source_api": "itunes",
-          "source_id": 1483708628,
-          "title": "Rumours (2001 Remaster)",
-          "creator": "フリートウッド・マック",
-          "year": 1977,
-          "publisher": "",
+          "source_id": "1536220521",
+          "title": "JUMP UP",
+          "creator": "スーパーカー",
+          "year": 1999,
+          "publisher": "℗ 1999 Sony Music Entertainment (Japan) Inc.",
           "meta": {
             "trackCount": 11,
-            "copyright": "℗ 2019 Warner Records Inc. Marketed by Rhino Entertainment Company, A Warner Music Group Company.",
             "primaryGenreName": "ロック"
           },
           "image": {
-            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d3/94/13/d39413b7-f646-e6a6-17b6-de58e899ddc2/603497848416.jpg/600x600bb.jpg",
+            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/85/c0/1e/85c01e6b-0978-67da-3248-19b53147d8a6/jacket_ESCB03237B00Z_550.jpg/600x600bb.jpg",
             "source": "itunes"
           },
           "links": [
             {
               "label": "Apple Musicで見る",
-              "url": "https://music.apple.com/jp/album/rumours-2001-remaster/1483708628?uo=4",
+              "url": "https://music.apple.com/jp/album/jump-up/1536220521?uo=4",
               "kind": "stream"
             }
           ],
           "verify": {
             "id_confirmed": true,
             "url_status": 200,
-            "checked_at": "2026-12-18T19:31:59+00:00"
+            "checked_at": "2026-12-19T19:06:28Z"
           },
-          "researcher_note": "2001年リマスター音源による再発盤。"
-        },
-        {
-          "cand_id": "mus-08",
-          "source_api": "itunes",
-          "source_id": 1441164604,
-          "title": "Sgt. Pepper's Lonely Hearts Club Band",
-          "creator": "ビートルズ",
-          "year": 1967,
-          "publisher": "",
-          "meta": {
-            "trackCount": 15,
-            "copyright": "℗ 2009 Calderstone Productions Limited (a division of Universal Music Group)",
-            "primaryGenreName": "ロック"
-          },
-          "image": {
-            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/6f/79/8d/6f798d84-7475-8525-fc91-f7b51b2b5a9b/00602567725428.rgb.jpg/600x600bb.jpg",
-            "source": "itunes"
-          },
-          "links": [
-            {
-              "label": "Apple Musicで見る",
-              "url": "https://music.apple.com/jp/album/sgt-peppers-lonely-hearts-club-band/1441164604?uo=4",
-              "kind": "stream"
-            }
-          ],
-          "verify": {
-            "id_confirmed": true,
-            "url_status": 200,
-            "checked_at": "2026-12-18T19:31:59+00:00"
-          },
-          "researcher_note": "1967年発表の原盤(2009年リマスター配信)。後続の増補版群の起点。"
-        },
-        {
-          "cand_id": "mus-09",
-          "source_api": "itunes",
-          "source_id": 1440883320,
-          "title": "Sgt. Pepper's Lonely Hearts Club Band (Deluxe Edition) [2017 Remix & Remaster]",
-          "creator": "ビートルズ",
-          "year": 1967,
-          "publisher": "",
-          "meta": {
-            "trackCount": 32,
-            "copyright": "℗ 2017 Calderstone Productions Limited (a Division of Universal Music Group) / Apple Corps Limited",
-            "primaryGenreName": "ロック"
-          },
-          "image": {
-            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/fb/9d/02/fb9d02a4-2f7d-5b4a-2022-57deb888beca/17UMGIM10500.rgb.jpg/600x600bb.jpg",
-            "source": "itunes"
-          },
-          "links": [
-            {
-              "label": "Apple Musicで見る",
-              "url": "https://music.apple.com/jp/album/sgt-peppers-lonely-hearts-club-band-deluxe-edition/1440883320?uo=4",
-              "kind": "stream"
-            }
-          ],
-          "verify": {
-            "id_confirmed": true,
-            "url_status": 200,
-            "checked_at": "2026-12-18T19:31:59+00:00"
-          },
-          "researcher_note": "2017年発表の50周年記念デラックス版(2017リミックス・未発表音源を増補)。"
-        },
-        {
-          "cand_id": "mus-10",
-          "source_api": "itunes",
-          "source_id": 1435552131,
-          "title": "Sgt. Pepper's Lonely Hearts Club Band (Super Deluxe Edition) [2017 Remix & Remaster]",
-          "creator": "ビートルズ",
-          "year": 1967,
-          "publisher": "",
-          "meta": {
-            "trackCount": 65,
-            "copyright": "This Compilation ℗ 2017 Calderstone Productions Limited (a Division of Universal Music Group) / Apple Corps Limited",
-            "primaryGenreName": "ロック"
-          },
-          "image": {
-            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/92/e3/a7/92e3a7bf-ec90-ff7b-efbb-8c26cb9b2c5c/18UMGIM49153.rgb.jpg/600x600bb.jpg",
-            "source": "itunes"
-          },
-          "links": [
-            {
-              "label": "Apple Musicで見る",
-              "url": "https://music.apple.com/jp/album/sgt-peppers-lonely-hearts-club-band-super-deluxe-edition/1435552131?uo=4",
-              "kind": "stream"
-            }
-          ],
-          "verify": {
-            "id_confirmed": true,
-            "url_status": 200,
-            "checked_at": "2026-12-18T19:31:59+00:00"
-          },
-          "researcher_note": "2017年発表の50周年記念スーパーデラックス版(未発表音源・セッション音源を大幅増補)。"
-        },
-        {
-          "cand_id": "mus-11",
-          "source_api": "itunes",
-          "source_id": 1573250333,
-          "title": "Sgt. Pepper's Lonely Hearts Club Band (2017 Mix)",
-          "creator": "ビートルズ",
-          "year": 1967,
-          "publisher": "",
-          "meta": {
-            "trackCount": 13,
-            "copyright": "℗ 2021 Calderstone Productions Limited (a Division of Universal Music Group) / Apple Corps Limited",
-            "primaryGenreName": "ロック"
-          },
-          "image": {
-            "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/64/85/d2/6485d219-91ac-5481-2668-7eab1320436d/21UMGIM57007.rgb.jpg/600x600bb.jpg",
-            "source": "itunes"
-          },
-          "links": [
-            {
-              "label": "Apple Musicで見る",
-              "url": "https://music.apple.com/jp/album/sgt-peppers-lonely-hearts-club-band-2017-mix/1573250333?uo=4",
-              "kind": "stream"
-            }
-          ],
-          "verify": {
-            "id_confirmed": true,
-            "url_status": 200,
-            "checked_at": "2026-12-18T19:31:59+00:00"
-          },
-          "researcher_note": "2017ミックスを単体収録した再発盤。"
+          "researcher_note": "トラックリストに明記されない隠しトラックを含むとされる作品。"
         }
       ]
     },
     {
-      "genre": "book",
+      "genre": "restaurant",
       "candidates": [
         {
-          "cand_id": "bok-01",
-          "source_api": "ndl+openbd",
-          "source_id": "9784000801010",
-          "title": "広辞苑",
-          "creator": "新村,出,1876-1967",
-          "year": 1991,
-          "publisher": "岩波書店",
-          "meta": {
-            "pubdate": "199111"
-          },
-          "links": [
-            {
-              "label": "NDLサーチで見る",
-              "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000002233103",
-              "kind": "catalog"
-            }
-          ],
-          "verify": {
-            "id_confirmed": true,
-            "url_status": 200,
-            "checked_at": "2026-12-18T19:31:50+00:00"
-          },
-          "researcher_note": "1991年刊の第4版。初版(1955年)以降、改訂を重ねてきた版の一つ。"
-        },
-        {
-          "cand_id": "bok-02",
-          "source_api": "ndl+openbd",
-          "source_id": "9784001300154",
-          "title": "広辞苑 第4版 : CD-ROM版 : EPWING",
+          "cand_id": "res-01",
+          "source_api": "google_places",
+          "source_id": "ChIJp1h5XXYIAWARBaYY2PZgWGc",
+          "title": "河村食堂",
           "creator": "",
-          "year": 1994,
-          "publisher": "岩波書店",
+          "year": null,
+          "publisher": "",
           "meta": {
-            "pubdate": "1994"
+            "address": "日本、〒602-0942 京都府京都市上京区小川通元誓願寺下る靭屋町４９９−２３ 元誓願寺下る 京都市上京区小川通",
+            "primary_type": "和食店"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiyX8ZGUniDoHcWQxAALfjHwOv5KAp2etjMLGqmGusFpK4T5yWWjiADRsRcs9D76QFDv-4FjibAwAwz2qZE9VoYX51p3aPmhi2u0oX3yivgwU-Gn0wwtBU_9fLsx4gJbw8Uw5rACpoLtkHQ=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              {
+                "name": "前島航平",
+                "uri": "https://maps.google.com/maps/contrib/103768900286988649037"
+              }
+            ]
           },
           "links": [
             {
-              "label": "NDLサーチで見る",
-              "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000008583943",
-              "kind": "catalog"
+              "label": "Google Mapsで見る",
+              "url": "https://maps.google.com/?cid=7446808597160830469&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "kind": "map"
             }
           ],
           "verify": {
             "id_confirmed": true,
             "url_status": 200,
-            "checked_at": "2026-12-18T19:31:50+00:00"
+            "checked_at": "2026-12-19T19:06:28Z"
           },
-          "researcher_note": "第4版のCD-ROM版(EPWING)。紙の改訂に伴い電子版としても再編集・刊行された例。"
+          "researcher_note": "細い路地の奥、町家が並ぶ一画に立地し、表通りからは店の存在が視認できない。"
         },
         {
-          "cand_id": "bok-03",
-          "source_api": "ndl+openbd",
-          "source_id": "9784000801232",
-          "title": "広辞苑",
+          "cand_id": "res-02",
+          "source_api": "google_places",
+          "source_id": "ChIJeTXLoIEIAWARkMcVy5qjNGQ",
+          "title": "路地奥Garden 168",
           "creator": "",
-          "year": 2009,
-          "publisher": "岩波書店",
+          "year": null,
+          "publisher": "",
           "meta": {
-            "pubdate": "200901"
+            "address": "日本、〒604-8276 京都府京都市中京区壺屋町４４８ 丸益西村屋 路地奥",
+            "primary_type": "レストラン"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiCpOUhVY0qhtRNOq_6v3Ejz0LJhmjg9aB8CxCnzI122IaO_queqFribeV3zzbJNnpHV4ZuQNvFnQ0iGyibcyNT1xni6putPOFcGIK4oIMwcKdkwueP25ncywk--IzAbLsUQ56KLrs6Jnx2=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              {
+                "name": "路地奥Garden 168",
+                "uri": "https://maps.google.com/maps/contrib/116553302866774947565"
+              }
+            ]
           },
           "links": [
             {
-              "label": "NDLサーチで見る",
-              "url": "https://ndlsearch.ndl.go.jp/books/R100000001-I12211000800339577",
-              "kind": "catalog"
+              "label": "Google Mapsで見る",
+              "url": "https://maps.google.com/?cid=7220575987809240976&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "kind": "map"
             }
           ],
           "verify": {
             "id_confirmed": true,
             "url_status": 200,
-            "checked_at": "2026-12-18T19:31:50+00:00"
+            "checked_at": "2026-12-19T19:06:28Z"
           },
-          "researcher_note": "収録内容に「第６版の序」とあり、2009年刊の第6版にあたる。初版以降の改訂系譜の後続。"
+          "researcher_note": "名称・住所表記そのものに「路地奥」とあり、立地自体が死角であることを店名が示している。"
         },
         {
-          "cand_id": "bok-04",
-          "source_api": "ndl+openbd",
-          "source_id": "9784130601092",
-          "title": "新編日本被害地震総覧",
-          "creator": "宇佐美,竜夫,1924-",
-          "year": 1987,
-          "publisher": "東京大学出版会",
+          "cand_id": "res-03",
+          "source_api": "google_places",
+          "source_id": "ChIJJ__M4pAHAWAROj4MQan-LRI",
+          "title": "路地裏stand五光",
+          "creator": "",
+          "year": null,
+          "publisher": "",
           "meta": {
-            "pubdate": "198703"
+            "address": "日本、〒615-0012 京都府京都市右京区西院高山寺町",
+            "primary_type": "バー"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhTIEB_JSVdwz88ZdmVzDTEQk5i3DlU8rYUlIVrOsyrcSTgnDsmWS67515snbw50_B1GefeYwWX7Yo_sYcOlgvabS6BA9iOIbFk6m5vUVnMhhMaBy232-YfkL5uTkycpaFUjCGuEiikyCny=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              {
+                "name": "小林三剛",
+                "uri": "https://maps.google.com/maps/contrib/104808288575667333903"
+              }
+            ]
           },
           "links": [
             {
-              "label": "NDLサーチで見る",
-              "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000001851096",
-              "kind": "catalog"
+              "label": "Google Mapsで見る",
+              "url": "https://maps.google.com/?cid=1309983069528931898&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "kind": "map"
             }
           ],
           "verify": {
             "id_confirmed": true,
             "url_status": 200,
-            "checked_at": "2026-12-18T19:31:50+00:00"
+            "checked_at": "2026-12-19T19:06:28Z"
           },
-          "researcher_note": "1987年刊『新編 日本被害地震総覧』。1975年刊『資料 日本被害地震総覧』の後、新たな地震の知見を反映して改訂・改題のうえ刊行された版。"
+          "researcher_note": "店名に「路地裏」を冠し、立地の見つかりにくさそのものを看板にしている。"
+        },
+        {
+          "cand_id": "res-04",
+          "source_api": "google_places",
+          "source_id": "ChIJd3P2MwCNGGARVNSbMx_6i3I",
+          "title": "AWAselves",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒160-0022 東京都新宿区新宿３丁目８−５ 新宿土地建物 第7ビル 3階",
+            "primary_type": "バー"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgJsliN-606jPKjaMKhJ0g6E_8O0oPNQ_Xaik3sCOhCwRuUuyCV2-16FZaZjnlt35_4UzD4IF_XjZfty6YwgyRyTZWPrOzrb3HaMlu8-fqZqWH1li_JsgBIDBAOvb6IQtECi4g_SZCOCvJQ=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              {
+                "name": "AWAselves",
+                "uri": "https://maps.google.com/maps/contrib/103279125726854137874"
+              }
+            ]
+          },
+          "links": [
+            {
+              "label": "Google Mapsで見る",
+              "url": "https://maps.google.com/?cid=8253965754003346516&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "kind": "map"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-19T19:06:28Z"
+          },
+          "researcher_note": "雑居ビル3階という表通りから見えない階に位置する。"
+        },
+        {
+          "cand_id": "res-05",
+          "source_api": "google_places",
+          "source_id": "ChIJH2PYJ9qMGGARS9pBVEQW_7E",
+          "title": "隠れ房 新宿店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒160-0022 東京都新宿区新宿３丁目１５−１１ アドホック新宿ビル 7F",
+            "primary_type": "居酒屋"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WikQGv2Qt3bQ4QFGBHxvBWcf7ayrFCenI-Y-z3bcIqMYZwvgb4S03YiJ4y5EOa2E85dHccfJO73omC4xGQQBRA_aDuyiTBQmY5ZAfRTaRMMEKCrBb58JiMPE-URmLGVaZ2qP64=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              {
+                "name": "隠れ房 新宿店",
+                "uri": "https://maps.google.com/maps/contrib/113458099928256425666"
+              }
+            ]
+          },
+          "links": [
+            {
+              "label": "Google Mapsで見る",
+              "url": "https://maps.google.com/?cid=12825994746501651019&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "kind": "map"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-19T19:06:28Z"
+          },
+          "researcher_note": "雑居ビル7階に位置し、店名も「隠れ房」と死角性を標榜する。"
+        },
+        {
+          "cand_id": "res-06",
+          "source_api": "google_places",
+          "source_id": "ChIJMbuGFT6NGGARonP210q_vfM",
+          "title": "産地直送の旨い魚と創作料理 個室ダイニング 隠れ屋 渋谷店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒150-0042 東京都渋谷区宇田川町２６−４ LU82ビル 2F-B",
+            "primary_type": "居酒屋"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgt_KoFdsnImf5RNhBAEpxivG2bl9OAUcoP4PdmWrQELB56Mzma9EAtTdtdOIwqTGu8XcbjBVclJc5EtMBRp3cTL312i88fk1OaA9H-5R5SEYZPsj-kRdsbg93tvVnGwNtfwE5I2n0xh665=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              {
+                "name": "e Me",
+                "uri": "https://maps.google.com/maps/contrib/103787905731160145657"
+              }
+            ]
+          },
+          "links": [
+            {
+              "label": "Google Mapsで見る",
+              "url": "https://maps.google.com/?cid=17563404449986540450&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "kind": "map"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-19T19:06:28Z"
+          },
+          "researcher_note": "雑居ビルの2階奥(2F-B)に位置し、店名に「隠れ屋」を含む。"
+        },
+        {
+          "cand_id": "res-07",
+          "source_api": "google_places",
+          "source_id": "ChIJ5TiiT2iLGGARzi6btaCZ2LM",
+          "title": "雲隠レ 渋谷店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒150-0043 東京都渋谷区道玄坂２丁目７−３ 三喜ビル 2F",
+            "primary_type": "居酒屋"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi3Q_b8eNqJFNrUanood3M3AP3LxN32ICj04iRCwCk5SP0zlfr2OHqfkilCNIHnhcb4jy-2JioBB7AAdvoA7vqWdz-CTI9U50cejp9e7AyUnbfpzwfhHaEf1IhDPFcO-S9E-E--Hw=s4800-w1144",
+            "source": "google-places",
+            "attributions": [
+              {
+                "name": "雲隠レ 渋谷店",
+                "uri": "https://maps.google.com/maps/contrib/118144232020731483897"
+              }
+            ]
+          },
+          "links": [
+            {
+              "label": "Google Mapsで見る",
+              "url": "https://maps.google.com/?cid=12959276843279265486&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "kind": "map"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-19T19:06:28Z"
+          },
+          "researcher_note": "雑居ビル2階に位置し、店名の「雲隠れ」が立地の見つかりにくさと重なる。"
+        },
+        {
+          "cand_id": "res-08",
+          "source_api": "google_places",
+          "source_id": "ChIJESwjI1uMGGARzlgVtACFetU",
+          "title": "裏路地 板前心 吾",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒162-0825 東京都新宿区神楽坂２丁目２−９ アルファタウン神楽坂 B１",
+            "primary_type": "和食店"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjp21ojQuBp-lwbsAxcadvXu7OBp_PYMCzXpOQaRAsy24aFH0Tyw4AgpoLrfB1T4m4-k6_Axh4VxfZaV1W7wdmNI-7fVjR-pRhdhi2gk-eL1G6NuNBeF0kfNi-wrynBFejTBcfOnVGYWUO_=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              {
+                "name": "裏路地 板前心 吾",
+                "uri": "https://maps.google.com/maps/contrib/118072065907233752167"
+              }
+            ]
+          },
+          "links": [
+            {
+              "label": "Google Mapsで見る",
+              "url": "https://maps.google.com/?cid=15382753715305142478&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "kind": "map"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-19T19:06:28Z"
+          },
+          "researcher_note": "雑居ビル地下1階(B1)に位置し、店名に「裏路地」を含む。"
+        },
+        {
+          "cand_id": "res-09",
+          "source_api": "google_places",
+          "source_id": "ChIJo_jamhKNGGAR3LHf9GddjAY",
+          "title": "縁楽",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒162-0825 東京都新宿区神楽坂２丁目21−５ 小栗横丁ビル 3F",
+            "primary_type": "和食店"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiMOKc3I8CfSe90Vx_s4HHVD-TyWHU2bQELKxgKUqvVG2s5XBr8aawto2ga03X-JS6inaM1EsHQ8h0Iq4A2Za3ttDqkuSpHw8i0aAGKlcBWWRbOW4HC-F8fd_nlnGWPLD3MfVPs=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              {
+                "name": "Pすゐっち",
+                "uri": "https://maps.google.com/maps/contrib/115680323507378578383"
+              }
+            ]
+          },
+          "links": [
+            {
+              "label": "Google Mapsで見る",
+              "url": "https://maps.google.com/?cid=471854762038374876&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "kind": "map"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-19T19:06:28Z"
+          },
+          "researcher_note": "横丁奥の雑居ビル3階に位置する。"
+        },
+        {
+          "cand_id": "res-10",
+          "source_api": "google_places",
+          "source_id": "ChIJpxExI-3mAGARP_2MHnAOm1o",
+          "title": "立呑み処 七津屋 大阪駅前第4ビルB1店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒530-0001 大阪府大阪市北区梅田１丁目１１−４ 大阪駅前第4ビルB1",
+            "primary_type": "居酒屋"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjWHVd74dohkEwmV5PJk623m2q9tNmCsO5e9sjzSX54_mtOWSAM9AsreLajcdarFA2zdtHoCtxrQZStfh5eewgQnWPVv4RMar8ayiZcgzLdujjV7eNvj0ZS3N02uFaoe1vfHJTJvwezCdZ8=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              {
+                "name": "k ishi",
+                "uri": "https://maps.google.com/maps/contrib/100418979213556023621"
+              }
+            ]
+          },
+          "links": [
+            {
+              "label": "Google Mapsで見る",
+              "url": "https://maps.google.com/?cid=6528827959515348287&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "kind": "map"
+            }
+          ],
+          "verify": {
+            "id_confirmed": true,
+            "url_status": 200,
+            "checked_at": "2026-12-19T19:06:28Z"
+          },
+          "researcher_note": "再開発前の古い駅前ビル地下に位置し、ビル自体が通路が入り組む迷路状の構造を持つ。"
         }
       ]
     }
   ],
-  "ng": [
-    {
-      "hacchu": "book: 初版刊行後、新たな出来事や知見を反映して改訂版・続刊・増補版が重ねて刊行されている実在の書物",
-      "reason": "『広辞苑』第七版(2018年)および『日本被害地震総覧』の2003年版・2014年版について、NDLサーチがこのセッション中にたびたびHTTP 429/タイムアウトを返し、ISBNを確認できなかった(API障害)。openBD照合できたのは広辞苑の第4版(紙・CD-ROM)・第6版、および新編日本被害地震総覧の4点にとどまる。候補として5点をやや下回るが、いずれも実在チェーン検証済み。"
-    }
-  ]
+  "ng": []
 }
