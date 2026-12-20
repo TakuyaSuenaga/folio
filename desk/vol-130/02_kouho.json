@@ -1,0 +1,289 @@
+{
+  "vol": 130,
+  "genres": [
+    {
+      "genre": "architecture",
+      "candidates": [
+        {
+          "cand_id": "arc-01",
+          "source_api": "google_places",
+          "source_id": "ChIJwd-Grw9TFTURJg1yCFQf8PU",
+          "title": "大浦天主堂",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "長崎県長崎市南山手町５−３", "primary_type": "教会" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjlfKgnGOAJOyBpiLMskl5_lTkSE9PpUJmPkv8IMcfUQhYM5p7LUW1MAUHVYEcCnsZGo3XCpbckgmSssEE6SwmlO0QsT9FC_MGZT90G3K6wowebG-btVLqew5EU9qnimc2jLKHLCg=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "Helen Kang", "uri": "https://maps.google.com/maps/contrib/110888309336874008377" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=17721698979482307878&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-20T19:20:00+00:00" },
+          "researcher_note": "長崎と天草地方の潜伏キリシタン関連遺産の構成資産。2017年のICOMOS勧告で構成資産の中心を教会群から集落へ組み替える再編が行われた経緯があり、発注の『強制力のない指摘が計画を動かした』経緯に該当しうる。"
+        },
+        {
+          "cand_id": "arc-02",
+          "source_api": "google_places",
+          "source_id": "ChIJ_RF5NMWsajURrqo2SzCj1Ug",
+          "title": "カトリック浦上教会（浦上天主堂）",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "長崎県長崎市本尾町１−７９", "primary_type": "教会" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj7ijhP3wsw7vGuhfO-NfQzFZqs1DINqqmJW9fT7mEaSY5FG09viqbFll59hh4DFzZBRpp8EjgjE3Xl0_9XHvJ9o7V5xW8ezwziA_fTmx-YjnYkmhYzH11k0ovdB6Bm1rXlGJtp=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "MASIA", "uri": "https://maps.google.com/maps/contrib/108063766273480785092" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=5248280368585812654&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-20T19:20:00+00:00" },
+          "researcher_note": "同じく潜伏キリシタン関連遺産の候補。大浦天主堂との対比で編集判断に幅を持たせるために併載。"
+        },
+        {
+          "cand_id": "arc-03",
+          "source_api": "google_places",
+          "source_id": "ChIJf8xB-pyOGGARizzhlNTcI7s",
+          "title": "国立西洋美術館",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "東京都台東区上野公園７−７", "primary_type": "Art museum" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgNF5pNvEkmhQkwAB2XtaYvc0e7_dNjg2aSumcG9utrl3eB-YQzVGWdUti79YzuJbIguOe5Frk__-Ux8-MDI7vYCAsWldm-kY2i5u8LcYebNOIR44KDFsWNDCYMyx98ZKGjUiMysMdzA7U=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "Norton Liang", "uri": "https://maps.google.com/maps/contrib/117036702581560852542" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=13484864514866363531&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-20T19:20:00+00:00" },
+          "researcher_note": "ル・コルビュジエの建築作品(近代建築運動への顕著な貢献)の構成資産の一つ。2016年の世界遺産登録過程でICOMOSが構成資産の絞り込みを求めた経緯がある(編集部での一次確認要)。"
+        },
+        {
+          "cand_id": "arc-04",
+          "source_api": "google_places",
+          "source_id": "ChIJMe8nKm0PWjURzp8TiZJPlf8",
+          "title": "石見銀山",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "島根県大田市大森町", "primary_type": "史跡" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi5220snXl998O3LH7IIMcEdtvbSLzpkRJ1_UB8gWhJ8fyS5xE6bZIh5da1LKRnj1kWgdLfaN4oxNedgVmjyqcPg5qFUEfqiw3wDWMoJmhKAlMVqILV-IeGDS4Vr8mC4wm51WVl3w=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "石見銀山", "uri": "https://maps.google.com/maps/contrib/103335788849787730929" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=18416713741985095630&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-20T19:20:00+00:00" },
+          "researcher_note": "2007年にICOMOSが一度『登録延期』を勧告し、日本側が登録範囲を見直して再提出した経緯で知られる(編集部での一次確認要)。発注の主題に近い候補。"
+        },
+        {
+          "cand_id": "arc-05",
+          "source_api": "google_places",
+          "source_id": "ChIJe8RXfwYPWjURVs60nKcaTLg",
+          "title": "石見銀山龍源寺間歩",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "島根県大田市大森町銀山１５", "primary_type": "史跡" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi7E8VyvjNu6VtSdRgQ0oT94AYAcVmoXm_OnUrAMi_UzZlAPIts8Yzse12RM2K-fsw6Fc-bmtt5IDnR2jLIM90L3uHjx7iuobYe9qzSbNyH2F51EfOzqzvLFwjGAW_yfYnfNSg=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "龍源寺間歩 (入口)", "uri": "https://maps.google.com/maps/contrib/104084248191334114930" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=13280018708399705686&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-20T19:20:00+00:00" },
+          "researcher_note": "石見銀山遺跡の構成資産の一坑道。arc-04と同系統で、より具体的な現地写真が必要な場合の代替候補。"
+        },
+        {
+          "cand_id": "arc-06",
+          "source_api": "google_places",
+          "source_id": "ChIJ5f8N8ubNiF8R0marjOV-5cQ",
+          "title": "金色堂（中尊寺）",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "岩手県西磐井郡平泉町平泉衣関２０２", "primary_type": "寺院・礼拝所" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh-SqXQvrLJsaAJCRr2BM7oFijkQv-L7gVLOm3otTzDWoa5Bp7TZ3DrTgPOGOc249FGl7CrrZUF_HBxypkAOtMZvtHGqqBPalVr9JMh6kX7luj1qZxRkc3P_0BWMkrj5aliJPR6=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "sato", "uri": "https://maps.google.com/maps/contrib/105287886432003356727" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=14187885725473269458&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-20T19:20:00+00:00" },
+          "researcher_note": "平泉の文化遺産の構成資産。2008年の登録延期を経て2011年に推薦内容を見直して再登録された経緯で知られる(編集部での一次確認要)。"
+        },
+        {
+          "cand_id": "arc-07",
+          "source_api": "google_places",
+          "source_id": "ChIJj23HfgTjGmARkNW10PcocjU",
+          "title": "嚴島神社",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "広島県廿日市市宮島町１−１", "primary_type": "神社" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj_r9eaY-YGrJsCZTY7P8V06RpeIoynH8C-Ljx7k9o-PDEDUHMUwLjtHu3AL7cgRa4Yz01paGOPudi5QLIVrUBoQfMZ2x9gCF_7unCsp4XdjSPjwBmHZY6du37KX1UYf8fbhFtKPg=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "M M (じゅわき)", "uri": "https://maps.google.com/maps/contrib/111454276796929898215" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=3851185676178806160&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-20T19:20:00+00:00" },
+          "researcher_note": "周辺開発に関する景観保全上の指摘で言及されることがある候補(編集部での一次確認要)。大鳥居(arc-08)と併せて検討可能。"
+        },
+        {
+          "cand_id": "arc-08",
+          "source_api": "google_places",
+          "source_id": "ChIJl8guRQCxWjURa0_IRzWrsmM",
+          "title": "大鳥居（嚴島神社）",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "広島県廿日市市宮島町１−１", "primary_type": "文化的ランドマーク" },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=7183992600935288683&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-20T19:20:00+00:00" },
+          "researcher_note": "写真の撮影者クレジットが実名でないため(著作者表示『Photos are copyrighted by their owners』)imageは付けていない。"
+        },
+        {
+          "cand_id": "arc-09",
+          "source_api": "google_places",
+          "source_id": "ChIJE_h8kefUG2ARt84QZaZLCNg",
+          "title": "富士山本宮浅間大社",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "静岡県富士宮市宮町１−１", "primary_type": "神社" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh2MYVrnyebTOfZAbdQ4BBLV5b6pYCXXnPvmYKjQI5jW-WvUNaU8OSffZqMgk2V8-Bths11pdHpNwTEXMx_ngr-hPcmefOAUcn_UHweOgyNg7LM7CYsURZ6TQTTDL0u_tIdwg2aNTlQ96gh=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "山本淳", "uri": "https://maps.google.com/maps/contrib/111383324055455556629" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=15566775290038374071&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-20T19:20:00+00:00" },
+          "researcher_note": "富士山world heritage登録時の来訪者管理・保存計画に関する勧告の文脈で言及されることがある候補(編集部での一次確認要)。"
+        },
+        {
+          "cand_id": "arc-10",
+          "source_api": "google_places",
+          "source_id": "ChIJw9u_XSsrAmARMIwpeAshKu4",
+          "title": "彦根城",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "滋賀県彦根市金亀町１−１", "primary_type": "城" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhVcEYQitUc0HoaR8hQoL87TT9nsnBskL2K4COQr7raC-bG02lU4LewO_GE1Lo0-gJ6J3zBJXH_qjiPEnwAB2h4zE3dI17fWi0CBSVF3IPs7lH6uQTZhf1jUUiyzmCt0BhZ8RWhSw=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "駱弘偉", "uri": "https://maps.google.com/maps/contrib/115970559258081273041" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=17161565663193041968&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-20T19:20:00+00:00" },
+          "researcher_note": "1992年の世界遺産暫定推薦時にICOMOSが現状のままでは登録困難との見解を示し推薦が見送られた経緯で知られる(編集部での一次確認要)。"
+        }
+      ]
+    },
+    {
+      "genre": "book",
+      "candidates": [
+        {
+          "cand_id": "bk-01",
+          "source_api": "ndl+openbd",
+          "source_id": "9784004302186",
+          "title": "行政指導 : 官庁と業界のあいだ",
+          "creator": "新藤宗幸",
+          "year": 1992,
+          "publisher": "岩波書店",
+          "meta": { "series": "岩波新書 218", "ndc": "317" },
+          "links": [ { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000002174878", "kind": "catalog" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-20T19:26:52+00:00" },
+          "researcher_note": "法的強制力を持たない『行政指導』という仕組み自体を正面から論じた岩波新書。openBDのcoverは空文字のためimageなし。"
+        },
+        {
+          "cand_id": "bk-02",
+          "source_api": "ndl+openbd",
+          "source_id": "9784130342315",
+          "title": "官庁セクショナリズム",
+          "creator": "今村都南雄",
+          "year": 2006,
+          "publisher": "東京大学出版会",
+          "meta": { "series": "行政学叢書 1", "ndc": "317" },
+          "image": { "url": "https://cover.openbd.jp/9784130342315.jpg", "source": "openbd" },
+          "links": [ { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000008189665", "kind": "catalog" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-20T19:26:52+00:00" },
+          "researcher_note": "行政学叢書の一冊。官庁間の権限配分という文脈で審議会・勧告の位置づけを扱う専門書。"
+        },
+        {
+          "cand_id": "bk-03",
+          "source_api": "ndl+openbd",
+          "source_id": "9784130342346",
+          "title": "官のシステム",
+          "creator": "大森彌",
+          "year": 2006,
+          "publisher": "東京大学出版会",
+          "meta": { "series": "行政学叢書 4", "ndc": "317.2" },
+          "image": { "url": "https://cover.openbd.jp/9784130342346.jpg", "source": "openbd" },
+          "links": [ { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000008318053", "kind": "catalog" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-20T19:26:52+00:00" },
+          "researcher_note": "bk-02と同じ行政学叢書の一冊。行政組織の内部統制の仕組みを論じる専門書。"
+        }
+      ]
+    },
+    {
+      "genre": "poetry",
+      "candidates": [
+        {
+          "cand_id": "po-01",
+          "source_api": "ndl+openbd",
+          "source_id": "9784095560045",
+          "title": "完訳日本の古典 万葉集. 3",
+          "creator": "小島憲之",
+          "year": 1984,
+          "publisher": "小学館",
+          "meta": { "series": "完訳日本の古典" },
+          "links": [ { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000001715695", "kind": "catalog" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-20T19:26:52+00:00" },
+          "researcher_note": "万葉集の注釈本。openBDのcoverは空文字のためimageなし。"
+        },
+        {
+          "cand_id": "po-02",
+          "source_api": "ndl+openbd",
+          "source_id": "9784106208409",
+          "title": "新古今和歌集 上",
+          "creator": "久保田淳",
+          "year": 2018,
+          "publisher": "新潮社",
+          "meta": { "series": "新潮日本古典集成" },
+          "links": [ { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I029043705", "kind": "catalog" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-20T19:26:52+00:00" },
+          "researcher_note": "勅撰集(新古今和歌集)の校注本。上下巻のうち上巻。openBDのcoverは空文字のためimageなし。"
+        },
+        {
+          "cand_id": "po-03",
+          "source_api": "ndl+openbd",
+          "source_id": "9784106208416",
+          "title": "新古今和歌集 下",
+          "creator": "久保田淳",
+          "year": 2018,
+          "publisher": "新潮社",
+          "meta": { "series": "新潮日本古典集成" },
+          "links": [ { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I029043706", "kind": "catalog" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-20T19:26:52+00:00" },
+          "researcher_note": "po-02の下巻。openBDのcoverは空文字のためimageなし。"
+        },
+        {
+          "cand_id": "po-04",
+          "source_api": "ndl+openbd",
+          "source_id": "9784043268023",
+          "title": "古代史で楽しむ万葉集",
+          "creator": "中西進",
+          "year": 2010,
+          "publisher": "角川学芸出版",
+          "meta": { "series": "角川ソフィア文庫", "note": "『万葉集入門』(昭和56年刊)の加筆・修正" },
+          "links": [ { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000010850472", "kind": "catalog" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-20T19:26:52+00:00" },
+          "researcher_note": "万葉集の個々の歌を古代史の文脈で読み解く一般向け注釈書。注釈書としての厳密さはpo-01に劣るが発注への適合度は高い。openBDのcoverは空文字のためimageなし。"
+        }
+      ]
+    }
+  ],
+  "ng": []
+}
