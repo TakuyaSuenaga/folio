@@ -1,0 +1,323 @@
+{
+  "vol": 131,
+  "genres": [
+    {
+      "genre": "architecture",
+      "candidates": [
+        {
+          "cand_id": "arc-01",
+          "source_api": "google_places",
+          "source_id": "ChIJWco6Ag70QDURMOTNdshmi14",
+          "title": "熊本城",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒860-0002 熊本県熊本市中央区本丸１−１", "primary_type": "城" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiTBV1YsYGdPwluBJh0GEEZxFkJLnZhan-lKVvpe7c_q7BQUDAjQhrjx8SulIpQz6ZXInDxgb9D4HEd-o2OxmH-bizGaQX_xdYpzpFGwOeEsx_c0Xp95US454TeJPKtq0tQLsTBogPJU48=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "Ugandan Knuckles", "uri": "https://maps.google.com/maps/contrib/103547288872315708723" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=6812651872500704304&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-21T22:21:33+00:00" },
+          "researcher_note": "2016年熊本地震で天守閣が被災、以後の復旧事業として現存。所在地・現存はPlacesで確認、被災経緯の一次確認は編集部側で要追加。"
+        },
+        {
+          "cand_id": "arc-02",
+          "source_api": "google_places",
+          "source_id": "ChIJZ9v0bP5r5TQRi0-esrqficA",
+          "title": "首里城",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒903-0815 沖縄県那覇市首里金城町１丁目２", "primary_type": "城" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi05xQ-04IdkV7srlhhcD3vX8dqctJusIPz20ddgZhlzS_uRHBF0BD0myd3FrtUOMThlJeHiMOIZlSsS0xnFrlJcT--rqMPZabAaK4Yx04Zabt9QwOLrNhWtU7JKOzo0YthTv2PEZI70ihX=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "H W", "uri": "https://maps.google.com/maps/contrib/116999157415590170885" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=13873795751300976523&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-21T22:21:33+00:00" },
+          "researcher_note": "2019年火災で正殿焼失後、再建事業が進行中(発注文の『地震や災害』は火災等を含む広義と解釈)。進捗度合いは編集部側で要一次確認。"
+        },
+        {
+          "cand_id": "arc-03",
+          "source_api": "google_places",
+          "source_id": "ChIJAQDArIiOAGAR8-EPMhea-vI",
+          "title": "阪神・淡路大震災記念 人と防災未来センター",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒651-0073 兵庫県神戸市中央区脇浜海岸通１丁目５−２", "primary_type": "博物館" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjRuTpzcQKa8tvMHzo55X2jaRBHX-6CoMFi43ZuyyAKsTmGwgEY4joGL8pOc9xPDpZgADskux7KlC6Rtn48VxbIxJlEcFAwdrefzYG5zLcAc29p-1hn2jzgiN9LHENXFi9cPp0=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "阪神・淡路大震災記念 人と防災未来センター", "uri": "https://maps.google.com/maps/contrib/100335084259957595113" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=17508475925771051507&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-21T22:21:33+00:00" },
+          "researcher_note": "阪神・淡路大震災(1995)の教訓を機に新設された防災施設。震災がなければ存在しなかった施設の典型例。"
+        },
+        {
+          "cand_id": "arc-04",
+          "source_api": "google_places",
+          "source_id": "ChIJJZHA42rtiF8RGj9GCwvR32Y",
+          "title": "気仙沼市東日本大震災遺構・伝承館",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒988-0246 宮城県気仙沼市波路上瀬向９−１", "primary_type": "博物館" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiF9mz5eE99wr7fZD3ja--MYpuX_JIfN55DGjDzkYz5bT50u6vnvGXfnOzvx2tfaxyjFsuh8l3XbmK19b3lkQovXVs_Qw1pfYK1fYvTouFdi93dvHSU-vVFdls8bo_VThVuRv0FbNTxkJ5-=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "気仙沼市東日本大震災遺構・伝承館", "uri": "https://maps.google.com/maps/contrib/111718529685652634813" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=7412873357039124250&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-21T22:21:33+00:00" },
+          "researcher_note": "東日本大震災の被災校舎を保存・補強し伝承施設として再整備。先行の被災なしには成立しない構造。"
+        },
+        {
+          "cand_id": "arc-05",
+          "source_api": "google_places",
+          "source_id": "ChIJTzKmGxOwiV8RmILPeU5NEXA",
+          "title": "女川駅",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒986-2261 宮城県牡鹿郡女川町女川浜大原", "primary_type": "駅" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh-fhsAkFEdkO1tstV4lkfct3oeI36LPOJ604DvmAfQTz4ZMs3lnbhgEbd5Ae3GhDtd4QEuyDMwm13uJyMo4kl8qxP_9OS4CbdUB1t8zxcJ4SzBVyQGZsQiaUHiB69NJ2adUZhm2g=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "K T (torute)", "uri": "https://maps.google.com/maps/contrib/117333353874320617109" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=8075320606298440344&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-21T22:21:33+00:00" },
+          "researcher_note": "東日本大震災の津波で旧駅舎が被災、内陸・高台側に再建された新駅舎。"
+        },
+        {
+          "cand_id": "arc-06",
+          "source_api": "google_places",
+          "source_id": "ChIJB6Vx4jN1hl8RP4c7sOUwbOQ",
+          "title": "大槌町役場",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒028-1115 岩手県上閉伊郡大槌町上町１−３", "primary_type": "官公庁" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhjdKV2uliy93IuzUyP4ze4rrbtvYniGqPpFS7S-5NWGmxovPBFedBtAED4cD-ZRg3XsL1wx8v4B2kbCU2PlrHRqEoRLAk8B_0Fy5OuVH2MRL62zfWQYxA7p4fD9IZdaT4cqVSn=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "野本貴士", "uri": "https://maps.google.com/maps/contrib/107027915756342537917" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=16459584501194655551&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-21T22:21:33+00:00" },
+          "researcher_note": "震災で被災した旧庁舎に代わり新築された現庁舎。"
+        },
+        {
+          "cand_id": "arc-07",
+          "source_api": "google_places",
+          "source_id": "ChIJs6m0uSejiF8RRJuZIWifXC0",
+          "title": "陸前高田市立図書館",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒029-2205 岩手県陸前高田市高田町館の沖３０３−７", "primary_type": "図書館" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjfsybTnYf-xNaa1zFhkY4fGY3dHaouvuH0_Mf3url8QlEdRwgaVASUpHHoM7nLIDvRNFSBduTwRtrW-T-jHDwxkxmVIHzVG_GwAyHgAGI77M9SZewPZYf06FPGlfAMmBrvUQ=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "Kiyoshi Akazawa", "uri": "https://maps.google.com/maps/contrib/106465798653881029768" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=3268662699153267524&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-21T22:21:33+00:00" },
+          "researcher_note": "津波で旧館が全蔵書とともに被災、嵩上げ地区に再建された新館。"
+        },
+        {
+          "cand_id": "arc-08",
+          "source_api": "google_places",
+          "source_id": "ChIJW_e1ehXfQDURsEoFbdn5_Lk",
+          "title": "熊本地震震災ミュージアムKIOKU",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒869-1404 熊本県阿蘇郡南阿蘇村河陽５３４３−１", "primary_type": "博物館" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wir2IEOzA3RjlOIeuXk9h2KFHoRycg0byaafJyhzxkJKOrpZw7eCMpInobGqAZav57in9jMoMJ2ku09Nj2m4IAhoZO0Qh2Ebz-_6iaeSYJaPw755JHIAU56ySF91nGEmHmb_MA=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "t u", "uri": "https://maps.google.com/maps/contrib/102379650149132511999" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=13401861303380036272&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-21T22:21:33+00:00" },
+          "researcher_note": "2016年熊本地震で被災した民家(東海大学阿蘇校舎近接)を保存・補強して展示施設化。"
+        },
+        {
+          "cand_id": "arc-09",
+          "source_api": "google_places",
+          "source_id": "ChIJPdkXlESjiV8RZO7GzvCYR3U",
+          "title": "石巻市震災遺構 門脇小学校",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒986-0834 宮城県石巻市門脇町４丁目３−１５", "primary_type": "歴史博物館" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wio8VkEb0ampd-mt0qUXC_Hfry-U9qprWZnQK5JipX4q4Xufgtak0UAH_8NLXMecvO2nC8u5AhigolcJ3zZ9M8ouwjuaGFQKQC7wvUuxR85Tw9fq9j1iquTbJdkPbLsZID3xJs9=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "石巻市震災遺構 門脇小学校", "uri": "https://maps.google.com/maps/contrib/101130475921227342587" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=8450891385812741732&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-21T22:21:33+00:00" },
+          "researcher_note": "津波で被災した旧校舎を解体せず耐震補強のうえ震災遺構として保存公開。"
+        }
+      ]
+    },
+    {
+      "genre": "music",
+      "candidates": [
+        {
+          "cand_id": "mus-01",
+          "source_api": "itunes",
+          "source_id": "1368452292",
+          "title": "D'ERLANGER Tribute: Stairway to Heaven",
+          "creator": "Various Artists",
+          "year": 2017,
+          "publisher": "WARNER MUSIC JAPAN INC.",
+          "meta": { "trackCount": 15, "primaryGenreName": "ロック", "releaseDate": "2017-09-13T07:00:00Z" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/37/65/1e/37651e21-c571-6822-f223-22c38f843654/190295739904.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/derlanger-tribute-stairway-to-heaven/1368452292?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-21T22:21:33+00:00" },
+          "researcher_note": "D'ERLANGER原曲群への後発トリビュート盤。原曲の存在が前提。"
+        },
+        {
+          "cand_id": "mus-02",
+          "source_api": "itunes",
+          "source_id": "1875776838",
+          "title": "Studio Ghibli Tribute Album \"Ghibli o Utau Two\"",
+          "creator": "Various Artists",
+          "year": 2026,
+          "publisher": "Victor Entertainment",
+          "meta": { "trackCount": 14, "primaryGenreName": "J-Pop", "releaseDate": "2026-02-25T08:00:00Z" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9b/c8/74/9bc87433-bba8-a321-afb5-be92cd934e35/VICL-66103.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/studio-ghibli-tribute-album-ghibli-o-utau-two/1875776838?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-21T22:21:33+00:00" },
+          "researcher_note": "スタジオジブリ主題歌群の後発カバー企画盤、第2弾。"
+        },
+        {
+          "cand_id": "mus-03",
+          "source_api": "itunes",
+          "source_id": "619070960",
+          "title": "TRF TRIBUTE ALBUM BEST",
+          "creator": "TRF",
+          "year": 2013,
+          "publisher": "AVEX ENTERTAINMENT INC.",
+          "meta": { "trackCount": 13, "primaryGenreName": "トリビュート", "releaseDate": "2013-03-13T07:00:00Z" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/7b/3c/dd/7b3cdd5b-a8ed-6d3d-e48f-6011c437cde7/AVCD-38676.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/trf-tribute-album-best/619070960?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-21T22:21:33+00:00" },
+          "researcher_note": "TRF既存曲を他アーティストがカバーした企画盤。"
+        },
+        {
+          "cand_id": "mus-04",
+          "source_api": "itunes",
+          "source_id": "1593238928",
+          "title": "SPEED 25th Anniversary TRIBUTE ALBUM \"SPEED SPIRITS\"",
+          "creator": "Various Artists",
+          "year": 2021,
+          "publisher": "AVEX ENTERTAINMENT INC.",
+          "meta": { "trackCount": 12, "primaryGenreName": "J-Pop", "releaseDate": "2021-10-27T07:00:00Z" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/16/eb/65/16eb65be-2192-dd04-c948-f7ba1cffd8df/ANTCD-A0000005620.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/speed-25th-anniversary-tribute-album-speed-spirits/1593238928?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-21T22:21:33+00:00" },
+          "researcher_note": "SPEEDデビュー25周年を機にした原曲カバー企画盤。"
+        },
+        {
+          "cand_id": "mus-05",
+          "source_api": "itunes",
+          "source_id": "1712036582",
+          "title": "Studio Ghibli Tribute Album \"Ghibli o Utau\"",
+          "creator": "Various Artists",
+          "year": 2023,
+          "publisher": "Victor Entertainment",
+          "meta": { "trackCount": 13, "primaryGenreName": "J-Pop", "releaseDate": "2023-11-01T07:00:00Z" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e8/c0/19/e8c0194a-dfe9-fae0-4914-12e15427cd61/VICL-65894.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/studio-ghibli-tribute-album-ghibli-o-utau/1712036582?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-21T22:21:33+00:00" },
+          "researcher_note": "mus-02の前作にあたる第1弾カバー企画盤。"
+        },
+        {
+          "cand_id": "mus-06",
+          "source_api": "itunes",
+          "source_id": "1745648373",
+          "title": "TM NETWORK TRIBUTE ALBUM -40th CELEBRATION-",
+          "creator": "Various Artists",
+          "year": 2024,
+          "publisher": "Sony Music Labels Inc. / UNIVERSAL MUSIC LLC 他",
+          "meta": { "trackCount": 22, "primaryGenreName": "J-Pop", "releaseDate": "2024-05-15T07:00:00Z" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/28/ba/c3/28bac3ef-bd6a-9e4d-af53-48e348d7bce4/4547366685886.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/tm-network-tribute-album-40th-celebration/1745648373?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-21T22:21:33+00:00" },
+          "researcher_note": "TM NETWORK結成40周年を機にした原曲カバー企画盤。"
+        },
+        {
+          "cand_id": "mus-07",
+          "source_api": "itunes",
+          "source_id": "1807962584",
+          "title": "Meikyo: Tribute to Akina Nakamori (Deluxe Edition)",
+          "creator": "Various Artists",
+          "year": 2025,
+          "publisher": "WARNER MUSIC JAPAN INC.",
+          "meta": { "trackCount": 26, "primaryGenreName": "J-Pop", "releaseDate": "2025-05-01T07:00:00Z" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/39/53/d3/3953d370-2bf0-fb31-7801-fce358b9c95d/5021732770202.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/meikyo-tribute-to-akina-nakamori-deluxe-edition/1807962584?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-21T22:21:33+00:00" },
+          "researcher_note": "中森明菜原曲群への多アーティスト参加のトリビュート盤。"
+        },
+        {
+          "cand_id": "mus-08",
+          "source_api": "itunes",
+          "source_id": "1536257437",
+          "title": "JUDY AND MARY 15th Anniversary Tribute Album",
+          "creator": "Various Artists",
+          "year": 2009,
+          "publisher": "Sony Music Entertainment (Japan) Inc.",
+          "meta": { "trackCount": 11, "primaryGenreName": "ロック", "releaseDate": "2009-03-18T07:00:00Z" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/80/f1/2d/80f12dde-4697-8b25-2f64-309d9ba2075c/jacket_ESCL03177B00Z_550.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/judy-and-mary-15th-anniversary-tribute-album/1536257437?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-21T22:21:33+00:00" },
+          "researcher_note": "JUDY AND MARY解散後15周年を機にした原曲カバー企画盤。"
+        },
+        {
+          "cand_id": "mus-09",
+          "source_api": "itunes",
+          "source_id": "1747868713",
+          "title": "SUKIMASWITCH 20th Anniversary Tribute Album \"Everyone's SUKIMASWITCH\"",
+          "creator": "Various Artists",
+          "year": 2024,
+          "publisher": "UNIVERSAL MUSIC LLC",
+          "meta": { "trackCount": 11, "primaryGenreName": "J-Pop", "releaseDate": "2024-05-29T07:00:00Z" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/be/ee/efbeeec2-b305-b7d4-9c35-fa0f526e5e72/24UMGIM55907.rgb.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/sukimaswitch-20th-anniversary-tribute-album-everyones/1747868713?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-21T22:21:33+00:00" },
+          "researcher_note": "スキマスイッチ結成20周年を機にした原曲カバー企画盤。"
+        },
+        {
+          "cand_id": "mus-10",
+          "source_api": "itunes",
+          "source_id": "1880100248",
+          "title": "かりゆし58 20th TRIBUTE ALBUM -Solo-solo HA!touch-",
+          "creator": "Various Artists",
+          "year": 2026,
+          "publisher": "HoriPro Inc./Living,Dining&kitchen Records",
+          "meta": { "trackCount": 13, "primaryGenreName": "ロック", "releaseDate": "2026-03-18T07:00:00Z" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/76/d9/e0/76d9e0f0-ab5d-cde0-10fa-2496e86416c6/4571670600181.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/%E3%81%8B%E3%82%8A%E3%82%86%E3%81%9758-20th-tribute-album-solo-solo-ha-touch/1880100248?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-21T22:21:33+00:00" },
+          "researcher_note": "かりゆし58結成20周年を機にした原曲カバー企画盤。"
+        }
+      ]
+    }
+  ],
+  "ng": [
+    {
+      "hacchu": "book: 後発医薬品(ジェネリック)の歴史・制度を扱う書籍、または先行する原作があって初めて成立する公式な続編・外伝など、先発のものを前提にして存在が立つ書物を一点。",
+      "reason": "API障害: NDLサーチ opensearch が複数回(タイムアウト×3、HTTP 429 Too Many Requests×2、計約2分の間隔を空けた5回の試行すべて)失敗し、ISBN候補を一件も取得できなかった。openBDはISBN照合専用のため、NDLで候補を得られない限り書誌を検証できず、book genreの候補収集は実施不能。"
+    }
+  ]
+}

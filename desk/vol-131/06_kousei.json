@@ -1,0 +1,46 @@
+{
+  "vol": 131,
+  "machine": {
+    "genko_match": true,
+    "genko_detail": {
+      "lead": true,
+      "items[0].essay": true,
+      "items[1].essay": true
+    },
+    "links_ok": true,
+    "links_detail": {
+      "present": {
+        "https://maps.google.com/?cid=3268662699153267524&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA": true,
+        "https://music.apple.com/jp/album/meikyo-tribute-to-akina-nakamori-deluxe-edition/1807962584?uo=4": true
+      },
+      "unknown_external": [],
+      "unsafe_schemes": [],
+      "event_handlers": [],
+      "meta_refresh": false,
+      "css_external": []
+    },
+    "pr_labels_ok": true,
+    "html_ok": true,
+    "okuzuke_ok": true,
+    "url_status": [
+      {
+        "url": "https://maps.google.com/?cid=3268662699153267524&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+        "status": 200
+      },
+      {
+        "url": "https://music.apple.com/jp/album/meikyo-tribute-to-akina-nakamori-deluxe-edition/1807962584?uo=4",
+        "status": 200
+      }
+    ]
+  },
+  "shiteki": [
+    {
+      "id": "P-01",
+      "location": "lead-wrap(リード文)全体",
+      "severity": "blocking",
+      "type": "原稿不一致",
+      "genzai": "「後発」とは先立つ原型なしには存在し得ない位置である。後発地震注意情報と後発医薬品という二つの時事から着想し、先行の損壊を教訓に建て直された建築、原曲があって初めて成立するカバー音楽、特許切れを待って世に出た後発薬の歴史を記す書物の三点で、後から来るものに宿る固有の形式を読む。",
+      "teisei": "リードは01企画のlead_draftがそのまま転記されており、bookジャンルがAPI障害で落ちた部分成功(colophon参照)を反映していない。誌面はarchitecture・musicの二点のみだが、リードは『建築、カバー音楽、…書物の三点で』と三点構成・後発薬の書物の存在を読者に約束しており、実際の掲載itemと食い違う。例として『先行の損壊を教訓に建て直された建築と、原曲があって初めて成立するカバー音楽の二点で』のように、書物への言及と『三点』を除去し二点構成に合わせて書き直す必要がある(文言の最終決定は編集長の校了/責了判断による)。"
+    }
+  ]
+}
