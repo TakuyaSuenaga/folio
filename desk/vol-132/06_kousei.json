@@ -1,0 +1,46 @@
+{
+  "vol": 132,
+  "machine": {
+    "genko_match": true,
+    "genko_detail": {
+      "lead": true,
+      "items[0].essay": true,
+      "items[1].essay": true
+    },
+    "links_ok": true,
+    "links_detail": {
+      "present": {
+        "https://maps.google.com/?cid=14737202938142297111&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA": true,
+        "https://music.apple.com/jp/album/darkness-into-light-tavener-the-bridegroom-other-works/586102422?uo=4": true
+      },
+      "unknown_external": [],
+      "unsafe_schemes": [],
+      "event_handlers": [],
+      "meta_refresh": false,
+      "css_external": []
+    },
+    "pr_labels_ok": true,
+    "html_ok": true,
+    "okuzuke_ok": true,
+    "url_status": [
+      {
+        "url": "https://maps.google.com/?cid=14737202938142297111&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+        "status": 200
+      },
+      {
+        "url": "https://music.apple.com/jp/album/darkness-into-light-tavener-the-bridegroom-other-works/586102422?uo=4",
+        "status": 200
+      }
+    ]
+  },
+  "shiteki": [
+    {
+      "id": "P-01",
+      "location": "lead-wrap(リード文)全体",
+      "severity": "blocking",
+      "type": "原稿不一致",
+      "genzai": "「天体を測る建築、闇から光へ向かう旋律、冬至に供される一皿の三点で読む特集」",
+      "teisei": "リードは01企画のlead_draftがそのまま転記されており、restaurantジャンルが実在チェーン検証の結果見送られた部分成功(05_goudataのcolophon.note参照:『実在チェーンの要請に応えられないため。architecture・musicの二点で特集を構成する』)を反映していない。誌面はarchitecture・musicの二点のみだが、リードは『天体を測る建築、闇から光へ向かう旋律、冬至に供される一皿の三点で読む特集』と三点構成・冬至の一皿の存在を読者に約束しており、実際の掲載itemと食い違う。例として『天体を測る建築と、闇から光へ向かう旋律の二点で読む特集』のように、一皿への言及と『三点』を除去し二点構成に合わせて書き直す必要がある(文言の最終決定は編集長の校了/責了判断による)。"
+    }
+  ]
+}

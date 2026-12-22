@@ -1,0 +1,74 @@
+{
+  "issue": {
+    "vol": 132,
+    "date": "2026-12-23",
+    "title": "一陽来復",
+    "lead": "一年で最も陰にかたむく日が、同時に陽へ転じる最初の一日になる。易経が復と呼ぶこの反転を、天体を測る建築、闇から光へ向かう旋律、冬至に供される一皿の三点で読む特集。底を打つことは終わりでなく、すでに次の動きの始まりである。"
+  },
+  "items": [
+    {
+      "genre": "architecture",
+      "cand_id": "arc-02",
+      "sentei_riyu": "冬至の朝、羨道を抜けた光が玄室の奥に届くよう設計された羨道墳であり、発注の「冬至など特定の日に現象が際立つ一点」に最も明確に応える候補である。大湯環状列石の両基(arc-05/06)は夏至説が併存し冬至への特定が未確定、真脇・チカモリ(arc-07/08)も整列の一次確認を欠くため除外した。特集全体の基点として、底(冬至)がそのまま反転の装置であるという本号の主題を、建築という最も物理的な層でまず提示する役割を担う。",
+      "title": "ニューグレンジ",
+      "creator": "",
+      "year": null,
+      "publisher": "",
+      "meta": {
+        "address": "Newgrange, Newgrange, Donore, Co. Meath, アイルランド",
+        "primary_type": "記念碑"
+      },
+      "links": [
+        {
+          "label": "Googleマップで見る",
+          "url": "https://maps.google.com/?cid=14737202938142297111&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+          "kind": "map"
+        }
+      ],
+      "essay": "アイルランド、ボイン川が大きく湾曲する丘陵地帯に土と石を盛った羨道墳、ニューグレンジ。新石器時代に築かれたこの墳丘は、羨道の奥に玄室を抱き、入口の上部にわずかな隙間——ルーフボックス——を切ってある。一年のうち数日、冬至前後の朝にだけ、そこから射し込む光が長い羨道を貫いて玄室の奥壁に届く。建築が暦を計測する装置であるとはよく言われるが、ここで測られているのは日付というより、闇がもっとも深まった瞬間に差す光そのものである。石と土で閉ざされた空間は、年のうちもっとも暗い底において、あらかじめ光を通す経路として設計されている。扉のように開くのではなく、もとから内包されていた反転が、冬至の朝にだけ可視化される。周囲に連なる同時代の墳丘群もまた、同じ谷の地形を分け合いながら、同様に天体現象との関連が指摘されている。",
+      "image": {
+        "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjsA4SPkZL7ppaIBrAf9W55vuQNM5fI3zunSsxgjvfW-eN_vkO3jmsFNKftPYUkV9syHUx4-KRnabdAWfCk-aofBtp3ZihfjYP2F6gGX-AFoK28QV7Vt57-yDta7UEB4XEuVXHWNQ=s4800-w1200",
+        "source": "google-places",
+        "attributions": [
+          {
+            "name": "Amazing Ireland",
+            "uri": "https://maps.google.com/maps/contrib/112803904757872453836"
+          }
+        ]
+      }
+    },
+    {
+      "genre": "music",
+      "cand_id": "mus-05",
+      "sentei_riyu": "『闇から光へ』を標題に掲げ、発注が求める「夜の闇から光・夜明けへと転じる構造」をそのまま主題化した一点。『冬至』を題名に掲げるだけの他候補(mus-01〜04、07〜10)は作品内部に反転の構造を持たず、表題の一致に留まるため見送った。建築(arc-02)が一年に一度だけ光を通す不可逆の装置であるのに対し、この一枚は同じ反転を声と弦によって日々の聴取という繰り返し可能な時間へ移し替える役割を担う。",
+      "title": "Darkness into Light - Tavener: The Bridegroom & Other Works",
+      "creator": "アノニマス4 & チリンギリアン四重奏団",
+      "year": 2002,
+      "publisher": "harmonia mundi usa",
+      "meta": {
+        "trackCount": 12,
+        "primaryGenreName": "クラシック",
+        "releaseDate": "2002-01-01T00:00:00Z"
+      },
+      "links": [
+        {
+          "label": "Apple Musicで見る",
+          "url": "https://music.apple.com/jp/album/darkness-into-light-tavener-the-bridegroom-other-works/586102422?uo=4",
+          "kind": "stream"
+        }
+      ],
+      "essay": "同じ主題を掲げた前項の建築が、一年に一度だけ光を通す装置だったとすれば、この一枚は声と弦によってその反転を日々の聴取へ引き写す。イギリスの作曲家ジョン・テイヴァナーは東方正教の典礼観に深く傾倒し、荘重な持続音と単純な旋律線によって祈りの時間を音響化してきた作曲家である。本作でアノニマス4の四声と、チリンギリアン四重奏団の弦が交わるとき、二つの異なる響きは溶け合うより先に互いの輪郭を研ぎ澄ませ合う。中世聖歌の系譜を継ぐ声の純度と、近代弦楽四重奏の厚みが並び立つことで、闇は劇的に砕かれるのではなく、長く引き伸ばされた和音の底でゆっくりと明度を変えていく。聴くべき場所は祝祭の広間でなく、夜更けの静かな部屋である。冬至の夜を徹して鳴らし続けるなら、曲が尽きる頃には窓の外もすでに白みはじめているだろう。",
+      "image": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/dd/db/61/dddb61a9-5132-0caa-00a9-1fbcd11647cf/0093046727420.jpg/600x600bb.jpg",
+        "source": "itunes"
+      }
+    }
+  ],
+  "colophon": {
+    "note": "restaurant枠は見送った。候補はいずれも、発注が求める『冬至の習わしとして実際に提供している』ことがPlacesのデータから確認できず——ほうとう系(res-01〜04)はかぼちゃの使用のみ確認、柚子系(res-05・06)は屋号からの推測に留まる——実在チェーンの要請に応えられないため。architecture・musicの二点で特集を構成する。"
+  },
+  "revision_note": [
+    "K-02(caution): items[0].essayの『約十九メートルの羨道』を、メタデータに裏付けのない数値のため『長い羨道』に置き換えた。",
+    "K-03(caution): items[0].essayの『それぞれの軸を異なる天体現象に向けている』を、メタデータに一次確認のない断定のため『同様に天体現象との関連が指摘されている』に弱めた。"
+  ]
+}

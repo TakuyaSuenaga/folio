@@ -1,0 +1,467 @@
+{
+  "vol": 132,
+  "genres": [
+    {
+      "genre": "architecture",
+      "candidates": [
+        {
+          "cand_id": "arc-01",
+          "source_api": "google_places",
+          "source_id": "ChIJEfYKhTvmc0gR3dLTvOJwkZc",
+          "title": "ストーンヘンジ",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "イギリス 〒SP4 7DE ソールズベリー", "primary_type": "史跡" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgoZ8_CutYlasAYQ_aTS5jz--G5s_Enc8zfGBfrZ8eNNBrNEyRujIn9aLR89Yl6vTSZneziywm_rq3nDuH-e8Jp6RQPkh2oSs03ufe8ifHpl-4GN057MPu4lSE1-FLH0ItR5RbO=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "DORIAN ALEXANDER AGUDELO OROZCO", "uri": "https://maps.google.com/maps/contrib/101802717871224782603" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=10921634690483081949&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-22T20:42:24+00:00" },
+          "researcher_note": "新石器時代の環状列石。冬至の日没・夏至の日出がヒールストーン軸に整列するとされる(通説)。所在地・現存はPlacesで確認、天文学的整列の一次確認は編集部で要追加。"
+        },
+        {
+          "cand_id": "arc-02",
+          "source_api": "google_places",
+          "source_id": "ChIJL-3aomI4Z0gRF4zQvv0Phcw",
+          "title": "ニューグレンジ",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "Newgrange, Newgrange, Donore, Co. Meath, アイルランド", "primary_type": "記念碑" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjsA4SPkZL7ppaIBrAf9W55vuQNM5fI3zunSsxgjvfW-eN_vkO3jmsFNKftPYUkV9syHUx4-KRnabdAWfCk-aofBtp3ZihfjYP2F6gGX-AFoK28QV7Vt57-yDta7UEB4XEuVXHWNQ=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "Amazing Ireland", "uri": "https://maps.google.com/maps/contrib/112803904757872453836" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=14737202938142297111&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-22T20:42:24+00:00" },
+          "researcher_note": "アイルランドの羨道墳(新石器時代)。冬至の日の出光が入口上部のルーフボックスから羨道奥まで差し込む設計で知られる(通説)。所在地・現存はPlacesで確認、整列の一次確認は編集部で要追加。"
+        },
+        {
+          "cand_id": "arc-03",
+          "source_api": "google_places",
+          "source_id": "ChIJ_zyIIqP5mkgRXY0AwPsub2g",
+          "title": "メイズハウ(マエスハウ)",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "Maes Howe, Stoneyhill Rd, Stromness KW16 3HQ イギリス", "primary_type": "史跡" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WisyJQwJSerPtHnODne9p10iL2PlIf7XeSMKvQ97Muk05bl6_EQ2LPp11YB5WBxe9XoGLseHYGeeag_LBI1FEl_-T731lP4F3TZn9YV71JPMfETh_9M7kYRPHTm-GISmJWeh8_vJYIBcmZA=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "Don B Leask", "uri": "https://maps.google.com/maps/contrib/113933937521801807403" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=7525285161152318813&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-22T20:42:24+00:00" },
+          "researcher_note": "オークニー諸島の石室墳。冬至前後の日没光が羨道を通って奥室に届くことで知られる(通説)。所在地・現存はPlacesで確認、整列の一次確認は編集部で要追加。"
+        },
+        {
+          "cand_id": "arc-04",
+          "source_api": "google_places",
+          "source_id": "ChIJW_C-1X-sm18R7WLo-NeusVE",
+          "title": "大森勝山遺跡",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒036-1203 青森県弘前市大森勝山", "primary_type": "史跡" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh0PVrSlwWl3WTbQTwFlrk1wevG32ATUU74h1PAgjZWRJJ-qaLxQFApBFFrw46bSgo2J63CqzyNJVPM8BAybpALHbiyqcNyolHYGbov-3Q8DF6dsi1rcpRJ3d-iTBDU7e02kg6R=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "Hisashi Katoh", "uri": "https://maps.google.com/maps/contrib/114941409677074026376" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=5886678430567129837&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-22T20:42:24+00:00" },
+          "researcher_note": "青森県弘前市の縄文時代後期の環状列石(国史跡、世界遺産『北海道・北東北の縄文遺跡群』構成資産)。環の中心から冬至の日没が岩木山山頂に重なるとされる(通説)。所在地・現存はPlacesで確認、整列の一次確認は編集部で要追加。"
+        },
+        {
+          "cand_id": "arc-05",
+          "source_api": "google_places",
+          "source_id": "ChIJ6UJV7BTRml8Rubn4tZZec7Q",
+          "title": "大湯環状列石(万座環状列石)",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒018-5421 秋田県鹿角市十和田大湯万座27", "primary_type": "史跡" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhlAZLWG3aLo3s81Rl1399UkouiABZ4qc_uvCVOrAuMHOcLq842IxjLqRlo4P0NBpWqSF6rZ3-9Q6u2WNkGdJLFd4XEtIRIpxU7BGsY21ApEaaaL5bAKsOFBQQ_lO-qm-9oZTNY=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "藤田力", "uri": "https://maps.google.com/maps/contrib/115128369268485509026" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=13002840550539835833&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-22T20:42:24+00:00" },
+          "researcher_note": "秋田県鹿角市の縄文後期の環状列石(国特別史跡、世界遺産構成資産)。日時計状組石が設けられ天体観測との関連が指摘されるが、対象の節気は夏至説もあり冬至との特定は未確定(通説)。所在地・現存はPlacesで確認。"
+        },
+        {
+          "cand_id": "arc-06",
+          "source_api": "google_places",
+          "source_id": "ChIJ_ZbiSsDRml8RnLpQfQSH-Kc",
+          "title": "大湯環状列石(野中堂環状列石)",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒018-5421 秋田県鹿角市大湯野野中堂中堂", "primary_type": "史跡" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhR7MbUoKFR0P7xIoFjRwJy5QHKBz5kg96OIPRtE9Jx3GL57_O4F0ppdpUf-PfHgt2_ZkgPlExfVR6NlqUhft22AL0Vp0AHRZWiLRumy1urRWlppjljzI07YwsnE5yAv17kRgg=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "藤田力", "uri": "https://maps.google.com/maps/contrib/115128369268485509026" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=12103572451910269596&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-22T20:42:24+00:00" },
+          "researcher_note": "万座環状列石と対をなすもう一方の環状列石。両環の中心を結ぶ線が夏至の日没方向と一致するとの説がある(通説)。arc-05と同一複合遺跡だが別個のPlaces候補。所在地・現存はPlacesで確認。"
+        },
+        {
+          "cand_id": "arc-07",
+          "source_api": "google_places",
+          "source_id": "ChIJj9jViQrP9l8RuCn5AIlBnCM",
+          "title": "真脇遺跡",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒927-0562 石川県鳳珠郡能登町真脇", "primary_type": "史跡" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjk00XwiBpEwjoD-QxaHvzQ-uBXynWxrwJu-URguXMKYuzopHD88xjeA40jIxd-ygGLZ2CmWDVQevUNE2v0K71o_Y_znPjfvP7uNEpqQoBForYuZbiSnlXxiUckXFBWR921blkZ=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "INST ARK (HARADAs-FAMILY)", "uri": "https://maps.google.com/maps/contrib/106172574898180265200" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=2565997944376994232&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-22T20:42:24+00:00" },
+          "researcher_note": "石川県能登町の縄文時代の環状木柱列遺構(国史跡)。柱の配置に太陽観測との関連を指摘する説がある。所在地・現存はPlacesで確認、整列の一次確認は編集部で要追加。"
+        },
+        {
+          "cand_id": "arc-08",
+          "source_api": "google_places",
+          "source_id": "ChIJ4c1HU-Y0-F8R1Li-f6xgXX4",
+          "title": "チカモリ遺跡",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒921-8062 石川県金沢市新保本５丁目４８", "primary_type": "史跡" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiyaEhSBXoscRWZh-LKhDel5abkbBi5MJdPzao1zyvfnGfF2bkkZnOYDr6OMN6wLpLa-1IBdx7HQk6NopZlkhiyGF2hQn5f7sZzyMCZl2TvAmOhkYcy7WaF-mbnnR-NDRr5H-I=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "Takeshi Watanabe", "uri": "https://maps.google.com/maps/contrib/111264928366802565027" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=9105540315606857940&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-22T20:42:24+00:00" },
+          "researcher_note": "金沢市の縄文時代後期の環状木柱列遺構(国史跡)。真脇遺跡と類似の構造を持つ。所在地・現存はPlacesで確認、太陽観測説の一次確認は編集部で要追加。"
+        },
+        {
+          "cand_id": "arc-09",
+          "source_api": "google_places",
+          "source_id": "ChIJKUIDHdGoPIcREkWgK6CkrYU",
+          "title": "チャコ文化国立歴史公園",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "アメリカ合衆国 ニューメキシコ州", "primary_type": "史跡" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiPnbRWPJ0dHkcJXqY15if0NHBREwXB-hsYcXTRDU9pnvsYhjsLI4dkMPVBL1XxiXLfjm00wvKwyydUjtfEwDDrW1hRHp2BcgjZhXC6ry-SNfOMkpSLWHIL1tfRrguUs8vdnfmIQw=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "自强不息", "uri": "https://maps.google.com/maps/contrib/112272634674580300432" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=9632536185849005330&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-22T20:42:24+00:00" },
+          "researcher_note": "米ニューメキシコ州の先住民遺跡群(世界遺産)。園内ファハダ・ビュートの岩面彫刻に夏至・冬至・春秋分の日に光条が重なる『サン・ダガー』が知られる(通説)。所在地・現存はPlacesで確認、整列の一次確認は編集部で要追加。"
+        },
+        {
+          "cand_id": "arc-10",
+          "source_api": "google_places",
+          "source_id": "ChIJr5WV11Kr2IcR9spRqpGRZzA",
+          "title": "カホキア",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "30 Ramey St, Collinsville, IL 62234 アメリカ合衆国", "primary_type": "史跡" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhrhdtNhqED7k9pqyFx20BJqhcX4d2IahXigRl6N7CsUp6yhEMQ_DsekqQIYQb7xbwwqrEZOGusiDGODRUmut7xNqAKfd-kFORZP8XpF2wjmqvNnA1JRDGKMfHBnOWdlRUnd78hvffvK2Xt=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "Azen Infinite", "uri": "https://maps.google.com/maps/contrib/103667750373507964333" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=3487916491235511030&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-22T20:42:24+00:00" },
+          "researcher_note": "米イリノイ州のミシシッピ文化の遺跡群(世界遺産)。復元されたウッドヘンジ(柱列)が夏至・冬至の日の出方向を指すとされる(通説)。所在地・現存はPlacesで確認、整列の一次確認は編集部で要追加。"
+        }
+      ]
+    },
+    {
+      "genre": "music",
+      "candidates": [
+        {
+          "cand_id": "mus-01",
+          "source_api": "itunes",
+          "source_id": "985817357",
+          "title": "Winter Solstice - A New Age Music Collection",
+          "creator": "Crystal Stones",
+          "year": 2015,
+          "publisher": "Winter Hill Records",
+          "meta": { "trackCount": 34, "primaryGenreName": "ニューエイジ", "releaseDate": "2015-04-14T07:00:00Z" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/8d/b2/29/8db22988-ed83-3213-53e6-97e376ae23d7/8033772743730.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/winter-solstice-a-new-age-music-collection/985817357?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-22T20:42:29+00:00" },
+          "researcher_note": "冬至を題名に掲げるニューエイジ系コンピレーション。"
+        },
+        {
+          "cand_id": "mus-02",
+          "source_api": "itunes",
+          "source_id": "1462955670",
+          "title": "Winter Solstice",
+          "creator": "John McCutcheon",
+          "year": 1984,
+          "publisher": "Rounder Records, a division of Concord Music Group, Inc.",
+          "meta": { "trackCount": 11, "primaryGenreName": "ホリデー", "releaseDate": "1984-01-01T08:00:00Z" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/54/35/7e/54357e6d-1cf0-db7a-dbdc-6fc0dc7a9b29/19CRGIM10801.rgb.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/winter-solstice/1462955670?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-22T20:42:29+00:00" },
+          "researcher_note": "冬至を題名に掲げるホリデー作品。"
+        },
+        {
+          "cand_id": "mus-03",
+          "source_api": "itunes",
+          "source_id": "1627828820",
+          "title": "Winter Solstice",
+          "creator": "Sollaris",
+          "year": 2021,
+          "publisher": "Imaginary Landscapes",
+          "meta": { "trackCount": 10, "primaryGenreName": "ニューエイジ", "releaseDate": "2021-12-30T08:00:00Z" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/43/02/b3/4302b328-dd59-c80a-f019-693b192d0e18/196622215950.png/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/winter-solstice/1627828820?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-22T20:42:29+00:00" },
+          "researcher_note": "冬至を題名に掲げるニューエイジ作品。"
+        },
+        {
+          "cand_id": "mus-04",
+          "source_api": "itunes",
+          "source_id": "1722001237",
+          "title": "Winter Solstice (Live)",
+          "creator": "グレイトフル・デッド",
+          "year": 2023,
+          "publisher": "Grateful Dead Productions, under exclusive license to Rhino Entertainment, LLC",
+          "meta": { "trackCount": 61, "primaryGenreName": "ロック", "releaseDate": "2023-12-18T08:00:00Z" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2f/bb/5f/2fbb5fc1-f325-13cb-885e-a964aeaedd0d/603497825264.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/winter-solstice-live/1722001237?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-22T20:42:29+00:00" },
+          "researcher_note": "冬至を題名に掲げるライブ音源。"
+        },
+        {
+          "cand_id": "mus-05",
+          "source_api": "itunes",
+          "source_id": "586102422",
+          "title": "Darkness into Light - Tavener: The Bridegroom & Other Works",
+          "creator": "アノニマス4 & チリンギリアン四重奏団",
+          "year": 2002,
+          "publisher": "harmonia mundi usa",
+          "meta": { "trackCount": 12, "primaryGenreName": "クラシック", "releaseDate": "2002-01-01T00:00:00Z" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/dd/db/61/dddb61a9-5132-0caa-00a9-1fbcd11647cf/0093046727420.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/darkness-into-light-tavener-the-bridegroom-other-works/586102422?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-22T20:42:29+00:00" },
+          "researcher_note": "『闇から光へ』を題名に掲げるテイヴァナー作品集。"
+        },
+        {
+          "cand_id": "mus-06",
+          "source_api": "itunes",
+          "source_id": "1786068402",
+          "title": "シューベルト: 冬の旅",
+          "creator": "小森輝彦 & 井出德彦",
+          "year": 2024,
+          "publisher": "Nippon Acoustic Records Inc.",
+          "meta": { "trackCount": 24, "primaryGenreName": "クラシック", "releaseDate": "2024-12-24T08:00:00Z" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c8/23/3e/c8233e73-0e58-03a7-3798-c2eeb0651aa7/4560205215853.png/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%99%E3%83%AB%E3%83%88-%E5%86%AC%E3%81%AE%E6%97%85/1786068402?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-22T20:42:29+00:00" },
+          "researcher_note": "シューベルトの歌曲集『冬の旅』。孤独な冬の彷徨を主題とする古典的作品の国内2024年録音。"
+        },
+        {
+          "cand_id": "mus-07",
+          "source_api": "itunes",
+          "source_id": "1721174210",
+          "title": "Yule",
+          "creator": "アミナ",
+          "year": 2022,
+          "publisher": "amiina",
+          "meta": { "trackCount": 7, "primaryGenreName": "クリスマス", "releaseDate": "2022-12-09T08:00:00Z" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/60/c6/60/60c66076-e175-80eb-25f7-26334769dd79/8720765748536.png/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/yule/1721174210?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-22T20:42:29+00:00" },
+          "researcher_note": "ユール(冬至前後の北欧の祝祭)を題名に掲げる作品。"
+        },
+        {
+          "cand_id": "mus-08",
+          "source_api": "itunes",
+          "source_id": "1770556242",
+          "title": "YULE",
+          "creator": "トリオ・メディーヴァル",
+          "year": 2024,
+          "publisher": "2L (Lindberg Lyd, Norway)",
+          "meta": { "trackCount": 19, "primaryGenreName": "クリスマス", "releaseDate": "2024-11-22T08:00:00Z" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dc/a6/47/dca64719-a430-b886-2491-7d64531edf4e/7041888527527.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/yule/1770556242?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-22T20:42:29+00:00" },
+          "researcher_note": "ユールを題名に掲げる中世音楽アンサンブルの作品。"
+        },
+        {
+          "cand_id": "mus-09",
+          "source_api": "itunes",
+          "source_id": "1853673271",
+          "title": "Yule",
+          "creator": "テイター・ラッセン, ドリーマーズ・サーカス & Mads Kjøller-Henningsen",
+          "year": 2024,
+          "publisher": "Arlo and Betty Recordings Ltd",
+          "meta": { "trackCount": 17, "primaryGenreName": "トラディショナル・フォーク", "releaseDate": "2024-12-06T08:00:00Z" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f2/54/cc/f254cc73-68d6-154e-b19d-72a08215d695/3617666406595_3000.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/yule/1853673271?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-22T20:42:29+00:00" },
+          "researcher_note": "ユールを題名に掲げる北欧フォーク作品。"
+        },
+        {
+          "cand_id": "mus-10",
+          "source_api": "itunes",
+          "source_id": "1473875746",
+          "title": "Yule",
+          "creator": "Tor Lundvall",
+          "year": 2006,
+          "publisher": "Dais Records",
+          "meta": { "trackCount": 10, "primaryGenreName": "エレクトロニック", "releaseDate": "2006-12-01T08:00:00Z" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/3b/05/d3/3b05d31b-6f05-5c31-1ab4-b8849f90345e/cover.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/yule/1473875746?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-22T20:42:29+00:00" },
+          "researcher_note": "ユールを題名に掲げるアンビエント作品。"
+        }
+      ]
+    },
+    {
+      "genre": "restaurant",
+      "candidates": [
+        {
+          "cand_id": "res-01",
+          "source_api": "google_places",
+          "source_id": "ChIJ_xvfcEdeGWARfi9jX_KKxKw",
+          "title": "ほうとう研究所",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒401-0304 山梨県南都留郡富士河口湖町河口２７４６−１", "primary_type": "和食店" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgNFI4alX9_G08FjuzJSaCO7LEiF7DRnKOhVVlxlaPtmK3RHvCN2NaMq1OnM5kt-d4TwlGfDBeAucaprVww-UP0q6sYpE4lIf2fnhSo-mYxy04lGDZi6q68jZ1q_v7FrR0fMLXD=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "ほうとう研究所", "uri": "https://maps.google.com/maps/contrib/109331494663946181999" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=12449228043545948030&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-22T20:44:10+00:00" },
+          "researcher_note": "山梨の郷土料理ほうとうを専門に提供する店。ほうとうはかぼちゃを具材に用いる料理だが、店が冬至の習わしとして明示的に提供しているかはPlacesのデータからは未確認。"
+        },
+        {
+          "cand_id": "res-02",
+          "source_api": "google_places",
+          "source_id": "ChIJ2aGCJnr3G2ARanD2fJIaGe0",
+          "title": "郷土料理 ほうとう信州",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒400-0041 山梨県甲府市上石田１丁目１３−１０", "primary_type": "和食店" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi_VV1hB7PtjPJO5FMQDe7uu7bBUF-MegzcnmRHmR2fs_5k3DTavPa6k_qq0-uw5Me2LbWwlMBLI1U6hdiu7nDPferOeHBpP5A3t_BEbpGoENZ7cqQuhTPF-4fGdHGDHEh-jkc=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "ゆう", "uri": "https://maps.google.com/maps/contrib/109575743146276204650" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=17084715877870760042&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-22T20:44:10+00:00" },
+          "researcher_note": "山梨の郷土料理ほうとうを提供する店。かぼちゃを具材に用いるが、冬至の習わしとしての提供はPlacesのデータからは未確認。"
+        },
+        {
+          "cand_id": "res-03",
+          "source_api": "google_places",
+          "source_id": "ChIJ690TIdL5G2ARphJzEwS3KGk",
+          "title": "おざらとほうとうの店ちよだ",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒400-0031 山梨県甲府市丸の内２丁目４−８", "primary_type": "和食店" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhQByR6z1dB0RoLbdxegy_cfMWWj-V1-K0yC374ZH_Nchyd-CPnpgAtwTltohgox4wyfwLanLiYBUhJXagnHT8GqDk23r8GdBXeBRiUMgIsY5qcU5QSKYMiZQ-8HQ88JTiudwpd=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "Yasuhide JINGUJI", "uri": "https://maps.google.com/maps/contrib/114027376521126067785" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=7577507601184920230&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-22T20:44:10+00:00" },
+          "researcher_note": "山梨の郷土料理ほうとうを提供する店。かぼちゃを具材に用いるが、冬至の習わしとしての提供はPlacesのデータからは未確認。"
+        },
+        {
+          "cand_id": "res-04",
+          "source_api": "google_places",
+          "source_id": "ChIJlaghDSxWGWARHzcEfNeTvXM",
+          "title": "頑固おやじの手打ちほうとう",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒409-1316 山梨県甲州市勝沼町勝沼７６１", "primary_type": "和食店" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wihe6rzKfL7RE5z5t1EHGoJKem8rJYTL2DePqjzWrGMGJjXciaWfiCokN5ZVOR1X3Fl4Bxcn2nHnCT3CSbwQgVY30fW3_R2u1fOFZlbIKzIm5n0wrN4mGHHL2Z2XaZh6G3EV_4G=s4800-w1080",
+            "source": "google-places",
+            "attributions": [ { "name": "あきひさし", "uri": "https://maps.google.com/maps/contrib/105503357892219268642" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=8339984638667929375&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-22T20:44:10+00:00" },
+          "researcher_note": "山梨の郷土料理ほうとうを手打ちで提供する店。かぼちゃを具材に用いるが、冬至の習わしとしての提供はPlacesのデータからは未確認。"
+        },
+        {
+          "cand_id": "res-05",
+          "source_api": "google_places",
+          "source_id": "ChIJ_dhKc8MIAWARimbbfyHhqBQ",
+          "title": "柚子屋旅館",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒605-0074 京都府京都市東山区祇園町南側５４５", "primary_type": "旅館" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh0S0ra2WBrLOp3Vk-bF_IWretUduWiUQEDxsSdM7QwHH5wO3qfG0GbT4PEWpi1YkoZG8fxFLiYu5kkW7-b7e0nMr4RHe37NE95XKGY41I-HQDBwoUZPI9t3O6rL2T_eu3Y5-CHcQ=s4800-w1000",
+            "source": "google-places",
+            "attributions": [ { "name": "柚子屋旅館", "uri": "https://maps.google.com/maps/contrib/105981693575077511798" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=1488687210841204362&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-22T20:44:10+00:00" },
+          "researcher_note": "祇園の屋号に柚子を冠する旅館。冬至の柚子湯の習わしとの関連は店名からの推測であり、実際に柚子湯を提供しているかはPlacesのデータからは未確認。"
+        },
+        {
+          "cand_id": "res-06",
+          "source_api": "google_places",
+          "source_id": "ChIJ0yBg5CtzUjURLUCdZjSFrJM",
+          "title": "北川村温泉 ゆずの宿",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒781-6451 高知県安芸郡北川村小島１２１", "primary_type": "旅館" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj7vLaoQAiu52tZZisRDmhi4aXHSINfROD2McE4p5nCIn9k9LrT1sq67Xl-Ck1GanP7ls5Gsz3Zxh_RWXWozMXNN7IZ1EqJqsEYskEY-_vIfAEZtzo-AePG7bq4u-03KH3nC-YH=s4800-w270",
+            "source": "google-places",
+            "attributions": [ { "name": "北川村温泉 ゆずの宿", "uri": "https://maps.google.com/maps/contrib/101840474088102687247" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=10641026479676014637&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-22T20:44:10+00:00" },
+          "researcher_note": "柚子の産地として知られる高知県北川村の温泉宿。屋号・立地から柚子湯との関連が推測されるが、実際の提供はPlacesのデータからは未確認。"
+        },
+        {
+          "cand_id": "res-07",
+          "source_api": "google_places",
+          "source_id": "ChIJkyBIzmy3ODUR9sd8gGhafwE",
+          "title": "ふるさと料理 杉の子",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒880-0001 宮崎県宮崎市橘通西２丁目１−４", "primary_type": "和食店" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgxO2gdCySmbaWQy4NDL73yGpjkU96lUgRy7Ni6tkDC-qniuqFWptxGCZhTrkcaQf-n1fK264BVThsJ17UDntRgWNSH2ROQhtNP-CQeciMwljGjDwi6MsRdn3fQEqjMKayMPiPc1w=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "ふるさと料理杉の子", "uri": "https://maps.google.com/maps/contrib/111124102826066717986" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=107904320958941174&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-22T20:44:10+00:00" },
+          "researcher_note": "かぼちゃ・小豆を用いる郷土料理の検索でヒットした食堂。冬至の習わしとしての提供はPlacesのデータからは未確認。"
+        }
+      ]
+    }
+  ],
+  "ng": []
+}
