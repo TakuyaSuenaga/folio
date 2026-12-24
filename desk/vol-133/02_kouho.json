@@ -1,0 +1,359 @@
+{
+  "vol": 133,
+  "genres": [
+    {
+      "genre": "architecture",
+      "candidates": [
+        {
+          "cand_id": "arc-01",
+          "source_api": "google_places",
+          "source_id": "ChIJTcrfqomNGGARjommnHbuRtg",
+          "title": "MUFGスタジアム（国立競技場）",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒160-0013 東京都新宿区霞ヶ丘町１０−１",
+            "primary_type": "スタジアム",
+            "note": "「国立競技場 東京」で検索。新国立競技場整備事業ではザハ・ハディド案の白紙撤回を経て現行案に至った経緯が知られるが、金額等の典拠はPlacesレスポンスに無く未確認(書籍候補arc-08/arc-09を参照)。"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi1Oy9qaLxk3fxk3bIvr1nxtGD8rijfC-ejyE1qjrcSQG6OAiv4IToJUwv0ghW-XDakvmV1n7qo2B0vxlsq9rwgLaJoSX5xSbGkTODExioMUCyMrKJuh02mHnC9edT_xpC6e-75Tg=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "tossy take", "uri": "https://maps.google.com/maps/contrib/106004182826644927383" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=15584405753763891598&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-24T20:41:02+00:00" },
+          "researcher_note": "新国立競技場整備事業の実地点。入札・積算の運用実態は書籍候補(arc-08/arc-09)の方が一次性が高い。"
+        },
+        {
+          "cand_id": "arc-02",
+          "source_api": "google_places",
+          "source_id": "ChIJW4-7z_iJGGAR3DNQUg6tv9Y",
+          "title": "豊洲市場",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒135-0061 東京都江東区豊洲６丁目６−１",
+            "primary_type": "マーケット",
+            "note": "「豊洲市場」で検索。市場移転事業の事業費が当初計画から増額した経緯が報じられているが、金額の典拠はPlacesレスポンスに無く未確認。"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhiJ08C_S1axQzLadoD9qvW-zFy3SIMqiZDueIaAIOnVqFZT7RakvKrcoYqFah96CHFnI_BGCdMikNwnoC7-7uvcDmXf-VWjtZaxqVqCL-f9o-OJPBYfxMgFx6wzr4GnpESPfM=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "虎吃貨（吃貨虎）", "uri": "https://maps.google.com/maps/contrib/102304336937050687938" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=15474277121690448860&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-24T20:41:02+00:00" },
+          "researcher_note": "築地からの市場移転事業の実地点。事業費増額の経緯の一次資料は別途要確認。"
+        },
+        {
+          "cand_id": "arc-03",
+          "source_api": "google_places",
+          "source_id": "ChIJlzCh5CTcHWARQDUeF0I0jNY",
+          "title": "八ッ場ダム",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒377-1301 群馬県吾妻郡長野原町川原畑",
+            "primary_type": "",
+            "note": "「八ッ場ダム」で検索。治水・利水事業として事業費が当初計画から増額した経緯が知られるが、金額の典拠はPlacesレスポンスに無く未確認。"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgjZ2t8B-DBmQtdXVRnwQGL-gDPBcEFbLWxpElTOI8NkJNEWI1-OCf787Dg8ix2X6lqHioTlOHkyMOief-GQT0uxHwnWPfHpb5wpxPmoO_yXoKueRF0jjC_0BY-km6rgT21ULcd=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "Amin Justo", "uri": "https://maps.google.com/maps/contrib/103714177528084877061" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=15459789079316411712&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-24T20:41:02+00:00" },
+          "researcher_note": "長期化・増額で知られる治水ダム事業の実地点。事業費の数値自体はPlacesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "arc-04",
+          "source_api": "google_places",
+          "source_id": "ChIJmwW7XPLhUzURmFn5lKeM98Q",
+          "title": "瀬戸大橋",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒762-0025 香川県坂出市川津町",
+            "primary_type": "橋",
+            "note": "「瀬戸大橋」で検索。本州四国連絡橋事業として大規模な公共工事費を要した経緯が知られるが、積算・入札の詳細はPlacesレスポンスに無く未確認。"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjcB-evyFd-e6zfwO_rbscYSk7ifFuqJ9mwv8Xtixlc1WDek4XSqs6ZwRhmNzxWEJ_gjX11OcmI4flYRy-VF1GH_iRzuAcVKSSGldOulCWMGukFhrcC1X1tuJ1LjtEH_kTatJbE5Q=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "糸工の月豕", "uri": "https://maps.google.com/maps/contrib/104190005330224408394" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=14192967402068203928&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-24T20:41:02+00:00" },
+          "researcher_note": "本州四国連絡橋事業の実地点。積算・入札の一次資料は別途要確認。"
+        },
+        {
+          "cand_id": "arc-05",
+          "source_api": "google_places",
+          "source_id": "ChIJGXr0IClWmV8RmHEheuYtA6o",
+          "title": "青函トンネル 竜飛斜坑線 記念館駅",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒030-1711 青森県東津軽郡外ヶ浜町三厩龍浜９９−９９",
+            "primary_type": "観光名所",
+            "note": "「青函トンネル記念館」で検索。本坑開通までの長期巨額工事として知られる青函トンネルの関連見学施設。本坑自体の入札・積算記録はPlacesレスポンスに無く未確認。"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjWjzVARU4VzrbQjlV0pstIFx1UmCW037UsvQnJASza1c6eBb8hy-VASLHO4_YJ0K8WZ33u6E9RorILfGMmOUVT67wPXAfIvdx-67DuzrLVTYzYlw8-naoJHZLEOc0IbdWkEADK=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "吉〜しゅん爺", "uri": "https://maps.google.com/maps/contrib/113416880584103893495" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=12250685879292621208&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-24T20:41:02+00:00" },
+          "researcher_note": "発注対象はトンネル本坑だが、Placesで実在確認できるのは本坑に付随する見学施設(記念館駅)。本坑自体の一次資料は別途要確認。"
+        },
+        {
+          "cand_id": "arc-06",
+          "source_api": "google_places",
+          "source_id": "ChIJoTcat9SMGGAR6GGG8zdcZvE",
+          "title": "東京都庁",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒163-8001 東京都新宿区西新宿２丁目８−１",
+            "primary_type": "政府機関",
+            "note": "「東京都庁第一本庁舎」で検索。庁舎建設費が計画から増額した経緯が知られるが、金額の典拠はPlacesレスポンスに無く未確認。"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjbHUdEA7fTsoTXEXHBcjx5Rp5vMavT4_9qTyDUs-bnbK5Dq2l6ZwZ3nwsndACrEEQ0XJyIGR5hI53cDDN1zkB4QpgqltI7I-71MIfLAYx-Uuov805V4-gi8KB7A2dK4pnD4hEKTfKoRawC=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "신순옥", "uri": "https://maps.google.com/maps/contrib/101860365800520890539" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=17394692006143746536&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-24T20:41:21+00:00" },
+          "researcher_note": "丹下健三設計の庁舎建設費増額の事例として知られるが、金額の一次資料は別途要確認。"
+        },
+        {
+          "cand_id": "arc-07",
+          "source_api": "google_places",
+          "source_id": "ChIJse-wx8t2A2ARd6Z1knjp07k",
+          "title": "名古屋城",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒460-0031 愛知県名古屋市中区本丸１−１",
+            "primary_type": "城",
+            "note": "「名古屋城」で検索。天守閣木造復元事業の入札・積算を巡る経緯が知られるが、金額の典拠はPlacesレスポンスに無く未確認。"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh6q79_8TOQcXJiw5vY52NdBwVjdBFTVDPMYxb4JwsKknEshh2tdKjdF_uN05wpSXSa7I40JQJQYc1UaO3QCBrm5ff9KnztQ1NDeoy2lD7iyWFo7Qnxn1FyqMdNBn8YHnwq_wEmgJZiYp1C=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "Rem Ka", "uri": "https://maps.google.com/maps/contrib/108177393926282249888" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=13390302821165147767&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-24T20:41:21+00:00" },
+          "researcher_note": "木造天守復元事業(入札不調・計画見直しが報じられてきた)の実地点。事業費の数値自体はPlacesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "arc-08",
+          "source_api": "ndl+openbd",
+          "source_id": "9784791772650",
+          "title": "アンビルトの終わり : ザハ・ハディドと新国立競技場",
+          "creator": "飯島,洋一,1959-",
+          "year": 2020,
+          "publisher": "青土社",
+          "meta": { "pubdate": "202005" },
+          "links": [
+            { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I030369614", "kind": "catalog" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-24T20:41:57+00:00" },
+          "researcher_note": "「新国立競技場」で検索。ザハ・ハディド案の白紙撤回という、積算額が制度運用を動かした経緯を扱う書籍。openBDで書誌照合済み。coverは空文字のためimageなし。"
+        },
+        {
+          "cand_id": "arc-09",
+          "source_api": "ndl+openbd",
+          "source_id": "9784002708959",
+          "title": "異議あり!新国立競技場 : 2020年オリンピックを市民の手に",
+          "creator": "森,まゆみ,1954- 編,山本,想太郎,1966- ほか",
+          "year": 2014,
+          "publisher": "岩波書店",
+          "meta": { "series": "岩波ブックレット No.895", "pubdate": "201404" },
+          "links": [
+            { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I025354259", "kind": "catalog" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-24T20:41:57+00:00" },
+          "researcher_note": "「新国立競技場」で検索。白紙撤回前段階で計画に異議を唱えた岩波ブックレット。openBDで書誌照合済み。coverは空文字のためimageなし。"
+        }
+      ]
+    },
+    {
+      "genre": "book",
+      "candidates": [
+        {
+          "cand_id": "bok-01",
+          "source_api": "ndl+openbd",
+          "source_id": "9784620550091",
+          "title": "日本型「談合」の研究 : 和をもって貴しとなす、入札不正の裏側",
+          "creator": "梶原,一義,1953-",
+          "year": 2022,
+          "publisher": "毎日新聞出版",
+          "meta": { "pubdate": "202209" },
+          "links": [
+            { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I032363033", "kind": "catalog" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-24T20:50:41+00:00" },
+          "researcher_note": "「入札不正」で検索しヒット。入札談合の構造そのものを論じた実在書籍。openBDで書誌照合済み。coverは空文字のためimageなし。"
+        },
+        {
+          "cand_id": "bok-02",
+          "source_api": "ndl+openbd",
+          "source_id": "9784296206667",
+          "title": "入札不正の防ぎ方 : 受発注者が知っておくべきコンプライアンスのリアル",
+          "creator": "楠,茂樹 著, 日経コンストラクション 編",
+          "year": 2024,
+          "publisher": "日経BP",
+          "meta": { "ndl_issued": "2024.11" },
+          "links": [
+            { "label": "NDLサーチで見る", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I033793678", "kind": "catalog" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-24T20:50:41+00:00" },
+          "researcher_note": "「入札不正」で検索しヒット。発注者・受注者双方の入札コンプライアンス実務を扱う実在書籍。openBDで書誌照合済み。coverは空文字のためimageなし。NDLの断続的なタイムアウト/429により、同主題の追加候補の収集はこの2点に留まった。"
+        }
+      ]
+    },
+    {
+      "genre": "music",
+      "candidates": [
+        {
+          "cand_id": "mus-01",
+          "source_api": "itunes",
+          "source_id": 1055803853,
+          "title": "Tusk (Remastered)",
+          "creator": "フリートウッド・マック",
+          "year": 1979,
+          "publisher": "Warner Records Inc.",
+          "meta": { "primaryGenreName": "ロック", "copyright": "℗ 2015 Warner Records Inc.(本リリースはリマスター配信。原盤年はreleaseDateに拠る)" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0c/80/b2/0c80b2a3-9409-d7ea-9044-c0c0c6eb00e3/mzm.ezalkqov.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [
+            { "label": "iTunesで見る", "url": "https://music.apple.com/jp/album/tusk-remastered/1055803853?uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-24T20:40:44+00:00" },
+          "researcher_note": "制作費が当時の水準として突出して高額だったとされるアルバム。金額の典拠はiTunesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "mus-02",
+          "source_api": "itunes",
+          "source_id": 720113626,
+          "title": "Smile Sessions",
+          "creator": "ザ・ビーチ・ボーイズ",
+          "year": 1967,
+          "publisher": "Capitol Records, LLC",
+          "meta": { "primaryGenreName": "ロック", "copyright": "℗ 2011 Capitol Records, LLC" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/17/c3/26/17c326ce-9bfa-76c2-6957-a8a221224be1/05099931901857.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [
+            { "label": "iTunesで見る", "url": "https://music.apple.com/jp/album/smile-sessions/720113626?uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-24T20:40:44+00:00" },
+          "researcher_note": "制作が長期化し当初のアルバムとしては一度お蔵入りしたセッションを後年編纂した盤。制作費超過の経緯はiTunesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "mus-03",
+          "source_api": "itunes",
+          "source_id": 1440903625,
+          "title": "Hysteria",
+          "creator": "デフ・レパード",
+          "year": 1987,
+          "publisher": "Mercury Records Limited",
+          "meta": { "primaryGenreName": "ハードロック", "copyright": "A Virgin EMI Records Release; ℗ 1987 Mercury Records Limited" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0f/76/fa/0f76fa8d-8341-c0af-84d8-543b9193c728/17UM1IM41552.rgb.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [
+            { "label": "iTunesで見る", "url": "https://music.apple.com/jp/album/hysteria/1440903625?uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-24T20:40:44+00:00" },
+          "researcher_note": "制作が3年以上に及び費用が膨らんだとされるアルバム。金額・期間の典拠はiTunesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "mus-04",
+          "source_api": "itunes",
+          "source_id": 215738269,
+          "title": "Invincible",
+          "creator": "マイケル・ジャクソン",
+          "year": 2001,
+          "publisher": "MJJ Productions Inc.",
+          "meta": { "primaryGenreName": "ポップ", "copyright": "℗ 2001 MJJ Productions Inc." },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/dc/02/ef/dc02eff2-027c-a468-7d7b-aa9404e74f1a/mzi.mgytcnob.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [
+            { "label": "iTunesで見る", "url": "https://music.apple.com/jp/album/invincible/215738269?uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-24T20:40:44+00:00" },
+          "researcher_note": "制作費が公表額で突出して高額だったとされるアルバム。金額の典拠はiTunesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "mus-05",
+          "source_api": "itunes",
+          "source_id": 1715946508,
+          "title": "Gaucho",
+          "creator": "スティーリー・ダン",
+          "year": 1980,
+          "publisher": "UMG Recordings, Inc.",
+          "meta": { "primaryGenreName": "ロック", "copyright": "A Geffen Records release; ℗ 1980 UMG Recordings, Inc." },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/49/2e/26/492e2633-9199-0b8e-6642-e2d4a5f08a93/23UM1IM00406.rgb.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [
+            { "label": "iTunesで見る", "url": "https://music.apple.com/jp/album/gaucho/1715946508?uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-24T20:40:44+00:00" },
+          "researcher_note": "長期のスタジオ使用により制作費が膨らんだとされるアルバム。金額の典拠はiTunesレスポンスに無く未確認。"
+        },
+        {
+          "cand_id": "mus-06",
+          "source_api": "itunes",
+          "source_id": 1442222632,
+          "title": "Third Stage",
+          "creator": "ボストン",
+          "year": 1986,
+          "publisher": "UMG Recordings, Inc.",
+          "meta": { "primaryGenreName": "ロック", "copyright": "℗ 1986 UMG Recordings, Inc." },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/25/51/9f/25519f0c-3b1f-62f6-6417-0e837c277a3f/05011781601725.rgb.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [
+            { "label": "iTunesで見る", "url": "https://music.apple.com/jp/album/third-stage/1442222632?uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-24T20:40:44+00:00" },
+          "researcher_note": "前作から8年を要した長期制作で知られるアルバム。制作費の典拠はiTunesレスポンスに無く未確認。"
+        }
+      ]
+    }
+  ],
+  "ng": []
+}
