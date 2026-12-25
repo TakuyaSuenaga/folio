@@ -1,0 +1,342 @@
+{
+  "vol": 134,
+  "genres": [
+    {
+      "genre": "architecture",
+      "candidates": [
+        {
+          "cand_id": "arch-01",
+          "source_api": "google_places",
+          "source_id": "ChIJHWvJsHJyPzURWzd9ZSYda9g",
+          "title": "大畑駅",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "熊本県人吉市大野町", "primary_type": "駅" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgPfAiRVRvmYV6oFKsvwKygyqQ1r_LjUeC9uPKDb0MI9FxudBlUY7KeR0usFFl7OxjH88jKgFaXFylouWiH0r2k-wFVwggtdtJNeMGuKRPgwKDYoa_seXOxMk52tC_G5cxEKxynqw=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "Sei T", "uri": "https://maps.google.com/maps/contrib/114351018864418841138" } ]
+          },
+          "links": [ { "label": "Google Mapsで見る", "url": "https://maps.google.com/?cid=15594590185449142107&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-25T20:26:29+00:00" },
+          "researcher_note": "日本三大スイッチバックの一つとされる肥薩線の駅。進行方向反転で急勾配を越える構造に直接合致。"
+        },
+        {
+          "cand_id": "arch-02",
+          "source_api": "google_places",
+          "source_id": "ChIJSZx8vPCdHWARed4q74z0TTE",
+          "title": "姨捨駅のスイッチバック",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "長野県千曲市八幡大池7562-1", "primary_type": "観光名所" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi2nHSTqoeYX5HrgRCk5AOQH4vIgzyzGVQhTyAI0D2s3dOAR9cKFOeM9CRVjrxVGLlWqPygntRyTKPFAQlwFwEK82Q1f6OVTA9oRSbf9zV-RBDeqE3H7S-TldW2vHIeWEMt2s8UGD8k5tP5=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "川添進悟", "uri": "https://maps.google.com/maps/contrib/107070403151840551732" } ]
+          },
+          "links": [ { "label": "Google Mapsで見る", "url": "https://maps.google.com/?cid=3552764567210352249&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-25T20:26:29+00:00" },
+          "researcher_note": "篠ノ井線のスイッチバック構造。place名自体が「スイッチバック」を冠し発注に直接合致。"
+        },
+        {
+          "cand_id": "arch-03",
+          "source_api": "google_places",
+          "source_id": "ChIJG6734--pH2ARMGBGRNUkyH8",
+          "title": "第一いろは坂(下り)",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "栃木県日光市中宮祠", "primary_type": "景勝地" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whgu124pzbF0Gb7hubdK1eNCv3IcjeaQ2Tzpp5LmJsaZkc2NLKVyB8c6IBtvn7NMFtx1mdmekf7COzCcIrSRAZeUlEl2uaYZVjJDFAP9WfIBlGvm01NtuJ3KYz2HfEQUQlQU_jrcY-oJJfN=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "山中式夫", "uri": "https://maps.google.com/maps/contrib/105417832110888360542" } ]
+          },
+          "links": [ { "label": "Google Mapsで見る", "url": "https://maps.google.com/?cid=9207649936551075888&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-25T20:26:29+00:00" },
+          "researcher_note": "九十九折りの急坂道路。下り専用線で、上りの第二いろは坂と対になる。"
+        },
+        {
+          "cand_id": "arch-04",
+          "source_api": "google_places",
+          "source_id": "ChIJpRTs48SpH2ARRknw2u3uubE",
+          "title": "第二いろは坂(上り)",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "栃木県日光市細尾町", "primary_type": "景勝地" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgrm0Z0c3QIddqdLTuQjG36I2-E78x8pOwLDlFLW-25u8pC-GhjMqXfd7YVI3EPYa4fFh20Vp0GecYAKvTzuJyt80CZPncXRCF6uFTAfbNjbN9nC0NEdGdE_184OJjsUpITsQ_PYw=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "Jasmine Jiang", "uri": "https://maps.google.com/maps/contrib/109971061475532323270" } ]
+          },
+          "links": [ { "label": "Google Mapsで見る", "url": "https://maps.google.com/?cid=12806529720752556358&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-25T20:26:29+00:00" },
+          "researcher_note": "九十九折りの急坂道路。上り専用線で、下りの第一いろは坂と対になる。"
+        },
+        {
+          "cand_id": "arch-05",
+          "source_api": "google_places",
+          "source_id": "ChIJr_mM9ADlGWARHhdO1Atk6Zc",
+          "title": "河津七滝ループ橋",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "静岡県賀茂郡河津町梨本", "primary_type": "橋" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiGJtoTswMz28JIweRDmuNni2bSRSpaUHl4NsEy0gURLWZccTm6Gw_3Ld9HQz1jAmcWA2edJucMjwoSe-ceKXq28D7fH09icISzeaSOgAn8X-utC59jVP2VOKkDEzT_HUTRd-k=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "ゆずたそ", "uri": "https://maps.google.com/maps/contrib/101329440211616360058" } ]
+          },
+          "links": [ { "label": "Google Mapsで見る", "url": "https://maps.google.com/?cid=10946390371270006558&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-25T20:26:29+00:00" },
+          "researcher_note": "二重螺旋の高架橋で高低差を越える。進行方向の反転ではなく旋回による構造で、発注のスイッチバックとはやや異なる方式。"
+        },
+        {
+          "cand_id": "arch-06",
+          "source_api": "google_places",
+          "source_id": "ChIJux3WMKxtPzURtc_KMyKuYag",
+          "title": "人吉ループ橋",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "熊本県人吉市大畑町", "primary_type": "橋" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgvl4SvbDptrABSVrs7ptFCWeQcAHqAQIxPoZ1IpvbdaiCZBR96QlaDrV9CKhL0oQcFm1rg_vYEixCXwd_mvTWgYgt4ceypqqvGm-oqIR9upvujSnRyeULv1F403RNV2KVHzYvMUw=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "Kazuya Nakamura", "uri": "https://maps.google.com/maps/contrib/103801622338243190927" } ]
+          },
+          "links": [ { "label": "Google Mapsで見る", "url": "https://maps.google.com/?cid=12133170333033877429&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-25T20:26:29+00:00" },
+          "researcher_note": "大畑駅と同じ人吉市内のループ橋道路。arch-01と地域が重なる点に留意。"
+        },
+        {
+          "cand_id": "arch-07",
+          "source_api": "google_places",
+          "source_id": "ChIJMQ5oJOUlVzURXLxUjbddPmI",
+          "title": "奥出雲おろちループ",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "島根県仁多郡奥出雲町八川", "primary_type": "橋" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhU-7WdZInvL25YiO748eK86_l2vp2_9_S7dbe5q4vhVp-q3RQv-dgIvVAUah0KXRWJ6-mpgEESjJodeWbGgl6hzRb9Q-9_smrPgqTLVT_hi3oi3FKN8blevinqjndwXUQcrMhU=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "望月文昭", "uri": "https://maps.google.com/maps/contrib/102844537633823658224" } ]
+          },
+          "links": [ { "label": "Google Mapsで見る", "url": "https://maps.google.com/?cid=7079198707204537436&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-25T20:26:29+00:00" },
+          "researcher_note": "二重ループの道路橋で標高差を越える。河津・人吉と同方式(旋回)の候補。"
+        },
+        {
+          "cand_id": "arch-08",
+          "source_api": "google_places",
+          "source_id": "ChIJnUPYc-ahDF8Reht_55NYVrU",
+          "title": "砂川ループ橋",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "北海道砂川市焼山 焼山鶉線", "primary_type": "橋" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjL6Ue8OVhDwqEEWEHWD9UZF-Q5zy-WXeSLq1BbFuNpyD_Hrw7dbI__LkPpgFiichQbwS2rHF2RyQi-fXAaOyQGyufDyGlWBWcD4J6QMqVQzUvbflHfj6MFbqw7BVczOZt4B6tLJYheF7GI=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "あきせん", "uri": "https://maps.google.com/maps/contrib/107003566312434761914" } ]
+          },
+          "links": [ { "label": "Google Mapsで見る", "url": "https://maps.google.com/?cid=13066728761129376634&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-25T20:26:29+00:00" },
+          "researcher_note": "北海道のループ橋。他候補と異なる地域のため地理的な選択肢を広げる一点。"
+        }
+      ]
+    },
+    {
+      "genre": "restaurant",
+      "candidates": [
+        {
+          "cand_id": "res-01",
+          "source_api": "google_places",
+          "source_id": "ChIJIVItstZ1GWARX-dslK3pQp0",
+          "title": "足柄の森レストラン EXPASA足柄SA (下り)",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "静岡県駿東郡小山町桑木字南の原599 エクスパーサ足柄SA下り", "primary_type": "洋食レストラン" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiRsuX7OnrPAC9Ht2IIoAJVbyz264kWtfw0r9TVAYre6vj_XEEQzr86HX98HLpsXcQR8uz9ACmYNXy7-k3BqC-n7Ey--0MoJsbKCaxby7_LS1Z5Bypsy71FfFDMMCENe4uJ-RMcfg=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "taku suzuki", "uri": "https://maps.google.com/maps/contrib/100647103109831629659" } ]
+          },
+          "links": [ { "label": "Google Mapsで見る", "url": "https://maps.google.com/?cid=11331876544146368351&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-25T20:26:29+00:00" },
+          "researcher_note": "東名高速足柄SA下り線内の洋食レストラン。往路復路の立ち寄り先として機能する高速道路SA内店舗。"
+        },
+        {
+          "cand_id": "res-02",
+          "source_api": "google_places",
+          "source_id": "ChIJ13XKiN11GWAR75nkdDtj-9g",
+          "title": "足柄麺処 EXPASA足柄上り店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "静岡県御殿場市深沢字前野原1801-1 内 東名高速足柄SA(上り)フードコート", "primary_type": "和食店" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgPbd_4ZAZHkbLyQIOL88AHeNDQkbpMg0MyT0gmco3E7PCd9JoSx83V_aK4rbdCPpW6k8PmWt2A2oDyeY5jzhpncHjAezxD8z-lrBLVANI_EeHiwhz7CdXOfeQVDQ8bChTaYb0Fvw=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "Yatsuho Tomikawa", "uri": "https://maps.google.com/maps/contrib/116956157908607516868" } ]
+          },
+          "links": [ { "label": "Google Mapsで見る", "url": "https://maps.google.com/?cid=15635199638362167791&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-25T20:26:29+00:00" },
+          "researcher_note": "足柄SA上り線フードコートの和食店。res-01と上り下りで対になるSA内店舗。"
+        },
+        {
+          "cand_id": "res-03",
+          "source_api": "google_places",
+          "source_id": "ChIJQTHgmgFVGGAR2uNLi0nAepU",
+          "title": "うまいもの横丁 海老名SA (下り)",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "神奈川県海老名市大谷南5丁目2-1", "primary_type": "フードコート" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiimZVZ-O_F-6MOXCSS-Th7G4ZGs7bpJdkKFGuA0WTUH5CMVWFZyYTZb251wjVW6_OhMhDw5kewcf8KP8LUSNgKpJstCavQ8xjAv7V-aP37AHFmmqK9H8HBKi_ytm95-EatfPUL78AoMjXE=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "Jake", "uri": "https://maps.google.com/maps/contrib/112404614539742046055" } ]
+          },
+          "links": [ { "label": "Google Mapsで見る", "url": "https://maps.google.com/?cid=10771132880912114650&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-25T20:26:29+00:00" },
+          "researcher_note": "東名高速海老名SA下り線のフードコート。首都圏からの帰省ルート上の立ち寄り先。"
+        },
+        {
+          "cand_id": "res-04",
+          "source_api": "google_places",
+          "source_id": "ChIJm1edhZJiAWARvkdtc6HeUc0",
+          "title": "モテナス黒丸PA (上り)",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "滋賀県東近江市蛇溝町1251", "primary_type": "店舗" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgWVw6zlKm12lqYPiOqn-qdbXNarMNjKQ_XeiapmQfMxYDOwSXb-7ESFb4ZVTGCezJ3-JtU_1Q5p-wa7qNbKxmYg7lc-ma7P8O7cqGoAZOncHYx6KzUmHFp8Y8IB3QFAfNZkQKOHHTtJl-R=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "まった親父", "uri": "https://maps.google.com/maps/contrib/110612302489728521969" } ]
+          },
+          "links": [ { "label": "Google Mapsで見る", "url": "https://maps.google.com/?cid=14794851035896432574&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-25T20:26:29+00:00" },
+          "researcher_note": "名神高速黒丸PA上り線の名物店舗。primary_typeは「店舗」でレストランではない点に留意。"
+        },
+        {
+          "cand_id": "res-05",
+          "source_api": "google_places",
+          "source_id": "ChIJK-mRl4EUHmARjkdnS1zIMsQ",
+          "title": "谷川岳PA(上り)スナックコーナー",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "群馬県利根郡みなかみ町阿能川1043 関越自動車道 谷川岳パーキングエリア上り線内", "primary_type": "フードコート" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjOR7rbqw1m0zBruRhaBDXH2NWIfk4w0VsaPOETtu8yBhl-HbGsYzMoR8lZnzulIkiFbRkeOcyfBCCRUaB_-IoZNjphcVTpmlXeHLGuFhjEOjpm12Q44mtpzJ5q-3-MMhpAXnbBBi7cjIaT=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "Enimuzak Ikonijuf (エニムザク)", "uri": "https://maps.google.com/maps/contrib/102890577353702060982" } ]
+          },
+          "links": [ { "label": "Google Mapsで見る", "url": "https://maps.google.com/?cid=14137582478997014414&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-25T20:26:29+00:00" },
+          "researcher_note": "関越自動車道谷川岳PA上り線のフードコート。関東から新潟方面への帰省ルート上の立ち寄り先。"
+        },
+        {
+          "cand_id": "res-06",
+          "source_api": "google_places",
+          "source_id": "ChIJee1BhANVGGARv11lWYXQVgw",
+          "title": "PAOPAO EXPASA海老名上り店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "神奈川県海老名市大谷南5丁目1-1", "primary_type": "点心店" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjEJvqvzTvnutVDpp4O5mU7dBGoo8Dd1vibPLkQt7oTFob9cA9DbAc25181WsA-CFcHKRL4QfwDrAznJmPVxxVTXNHDk5wuWYBJWn-xI7qoGIpUwlK6gJxb_u9-iLk71jEe7Z3I9Rl-VGgi=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "PAOPAO EXPASA海老名上り店", "uri": "https://maps.google.com/maps/contrib/115893414610885041871" } ]
+          },
+          "links": [ { "label": "Google Mapsで見る", "url": "https://maps.google.com/?cid=889127247601294783&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-25T20:26:29+00:00" },
+          "researcher_note": "海老名SA上り線の点心専門店。res-03・res-06とも海老名SA内で地域が重なる点に留意。"
+        }
+      ]
+    },
+    {
+      "genre": "music",
+      "candidates": [
+        {
+          "cand_id": "mus-01",
+          "source_api": "itunes",
+          "source_id": "1016523593",
+          "title": "Bach: The Goldberg Variations, BWV 988 (1981 Recording, Remastered)",
+          "creator": "グレン・グールド",
+          "year": 1982,
+          "publisher": "Sony Music Entertainment",
+          "meta": { "collectionType": "Album", "trackCount": 33, "primaryGenreName": "クラシック", "note": "lookup APIで確認: track1が「Aria」、track32(最終)が「Aria da capo」" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/bach-the-goldberg-variations-bwv-988-1981-recording/1016523593?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-25T20:27:08+00:00" },
+          "researcher_note": "開巻のアリアが最終トラックで「Aria da capo」と題し不変のまま回帰する。ダ・カーポ構造が曲名自体に明記されており発注に直接合致。"
+        },
+        {
+          "cand_id": "mus-02",
+          "source_api": "itunes",
+          "source_id": "1573250333",
+          "title": "Sgt. Pepper's Lonely Hearts Club Band (2017 Mix)",
+          "creator": "ビートルズ",
+          "year": 1967,
+          "publisher": "",
+          "meta": { "collectionType": "Album", "trackCount": 13, "primaryGenreName": "ロック", "reprise_track": "サージェント・ペパーズ・ロンリー・ハーツ・クラブ・バンド(リプライズ) [Remastered 2017](trackNumber 12)" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/%E3%82%B5%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88-%E3%83%9A%E3%83%91%E3%83%BC%E3%82%BA-%E3%83%AD%E3%83%B3%E3%83%AA%E3%83%BC-%E3%83%8F%E3%83%BC%E3%83%84-%E3%82%AF%E3%83%A9%E3%83%96-%E3%83%90%E3%83%B3%E3%83%89-%E3%83%AA%E3%83%97%E3%83%A9%E3%82%A4%E3%82%BA-remastered-2017/1573250333?i=1573252088&uo=4", "kind": "stream" } ],
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/64/85/d2/6485d219-91ac-5481-2668-7eab1320436d/21UMGIM57007.rgb.jpg/600x600bb.jpg", "source": "itunes" },
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-25T20:27:18+00:00" },
+          "researcher_note": "冒頭主題がトラック名に「リプライズ」と明記された形で終盤に回帰する。トラック名自体がAPIレスポンスで確認できる発注直合致の例。"
+        },
+        {
+          "cand_id": "mus-03",
+          "source_api": "itunes",
+          "source_id": "280305216",
+          "title": "Beethoven: Symphony No. 5",
+          "creator": "フィルハーモニア管弦楽団 & オットー・クレンペラー",
+          "year": 2008,
+          "publisher": "Past Classics",
+          "meta": { "collectionType": "Album", "trackCount": 4, "primaryGenreName": "クラシック" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/beethoven-symphony-no-5/280305216?uo=4", "kind": "stream" } ],
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/d4/39/ad/mzi.fhvucphj.jpg/600x600bb.jpg", "source": "itunes" },
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-25T20:27:08+00:00" },
+          "researcher_note": "第一楽章ソナタ形式の再現部(提示した主題が不変のまま回帰)に合致するが、トラック単位でAPIから再現部の位置までは確認できない。構造は一般的なソナタ形式の性質に基づく。"
+        },
+        {
+          "cand_id": "mus-04",
+          "source_api": "itunes",
+          "source_id": "319775418",
+          "title": "エリーゼのために(「ザ・クラシック 70」収録)",
+          "creator": "イエルク・デームス",
+          "year": 1995,
+          "publisher": "",
+          "meta": { "collectionName": "ザ・クラシック 70", "trackCount": 70, "primaryGenreName": "クラシック", "note": "単曲配信ではなくコンピレーションアルバム収録曲" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/%E3%82%A8%E3%83%AA%E3%83%BC%E3%82%BC%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AB/319775418?i=319775818&uo=4", "kind": "stream" } ],
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/55/0b/43/mzi.gkknxlvh.jpg/600x600bb.jpg", "source": "itunes" },
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-25T20:27:18+00:00" },
+          "researcher_note": "ロンド形式(A-B-A)で冒頭主題が不変のまま回帰する曲。collectionがコンピレーション盤である点は編集者判断が要る。"
+        },
+        {
+          "cand_id": "mus-05",
+          "source_api": "itunes",
+          "source_id": "1835603127",
+          "title": "Rondo Alla Turca - Single",
+          "creator": "Sandra Kissy",
+          "year": 2024,
+          "publisher": "",
+          "meta": { "collectionType": "Album", "trackCount": 1, "primaryGenreName": "クラシック・クロスオーバー", "original_work": "モーツァルト ピアノソナタ第11番 K.331 第3楽章" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/rondo-alla-turca/1835603127?i=1835603130&uo=4", "kind": "stream" } ],
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9b/91/26/9b91262b-ff17-18cc-44de-9094f04918e7/196429649507.jpg/600x600bb.jpg", "source": "itunes" },
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-25T20:27:08+00:00" },
+          "researcher_note": "ロンド形式。曲名「Rondo」自体が構造を示す。本candはモーツァルト原曲の現代カバー音源であり、原曲そのものの演奏ではない点に留意。"
+        }
+      ]
+    }
+  ],
+  "ng": []
+}

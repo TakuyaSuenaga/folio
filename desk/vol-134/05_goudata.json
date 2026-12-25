@@ -1,0 +1,96 @@
+{
+  "issue": {
+    "vol": 134,
+    "date": "2026-12-26",
+    "title": "折り返し",
+    "lead": "年末年始、帰省の人波は同じ道を二度たどる。往路の終わりは復路の始まりに重なり、進行方向だけが反転する。鉄道の九十九折り、渋滞の先のサービスエリア、楽曲の再現部——分野は違えど、折り返しという一語が指すのは終着ではなく、もう一度同じ道を辿るために置かれた反転の地点である。"
+  },
+  "items": [
+    {
+      "genre": "architecture",
+      "cand_id": "arch-01",
+      "sentei_riyu": "候補中、arch-01とarch-02はともにスイッチバックとして発注の『進行方向を反転させて高低差を越える構造』に直接合致するが、arch-01は researcher_note にある『日本三大スイッチバックの一つ』という確立した評価軸を持ち、地域的にも同じ人吉市内のループ橋(arch-06)と対比できる核になる。arch-03・arch-04(いろは坂)は九十九折りだが上り下りで線が分離しており進行方向の反転を伴わず、arch-05・arch-07・arch-08はループ橋で旋回により高低差を越える方式のため、発注が求める『反転』への合致度がスイッチバックより弱い。三本の並置では、本作が折り返しを『停止し、向きを変える』という最も直接的な空間的手続きとして示し、後続のrestaurant・musicが扱う時間的・音楽的な反転と対になる基準点を担う。",
+      "title": "大畑駅",
+      "creator": "",
+      "year": null,
+      "publisher": "",
+      "meta": {
+        "address": "熊本県人吉市大野町",
+        "primary_type": "駅"
+      },
+      "essay": "熊本県人吉市、肥薩線の大畑駅は、日本三大スイッチバックの一つに数えられる。勾配を登る列車は駅に進入したのち、いったん停止し、来た方向へ退行してから別の線路へ分岐し、坂を登り直す。到達点に見える駅は実のところ終点ではなく、進行方向を反転させるための装置である。乗客が味わうのは、同じ車窓の風景を二度、順序を変えて眺める体験であり、駅という建築物は目的地としてではなく、折り返しそのものを成立させるための構造として存在する。橋や坂のように高低差を一息に越える解法と違い、大畑駅は速度を落とし、停止し、向きを変えるという手続きを踏むことで、距離の問題を方向の問題へと置き換えている。そこにあるのは到着の達成感ではなく、同じ道をもう一度たどるために置かれた、静かな反転の地点である。",
+      "image": {
+        "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgPfAiRVRvmYV6oFKsvwKygyqQ1r_LjUeC9uPKDb0MI9FxudBlUY7KeR0usFFl7OxjH88jKgFaXFylouWiH0r2k-wFVwggtdtJNeMGuKRPgwKDYoa_seXOxMk52tC_G5cxEKxynqw=s4800-w1200",
+        "source": "google-places",
+        "attributions": [
+          {
+            "name": "Sei T",
+            "uri": "https://maps.google.com/maps/contrib/114351018864418841138"
+          }
+        ]
+      },
+      "links": [
+        {
+          "label": "Google Mapsで見る",
+          "url": "https://maps.google.com/?cid=15594590185449142107&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+          "sponsored": false
+        }
+      ]
+    },
+    {
+      "genre": "restaurant",
+      "cand_id": "res-04",
+      "sentei_riyu": "発注は高速道路の往復の途上で機能する飲食店のうち老舗・名物店を望ましいとしており、res-04は researcher_note で『名物店舗』と明記される点で、他候補(一般的なSA内レストラン・フードコートであるres-01・res-02・res-03・res-05・res-06)より発注の条件に直接応える。また名神高速・滋賀という立地が肥薩線・熊本であるarch-01と重ならず、誌面全体の地理的な広がりを作る。並置上は、architectureが停止と方向転換という空間的手続きで折り返しを示したのに対し、restaurantは目的地でも出発点でもない『途上』の時間の質として折り返しを担い、次のmusicが扱う主題の回帰という時間的構造への橋渡しとなる。",
+      "title": "モテナス黒丸PA (上り)",
+      "creator": "",
+      "year": null,
+      "publisher": "",
+      "meta": {
+        "address": "滋賀県東近江市蛇溝町1251",
+        "primary_type": "店舗"
+      },
+      "essay": "滋賀県東近江市、名神高速道路上り線のモテナス黒丸パーキングエリアは、名物店舗として知られる。ここは出発地でも到着地でもなく、帰省の途上にふと速度を緩める地点である。高速道路を走り続ける身体にとって、ここで車を停め、食事をとる数十分は、移動そのものを一時中断させる折り返しに似た時間である。進行方向は変わらないが、乗客の時間の向きだけがいったん止まり、また同じ速度で前へ戻される。駐車場に並ぶ車列も、帰省と行楽という異なる目的を持つ人々が、同じ場所に立ち寄るという一点でしばし重なり合う。建築としての特異な構造を持たないパーキングエリアが折り返しを体現するのは、空間の形ではなく、そこで区切られる時間の質によってである。",
+      "image": {
+        "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgWVw6zlKm12lqYPiOqn-qdbXNarMNjKQ_XeiapmQfMxYDOwSXb-7ESFb4ZVTGCezJ3-JtU_1Q5p-wa7qNbKxmYg7lc-ma7P8O7cqGoAZOncHYx6KzUmHFp8Y8IB3QFAfNZkQKOHHTtJl-R=s4800-w1200",
+        "source": "google-places",
+        "attributions": [
+          {
+            "name": "まった親父",
+            "uri": "https://maps.google.com/maps/contrib/110612302489728521969"
+          }
+        ]
+      },
+      "links": [
+        {
+          "label": "Google Mapsで見る",
+          "url": "https://maps.google.com/?cid=14794851035896432574&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+          "sponsored": false
+        }
+      ]
+    },
+    {
+      "genre": "music",
+      "cand_id": "mus-01",
+      "sentei_riyu": "mus-02(Sgt. Pepper's のリプライズ)も発注に直接合致するが、mus-01はアリア・ダ・カーポという曲名自体が『同じ形のまま回帰』を明示し、三十の変奏という長い展開を経てなお主題が変形されずに戻る点で、発注の核心(変形や発展ではなく回帰)に最も厳密に応える。mus-03(ベートーヴェン交響曲第五番)は再現部の位置がAPIで確認できず、mus-04・mus-05は編集者判断やカバー音源である点で実在チェーンがやや弱い。並置上は、architecture(空間的な反転)・restaurant(途上の時間)に続き、音楽という最も抽象的な領域で『同じ経路をたどり直す』という本号テーゼを、主題の不変の回帰として最も純粋な形で示す役割を担う。",
+      "title": "Bach: The Goldberg Variations, BWV 988 (1981 Recording, Remastered)",
+      "creator": "グレン・グールド",
+      "year": 1982,
+      "publisher": "Sony Music Entertainment",
+      "meta": {
+        "collectionType": "Album",
+        "trackCount": 33,
+        "primaryGenreName": "クラシック",
+        "note": "lookup APIで確認: track1が「Aria」、track32(最終)が「Aria da capo」"
+      },
+      "essay": "バッハの『ゴルトベルク変奏曲』は、冒頭に置かれたアリアが三十の変奏を経たのち、最後にもう一度そのままの姿で現れる構造を持つ。グレン・グールドが千九百八十一年に録音した演奏は、この開始と終結のアリアを同じ主題でありながら異なる時間を経た耳へ届ける。変奏は主題を少しずつ変形し発展させていくが、最後に回帰するのは発展を重ねた形ではなく、最初とそっくりの旋律である。聴き手はここで、長い道のりの果てにたどり着くのが新しい場所ではなく出発点そのものだと知らされる。長い時間をかけて主題から遠ざかり続けた演奏が、最後にふたたび何の変哲もない最初の旋律へ戻るとき、音楽は到達ではなく反転した帰還を実演してみせる。",
+      "links": [
+        {
+          "label": "Apple Musicで見る",
+          "url": "https://music.apple.com/jp/album/bach-the-goldberg-variations-bwv-988-1981-recording/1016523593?uo=4",
+          "sponsored": false
+        }
+      ]
+    }
+  ],
+  "decorated_at": "2026-12-26"
+}
