@@ -1,0 +1,30 @@
+{
+  "vol": 135,
+  "machine": {
+    "genko_match": true,
+    "links_ok": true,
+    "html_ok": true,
+    "pr_labels_ok": true,
+    "okuzuke_ok": true,
+    "url_status": [
+      {
+        "url": "https://maps.google.com/?cid=15397546641371129416&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+        "status": 200
+      },
+      {
+        "url": "https://music.apple.com/jp/album/snowbound/1305800156?uo=4",
+        "status": 200
+      }
+    ]
+  },
+  "shiteki": [
+    {
+      "id": "P-01",
+      "location": "items[0] DATA欄「address」行",
+      "severity": "minor",
+      "type": "表記統一",
+      "genzai": "新潟県上越市南本町３丁目７−４（全角数字「３」「７」「４」、マイナス記号U+2212「−」）",
+      "teisei": "新潟県上越市南本町3丁目7-4（半角算用数字、半角ハイフン）——DATA欄は算用数字=半角とする既刊(vol.134など)の表記と統一する"
+    }
+  ]
+}

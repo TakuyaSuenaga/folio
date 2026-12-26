@@ -1,0 +1,342 @@
+{
+  "vol": 135,
+  "genres": [
+    {
+      "genre": "architecture",
+      "candidates": [
+        {
+          "cand_id": "arch-01",
+          "source_api": "google_places",
+          "source_id": "ChIJD3fi1_tx9l8RSGZvMxcTr9U",
+          "title": "雁木通り（かすが横丁商店街）",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "新潟県上越市南本町３丁目７−４",
+            "primary_type": "サービス"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhuktmS70VAU8QSlKsKMvN9S0--KZbEkRaogYht3lIO67H-i-wA-E6d-ltQTqBqfH70oXMljqW0aBT1LWmQjPVlMvgzcRndYQbvrKeia5wgMRAEbfosx7Pk7HJixzd7FcQZZdZX=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "traveler DEEP", "uri": "https://maps.google.com/maps/contrib/107515925831550241068" }
+            ]
+          },
+          "links": [
+            { "label": "Google Mapsで見る", "url": "https://maps.google.com/?cid=15397546641371129416&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-26T19:16:42+00:00" },
+          "researcher_note": "上越市高田の雁木通り。通り庭である雁木造そのものが現存する街路で、発注の核に直接合致。"
+        },
+        {
+          "cand_id": "arch-02",
+          "source_api": "google_places",
+          "source_id": "ChIJtyXD59F29l8R5w3qsDqfWP8",
+          "title": "上越市雁木通りプラザ",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "新潟県上越市本町３丁目２−２６",
+            "primary_type": "コミュニティ センター"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiNlIYT_TYP9IEXtA9_hhXuAI5EHUhSlRkvq-eQJVqNqKk5z7VDCFl21cybWww3dQOoXMdQnNj9FEOHHiPcKASIxuPfDZpTP0IK2jDKbeLem_mD4Wj7Hc24XylFDXzMOQB3I0wrHQ=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "エヌペケ16", "uri": "https://maps.google.com/maps/contrib/103287892127361988608" }
+            ]
+          },
+          "links": [
+            { "label": "Google Mapsで見る", "url": "https://maps.google.com/?cid=18399631352047209959&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-26T19:16:42+00:00" },
+          "researcher_note": "雁木通りに面した交流施設。雁木造そのものではなく、その保存・案内を担う関連施設。"
+        },
+        {
+          "cand_id": "arch-03",
+          "source_api": "google_places",
+          "source_id": "ChIJq3BZ29h29l8RJCnj4N2Qfks",
+          "title": "町家交流館 高田小町",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "新潟県上越市本町６丁目３−４",
+            "primary_type": "博物館"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhdLeDb6pqsaVw0Twg216RpLDglwjLXVZWtPCeUFD1h98B7dXj9gdoQP4L7xWTyxV9f0BI1MtVFJIx-hyg1Aj6CAAW-qWFkfPQApT8W_DsqzzCTBxssvIlqu9Ce3B2ZlCJYTfgkXA=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "tA S_", "uri": "https://maps.google.com/maps/contrib/102573470325781384759" }
+            ]
+          },
+          "links": [
+            { "label": "Google Mapsで見る", "url": "https://maps.google.com/?cid=5439944682545293604&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-26T19:16:42+00:00" },
+          "researcher_note": "高田の雁木通りに残る町家を公開する施設。雁木を備えた通り庭形式の建物を内部から見せる例。"
+        },
+        {
+          "cand_id": "arch-04",
+          "source_api": "google_places",
+          "source_id": "ChIJFVD7sCzm9V8RbKydgLjGvHQ",
+          "title": "[D053]まつだい雪国農耕文化村センター「農舞台」 / MVRDV",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "新潟県十日町市松代３７４３−１",
+            "primary_type": "アート ギャラリー"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjT6JXdAzjZvjpKpcGS6E7N4mi1nBD9WICDLdELOs407jWpbj0AvCXrV2KaauT7z90Nv3BsbpQZXkVGd23UEJiSWnyhKbFlBXgODBkyqZQzBslTo_JAs32WldAT22Z0tMg8QzE=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "H Kusunoki", "uri": "https://maps.google.com/maps/contrib/106616463049827404692" }
+            ]
+          },
+          "links": [
+            { "label": "Google Mapsで見る", "url": "https://maps.google.com/?cid=8411816699755342956&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-26T19:16:42+00:00" },
+          "researcher_note": "雪国の農耕文化を扱う施設名を冠した建築。雁木・克雪住宅とは別系統だが、豪雪地帯を前提に設計された施設として並べ得る。"
+        },
+        {
+          "cand_id": "arch-05",
+          "source_api": "google_places",
+          "source_id": "ChIJ3cuyvN-Ji18RhjOP8xe2NNU",
+          "title": "鶴岡市大鳥克雪センター",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "山形県鶴岡市大鳥寿岡",
+            "primary_type": "企業のオフィス"
+          },
+          "links": [
+            { "label": "Google Mapsで見る", "url": "https://maps.google.com/?cid=15363104442854355846&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-26T19:16:42+00:00" },
+          "researcher_note": "「克雪」を名に持つ施設。克雪住宅そのものではなく地域運営のための克雪センターである点に留意。写真なし。"
+        },
+        {
+          "cand_id": "arch-06",
+          "source_api": "google_places",
+          "source_id": "ChIJl5Yf4FQR9l8R-eIMect4kMQ",
+          "title": "妙高市大鹿克雪管理センター",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "新潟県妙高市大鹿２１０３",
+            "primary_type": "コミュニティ センター"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi4YISiJcLT-dY6GV_zV4zkBgpqo0TUmlEtLSXoian3jpLP5SaTfESAnxCBUa9Lc3Re5YlODpiycV-EITASpvFgyGdk1Bg4vXXep1coGUjKWktk58_yPOLISrNjEBmOlEz3a3ay=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "コジママコト", "uri": "https://maps.google.com/maps/contrib/111386141890084760726" }
+            ]
+          },
+          "links": [
+            { "label": "Google Mapsで見る", "url": "https://maps.google.com/?cid=14163953643384791801&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-26T19:16:42+00:00" },
+          "researcher_note": "「克雪」を名に持つ地域管理センター。arch-05と同系統の行政施設で、克雪住宅そのものの実例ではない。"
+        },
+        {
+          "cand_id": "arch-07",
+          "source_api": "google_places",
+          "source_id": "ChIJ0VC67SMCHmARF2Y4VsznO7o",
+          "title": "湯沢町 歴史民俗資料館 雪国館",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "新潟県南魚沼郡湯沢町湯沢３５４−１",
+            "primary_type": "博物館"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhG_nG0zuV0AEWNYuD3mCqnq2FXTDksJFadpAuOlpzqUjAzH9buOuW3_YOeuvvoN_beLARSAfo_oxydQELWvhGGpsVwH36iqbG2_NVzwU8AqX7l0GDso9LJM4e0qvWP7jiXBNAX1Q=s4800-w1000",
+            "source": "google-places",
+            "attributions": [
+              { "name": "湯沢町 歴史民俗資料館 雪国館", "uri": "https://maps.google.com/maps/contrib/111257646267531162180" }
+            ]
+          },
+          "links": [
+            { "label": "Google Mapsで見る", "url": "https://maps.google.com/?cid=13419574379486406167&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-26T19:16:42+00:00" },
+          "researcher_note": "雪国の生活文化を展示する資料館。建築自体が雁木・克雪の工夫を体現するかは未確認で、展示内容としての関連に留まる。"
+        },
+        {
+          "cand_id": "arch-08",
+          "source_api": "google_places",
+          "source_id": "ChIJwZYNvmitjl8RfX8_9anQ8bc",
+          "title": "雪の里情報館",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "山形県新庄市石川町４−１５",
+            "primary_type": "博物館"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wha9Z-QO3PtTfGY0sHUeb-dEXTgmf50UQ4eml-kD7_hzfT04nOM0lrTVR_y1r_CeiLSN6rFeKJU6qudTRzrqCXQ1PAzllraJ9ffEh65Pz7Cgz52omJ1igIu0p5nM-hjZvcx4INf=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "nobyuki 310", "uri": "https://maps.google.com/maps/contrib/107202567773077124176" }
+            ]
+          },
+          "links": [
+            { "label": "Google Mapsで見る", "url": "https://maps.google.com/?cid=13254604606710710141&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-26T19:16:42+00:00" },
+          "researcher_note": "山形県新庄市の豪雪地帯に立つ雪の生活情報館。arch-07と同様、建築技法の実例というより展示施設。"
+        }
+      ]
+    },
+    {
+      "genre": "music",
+      "candidates": [
+        {
+          "cand_id": "mus-01",
+          "source_api": "itunes",
+          "source_id": "1305800156",
+          "title": "Snowbound",
+          "creator": "フォープレイ",
+          "year": 1999,
+          "publisher": "",
+          "meta": { "collectionType": "Album" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/c8/b4/cd/c8b4cd2c-80a9-7b0f-bebc-7895cfecbefd/4897012132975_3000.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [
+            { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/snowbound/1305800156?uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-26T19:18:40+00:00" },
+          "researcher_note": "タイトルが直接「Snowbound(雪に閉じ込められた)」を指すフュージョン・アルバム。"
+        },
+        {
+          "cand_id": "mus-02",
+          "source_api": "itunes",
+          "source_id": "1440911534",
+          "title": "Snowed In",
+          "creator": "ハンソン",
+          "year": 1997,
+          "publisher": "",
+          "meta": { "collectionType": "Album" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c2/c5/f4/c2c5f42d-6cfb-c1c5-8f4f-1fb9ed707864/06UMGIM03167.rgb.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [
+            { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/snowed-in/1440911534?uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-26T19:18:40+00:00" },
+          "researcher_note": "タイトルが「雪で閉じ込められる」を直接指すアルバム。冬季の室内の時間を主題にした楽曲集。"
+        },
+        {
+          "cand_id": "mus-03",
+          "source_api": "itunes",
+          "source_id": "720815475",
+          "title": "Snowed In - EP",
+          "creator": "Mindy Smith",
+          "year": 2013,
+          "publisher": "",
+          "meta": { "collectionType": "Album" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/d3/17/49/d317499e-313d-bc4c-d397-30e179dbeb3f/859711241215_cover.tif/600x600bb.jpg", "source": "itunes" },
+          "links": [
+            { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/snowed-in-ep/720815475?uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-26T19:18:40+00:00" },
+          "researcher_note": "mus-02と同じ「Snowed In」の題を持つフォーク/カントリー系EP。"
+        },
+        {
+          "cand_id": "mus-04",
+          "source_api": "itunes",
+          "source_id": "1546436327",
+          "title": "Snowbound - Single",
+          "creator": "サン・キル・ムーン",
+          "year": 2020,
+          "publisher": "",
+          "meta": { "collectionType": "Album" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/e1/75/94/e175949c-c0eb-419b-2127-3916e986f9ce/859744659766_cover.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [
+            { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/snowbound-single/1546436327?uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-26T19:18:40+00:00" },
+          "researcher_note": "Mark Kozelek名義のインディー・フォーク。「Snowbound」単曲。"
+        },
+        {
+          "cand_id": "mus-05",
+          "source_api": "itunes",
+          "source_id": "1591139081",
+          "title": "Snowbound (Nerdstar & Butter Remixes) - Single",
+          "creator": "チェット・ベイカー",
+          "year": 2021,
+          "publisher": "",
+          "meta": { "collectionType": "Album" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a5/7d/da/a57dda89-0b9e-c894-8930-42b61dc19a94/068944823659.png/600x600bb.jpg", "source": "itunes" },
+          "links": [
+            { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/snowbound-nerdstar-butter-remixes-single/1591139081?uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-26T19:18:40+00:00" },
+          "researcher_note": "ジャズ・スタンダード「Snowbound」のリミックス音源。原曲自体が雪に閉ざされた静止を主題とする。"
+        },
+        {
+          "cand_id": "mus-06",
+          "source_api": "itunes",
+          "source_id": "1624479259",
+          "title": "Snowbound",
+          "creator": "サラ・ヴォーン",
+          "year": 1962,
+          "publisher": "",
+          "meta": { "collectionType": "Album" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e0/2b/09/e02b09f4-d435-9a3c-1989-67390b1bfc4f/5059460137073.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [
+            { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/snowbound/1624479259?uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-26T19:18:40+00:00" },
+          "researcher_note": "mus-05と同じ「Snowbound」を冠した1962年の録音。古い世代による同主題の演奏として並べ得る。"
+        },
+        {
+          "cand_id": "mus-07",
+          "source_api": "itunes",
+          "source_id": "1707521321",
+          "title": "Snowed In",
+          "creator": "Treman",
+          "year": 2023,
+          "publisher": "",
+          "meta": { "collectionType": "Album" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d5/50/9d/d5509d3e-b121-f4c4-3a7d-f514da94ddcd/artwork.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [
+            { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/snowed-in/1707521321?uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-26T19:18:40+00:00" },
+          "researcher_note": "近年リリースの「Snowed In」。同題の反復から、足止めの情景が繰り返し主題化されていることが分かる。"
+        },
+        {
+          "cand_id": "mus-08",
+          "source_api": "itunes",
+          "source_id": "1607985792",
+          "title": "雪国 - Single",
+          "creator": "騒音のない世界",
+          "year": 2022,
+          "publisher": "",
+          "meta": { "collectionType": "Album", "primaryGenreName": "J-Pop" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/01/c7/b1/01c7b1af-b25c-4b2b-cfaf-b029dc50ce4b/859757861668_cover.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [
+            { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/%E9%9B%AA%E5%9B%BD-single/1607985792?uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-26T19:18:51+00:00" },
+          "researcher_note": "邦楽で「雪国」を題に冠した単曲。足止め・孤立という主題に合致するかは歌詞情報が無く未確認。"
+        }
+      ]
+    }
+  ],
+  "ng": [
+    {
+      "hacchu": "poetry: 『雪籠り』またはそれに類する、雪に閉ざされて内にこもる情景を詠んだ歳時記・句集・歌集から一点。",
+      "reason": "API障害: NDLサーチ opensearch が複数回(503 Service Temporarily Unavailable、約10秒〜60秒間隔を空けた計6回の試行すべて、単純な「雪」のみの検索でも同様に失敗)失敗し、候補を一件も取得できなかった。poetry genreはNDLサーチ以外に実在確認の経路を持たないため、収集は実施不能。"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "issue": {
+    "vol": 135,
+    "date": "2026-12-27",
+    "title": "雪籠り",
+    "lead": "新千歳空港は大雪で欠航が相次ぎ、乗客は一夜を過ごした。移動を止める雪は、同時に場所を仮の住処に変える力を持つ。豪雪地帯の通りを覆う雁木造、雪籠りを詠んだ歳時記の一句、雪国の孤立を聴かせる旋律——足止めという中断が、そのまま滞在という時間に転じる三つの現場を辿る特集。"
+  },
+  "items": [
+    {
+      "genre": "architecture",
+      "cand_id": "arch-01",
+      "sentei_riyu": "候補中、通り庭=雁木造そのものが現存する高田の雁木通り(arch-01)のみが発注の核——通行を止めずに済ませる構え——を建築そのものとして体現する。arch-02・arch-03は雁木に付随・隣接する展示・交流施設、arch-04は豪雪地帯の文化施設だが雁木・克雪の技法そのものではなく、arch-05〜08は『克雪』を冠した行政施設・資料館であり構法の実例ではない。並置上は特集冒頭として『足止めを未然に防ぐ構え』を提示し、poetryが欠号した今号で、後続のmusicが描く『実際に足止めされた室内の時間』との対比軸をつくる——構法が通りの次元で解消しようとした停止を、楽曲は一室の内部でそのまま受け止める。",
+      "title": "雁木通り（かすが横丁商店街）",
+      "creator": "",
+      "year": null,
+      "publisher": "",
+      "meta": {
+        "address": "新潟県上越市南本町３丁目７−４",
+        "primary_type": "サービス"
+      },
+      "essay": "新潟県上越市高田に残る雁木通りは、豪雪地帯の町家が軒先を隣家と連ねて張り出し、道そのものに屋根を架けた通りである。雪が降り積もっても、人は軒下づたいに町のどこへでも歩いていける。雁木は各戸の私有地に属しながら、通行という公共の用に供される仕組みであり、内と外の境を家の側へわずかに引き寄せることで、道を雪から守る構えをつくる。除雪を待って家に籠るのではなく、軒を連ねて通りそのものを常に歩ける状態に保つ——足止めを未然に防ぐための構法である。この連続する軒下は、どの家のものでもありどの家のものでもない帯状の空間として機能し、町全体を一つの屋根の下につなぐ住処に似た連続体へと変えている。雪に閉じ込められないための工夫は、個々の住居ではなく通りという単位で発動する。",
+      "image": {
+        "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhuktmS70VAU8QSlKsKMvN9S0--KZbEkRaogYht3lIO67H-i-wA-E6d-ltQTqBqfH70oXMljqW0aBT1LWmQjPVlMvgzcRndYQbvrKeia5wgMRAEbfosx7Pk7HJixzd7FcQZZdZX=s4800-w1200",
+        "source": "google-places",
+        "attributions": [
+          {
+            "name": "traveler DEEP",
+            "uri": "https://maps.google.com/maps/contrib/107515925831550241068"
+          }
+        ]
+      },
+      "links": [
+        {
+          "label": "Google Mapsで見る",
+          "url": "https://maps.google.com/?cid=15397546641371129416&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+          "sponsored": false
+        }
+      ]
+    },
+    {
+      "genre": "music",
+      "cand_id": "mus-01",
+      "sentei_riyu": "『Snowbound』『Snowed In』の題を持つ候補が並ぶ中、mus-01を選んだのは音響構造上の理由による——際立った主旋律を立てず楽器を等量に溶け合わせるフュージョンの音響が、足止めという出来事そのものではなく足止めされている最中の持続を聴かせるため。mus-02(ハンソン)・mus-03は題こそ合致するが季節商品的な性格が強く、mus-04〜06のジャズ・スタンダード『Snowbound』は由来の確証が持てず見送り、mus-08は歌詞情報がなく主題の合致が未確認であった。並置上は、arch-01が『通りを止めないための構え』を描いたのに対し、本作は構えの及ばない室内で実際に足止めされた時間——雪籠りの中身そのもの——を音響として差し出す役割を担う。poetry欠号の分、この一対が特集内の唯一の対比構造として機能する。",
+      "title": "Snowbound",
+      "creator": "フォープレイ",
+      "year": 1999,
+      "publisher": "",
+      "meta": {
+        "collectionType": "Album"
+      },
+      "essay": "『Snowbound』と題されたフォープレイのアルバムは、移動を諦めた者の耳の高さで鳴る。フュージョンに特有の、際立った主旋律を一本立てずに鍵盤・ベース・ドラムを等量に溶け合わせる音響は、聴き手の注意をどの楽器にも固定させない。かわりに音の層そのものが部屋の空気のように満ちて、時間の経過を音符の数ではなく残響の厚みで測らせる。外の移動が止んだ室内で、このアルバムは時計の針の進みを意識させない代わりに、音の重なりが徐々に積もっていく感覚だけを残す。雪が屋根に降り積もる速度と、演奏が層を重ねていく速度は、同じ緩やかさで進む。足止めは外部からの不自由としてではなく、音に包まれた一室の時間として経験され直す——そこに、このアルバムが『Snowbound』を名乗る理由がある。",
+      "image": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/c8/b4/cd/c8b4cd2c-80a9-7b0f-bebc-7895cfecbefd/4897012132975_3000.jpg/600x600bb.jpg",
+        "source": "itunes"
+      },
+      "links": [
+        {
+          "label": "Apple Musicで見る",
+          "url": "https://music.apple.com/jp/album/snowbound/1305800156?uo=4",
+          "sponsored": false
+        }
+      ]
+    }
+  ],
+  "colophon": {
+    "note": "poetry genreはNDLサーチAPIの連続障害(02_kouho.json ng参照)で候補を一件も取得できず、部分成功として architecture・music の二点で構成する。"
+  },
+  "decorated_at": "2026-12-27"
+}
