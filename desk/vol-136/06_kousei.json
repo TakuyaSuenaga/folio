@@ -1,0 +1,21 @@
+{
+  "vol": 136,
+  "machine": {
+    "genko_match": true,
+    "links_ok": true,
+    "html_ok": true,
+    "pr_labels_ok": true,
+    "okuzuke_ok": true,
+    "url_status": [
+      {
+        "url": "https://music.apple.com/jp/album/m-b-v/1556924265?uo=4",
+        "status": 200
+      },
+      {
+        "url": "https://maps.google.com/?cid=12205978299747555914&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+        "status": 200
+      }
+    ]
+  },
+  "shiteki": []
+}

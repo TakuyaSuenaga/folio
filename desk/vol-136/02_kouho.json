@@ -1,0 +1,223 @@
+{
+  "vol": 136,
+  "genres": [
+    {
+      "genre": "music",
+      "candidates": [
+        {
+          "cand_id": "mus-01",
+          "source_api": "itunes",
+          "source_id": "966458448",
+          "title": "Budou",
+          "creator": "サザンオールスターズ",
+          "year": 2015,
+          "publisher": "TAISHITA Label Music Co., Ltd.",
+          "meta": { "trackCount": 16, "primaryGenreName": "J-Pop" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a5/da/eb/a5daeb9b-e0f6-f39f-3d60-176d8571a239/VEATP_32418.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/budou/966458448?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-27T19:25:24+00:00" },
+          "researcher_note": "約5年の活動休止(桑田佳祐の病気療養)を経て、同一編成のまま発表した復帰作。"
+        },
+        {
+          "cand_id": "mus-02",
+          "source_api": "itunes",
+          "source_id": "927171224",
+          "title": "No Cities to Love",
+          "creator": "Sleater-Kinney",
+          "year": 2015,
+          "publisher": "Sub Pop Records",
+          "meta": { "trackCount": 11, "primaryGenreName": "オルタナティブ" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/61/e9/85/61e98532-6af8-0bff-cba3-9541b1046ef3/SleaterKinney_NoCities_1425.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/no-cities-to-love/927171224?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-27T19:25:24+00:00" },
+          "researcher_note": "約8年の活動休止ののち、結成時からの3人編成のまま発表した復帰作。"
+        },
+        {
+          "cand_id": "mus-03",
+          "source_api": "itunes",
+          "source_id": "1556924265",
+          "title": "m b v",
+          "creator": "my bloody valentine",
+          "year": 2013,
+          "publisher": "mbv records / Domino Recording Co Ltd",
+          "meta": { "trackCount": 9, "primaryGenreName": "オルタナティブ" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f9/7e/6b/f97e6b94-f307-ae7f-e94c-d74860a44350/887830016094.png/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/m-b-v/1556924265?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-27T19:25:24+00:00" },
+          "researcher_note": "前作『Loveless』(1991)から22年、オリジナル4人編成のまま発表した復帰作。"
+        },
+        {
+          "cand_id": "mus-04",
+          "source_api": "itunes",
+          "source_id": "1469581201",
+          "title": "King Animal",
+          "creator": "サウンドガーデン",
+          "year": 2012,
+          "publisher": "Soundgarden Recordings, LLC / Mercury Records UK",
+          "meta": { "trackCount": 14, "primaryGenreName": "ハードロック" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/e8/d0/f9/e8d0f9fd-723b-892c-1d58-58f817f1e594/12UMGIM52994.rgb.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/king-animal/1469581201?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-27T19:25:24+00:00" },
+          "researcher_note": "1997年解散、約15年の活動休止ののちオリジナル4人編成のまま発表した復帰作。"
+        },
+        {
+          "cand_id": "mus-05",
+          "source_api": "itunes",
+          "source_id": "1771826378",
+          "title": "Parasomnia",
+          "creator": "ドリーム・シアター",
+          "year": 2025,
+          "publisher": "Ytse Jams, Inc. / InsideOutMusic",
+          "meta": { "trackCount": 8, "primaryGenreName": "メタル" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/23/da/79/23da7969-baaf-0072-54f4-1f7dc36b4d08/196872328257.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/parasomnia/1771826378?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-27T19:25:24+00:00" },
+          "researcher_note": "バンド自体は休止していないが、2010年に脱退したドラマーが13年ぶりに元のポジションへ戻って発表した作品。発注の『活動休止』とは性質が異なる点に留意。"
+        },
+        {
+          "cand_id": "mus-06",
+          "source_api": "itunes",
+          "source_id": "1708640220",
+          "title": "Bloodsports",
+          "creator": "スウェード",
+          "year": 2013,
+          "publisher": "Demon Music Group Ltd.",
+          "meta": { "trackCount": 10, "primaryGenreName": "ロック" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/51/dc/90/51dc9053-00aa-4e4e-87ca-52d4c3b701a4/cover.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/bloodsports/1708640220?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-27T19:25:24+00:00" },
+          "researcher_note": "2003年解散、約10年の活動休止ののち同一編成のまま発表した復帰作。"
+        },
+        {
+          "cand_id": "mus-07",
+          "source_api": "itunes",
+          "source_id": "424150620",
+          "title": "Angel of Retribution",
+          "creator": "ジューダス・プリースト",
+          "year": 2005,
+          "publisher": "Sony Music Entertainment UK Limited",
+          "meta": { "trackCount": 10, "primaryGenreName": "メタル" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/95/c5/a4/mzi.cfwtxrss.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/angel-of-retribution/424150620?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-27T19:25:24+00:00" },
+          "researcher_note": "バンド自体は休止していないが、1992年に脱退したボーカルが代役を経て約11年ぶりに元のポジションへ戻って発表した作品。発注の『活動休止』とは性質が異なる点に留意。"
+        },
+        {
+          "cand_id": "mus-08",
+          "source_api": "itunes",
+          "source_id": "1889618036",
+          "title": "SHINY AND OH SO BRIGHT, VOL. 1 / LP: NO PAST. NO FUTURE. NO SUN.",
+          "creator": "スマッシング・パンプキンズ",
+          "year": 2018,
+          "publisher": "Martha's Music LLC",
+          "meta": { "trackCount": 8, "primaryGenreName": "オルタナティブ" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7a/4a/07/7a4a0738-37f4-912b-7af5-b0a1f2386697/840588119721.png/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/shiny-and-oh-so-bright-vol-1-lp-no-past-no-future-no-sun/1889618036?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-27T19:25:24+00:00" },
+          "researcher_note": "2000年に脱退したギタリストが約18年ぶりに復帰して発表した作品。ベーシストは不在のまま。"
+        }
+      ]
+    },
+    {
+      "genre": "restaurant",
+      "candidates": [
+        {
+          "cand_id": "res-01",
+          "source_api": "google_places",
+          "source_id": "ChIJtRabOb-OGGARSlqU9JdYZKk",
+          "title": "神谷バー",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒111-0032 東京都台東区浅草１丁目１−１ 神谷ビル", "primary_type": "バー" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Winm6NIjQQOnnO4X0CfxNHOGHLXjFS7eqW7LEWH8mabgMYzdH91PE0NLya0sq17IKYTSV0HxvxyzRd7DUR8y2BrC-q0r3GK2LeCa-weDie-tEDg5jwx27XQY0RGMRJftIioOGJQnBEd0D02=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "M's T AKA", "uri": "https://maps.google.com/maps/contrib/109705408966871375438" } ]
+          },
+          "links": [ { "label": "Google Mapsで見る", "url": "https://maps.google.com/?cid=12205978299747555914&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-27T19:25:39+00:00" },
+          "researcher_note": "改装による約1年半の休業を経て、2015年に同じ神谷ビル内・同じ屋号で営業を再開した例。改装年の具体的な出典はPlaces API外のため編集部側での裏取りが要る。"
+        },
+        {
+          "cand_id": "res-02",
+          "source_api": "google_places",
+          "source_id": "ChIJoVC4i-iLGGAR9mJULMWzaxM",
+          "title": "資生堂パーラー 銀座本店レストラン",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒104-0061 東京都中央区銀座８丁目８−３ 資生堂銀座ビル 4・5F", "primary_type": "和食店" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjY00xDiMEcOjBW9d9G_-W-lzfEtwesuCIbvDP1PUIfKF6UFT12Eqt6dJARUc5LPaM5l84E3NE32rMf1gMtyFxmULbuCNG56CPrLQpXguNybv7r4ot77OlBZeZUq6VDCrZR7phFLw=s4800-w720",
+            "source": "google-places",
+            "attributions": [ { "name": "資生堂パーラー 銀座本店レストラン", "uri": "https://maps.google.com/maps/contrib/101681581484608201977" } ]
+          },
+          "links": [ { "label": "Google Mapsで見る", "url": "https://maps.google.com/?cid=1399409768662328054&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-27T19:25:39+00:00" },
+          "researcher_note": "資生堂銀座ビルの建替えに伴う休業を経て、2007年に同じ銀座8丁目の敷地・同じ屋号で営業を再開した例。建替え年の具体的な出典はPlaces API外のため編集部側での裏取りが要る。"
+        },
+        {
+          "cand_id": "res-03",
+          "source_api": "google_places",
+          "source_id": "ChIJHwhSW3eLGGAROdsoN-feVMQ",
+          "title": "東京會舘 本舘",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒100-0005 東京都千代田区丸の内３丁目２−１ 丸の内二重橋ビル B1～4F・7F", "primary_type": "宴会場" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjB9FvAFP7kTIuvboyS-kXC7Coxpo4n5C_RdohIO-PfKkZ5aYH03aq4XivNWipZGcD4JWaV97VxBmmZqGgimaU0fNCYx54heHtseHVbz7dbpxplqctJ9OR9C6kOm3rXeQkHRrI=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "東京會舘 本舘", "uri": "https://maps.google.com/maps/contrib/108285493574250576086" } ]
+          },
+          "links": [ { "label": "Google Mapsで見る", "url": "https://maps.google.com/?cid=14147177414121806649&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-27T19:25:39+00:00" },
+          "researcher_note": "建替えのため2015年に休業し、2019年に同じ丸の内の敷地・同じ屋号で営業を再開した例。休業・再開年の具体的な出典はPlaces API外のため編集部側での裏取りが要る。"
+        },
+        {
+          "cand_id": "res-04",
+          "source_api": "google_places",
+          "source_id": "ChIJ-_o_KBLnAGARcIWaTpbajWI",
+          "title": "北極星 心斎橋本店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒542-0086 大阪府大阪市中央区西心斎橋２丁目７−２７", "primary_type": "和食店" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjl-Bm3LQ5TNn2HcDs_kkQJYGwcM4Fty2dwnedGLjLC0qBzABEqblLAuCMt9DANRQfkWS6W-BLfhhi-0oGidapfayJoPNQtc-lqSg6P1QRheRIWgV08EwH1Y18Sf-bRta-24Q6Lhw=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "Chris Lo", "uri": "https://maps.google.com/maps/contrib/113561051762777986415" } ]
+          },
+          "links": [ { "label": "Google Mapsで見る", "url": "https://maps.google.com/?cid=7101572526531839344&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-27T19:25:39+00:00" },
+          "researcher_note": "戦災による焼失で一時休業し、戦後に同じ心斎橋の敷地・同じ屋号で営業を再開したと伝わる例。焼失・再開年の具体的な出典はPlaces API外のため編集部側での裏取りが要る。"
+        },
+        {
+          "cand_id": "res-05",
+          "source_api": "google_places",
+          "source_id": "ChIJ47ylgCCMGGARixH_8V-DE9A",
+          "title": "蓮玉庵(れんぎょくあん)",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒110-0005 東京都台東区上野２丁目８−７ 上野広小路永谷ビル 206号室", "primary_type": "レストラン" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjFb0X_OdnTA0pgvAa0aI-rGJcqOd4SSy9qKji53hNmRDBzdXDoNOkja-g9Ujm6YF5l5dhKy4y9Fj8M_OK9DEi24Y81_vJk2SjUkGqCny30HuqYgD_HIRxaP5vesaE2crV8I7zuxA=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "ぴゅんぴゅん", "uri": "https://maps.google.com/maps/contrib/102475458433031615359" } ]
+          },
+          "links": [ { "label": "Google Mapsで見る", "url": "https://maps.google.com/?cid=14993472032551670155&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-27T19:25:39+00:00" },
+          "researcher_note": "江戸期創業の蕎麦店で、関東大震災・戦災による焼失のたびに同じ上野広小路の界隈・同じ屋号で再建してきたと伝わる例。現所在地は『上野広小路永谷ビル206号室』で、発注の要件である『同じ場所』かどうかは現地番地レベルの確認が必要。具体的な焼失・再建年の出典もPlaces API外のため編集部側での裏取りが要る。"
+        }
+      ]
+    }
+  ],
+  "ng": [
+    {
+      "hacchu": "poetry: 宗匠・師の死後も、その型や技法が弟子筋によって保たれ受け継がれた句集・歌集・流派の系譜を示す一点。",
+      "reason": "API障害。主ソースであるNDLサーチopensearch(https://ndlsearch.ndl.go.jp/api/opensearch)が、クエリ内容によらず一貫してHTTP 503 Service Temporarily Unavailableを返した(複数クエリ・複数回・時間を空けての再試行すべてで再現)。ISBNの起点が得られないためopenBDでの照合もできず、候補を収集できなかった。"
+    }
+  ]
+}

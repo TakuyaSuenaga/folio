@@ -1,0 +1,70 @@
+{
+  "issue": {
+    "vol": 136,
+    "date": "2026-12-28",
+    "title": "復帰",
+    "lead": "十六年の空白を同じ椅子への復帰で埋める政治がある一方、指導者が世を去ってもなお、その型だけが弟子の手に移り住んで続くことがある。本人が戻る型と、本人なき継承の型——同じ空白の埋め方が二通りに分かれる様を、音楽・詩歌・食の三点から読む。"
+  },
+  "items": [
+    {
+      "genre": "music",
+      "cand_id": "mus-03",
+      "sentei_riyu": "発注は『長期の活動休止を経て、本人が元のグループ・編成・ポジションへそのまま戻った復帰作』を求めている。mus-05(Dream Theater)・mus-07(Judas Priest)はバンド自体が休止しておらず個人の脱退・復帰である点で、mus-08(Smashing Pumpkins)は編成の一部(ベーシスト)が不在のままである点で、いずれも要件からずれる。残る同一編成のまま復帰したmus-01・02・04・06のうち、前作から二十二年という最長の空白を経て結成時の四人編成のまま戻ったmbvを選ぶ。この号は十六年ぶりの知事復帰という起点を持つため、空白の規模が最も大きい一点を冒頭(order1)に置き、以後の原稿が参照する『帰還の基準尺度』とする役割を担わせる。",
+      "title": "m b v",
+      "creator": "my bloody valentine",
+      "year": 2013,
+      "publisher": "mbv records / Domino Recording Co Ltd",
+      "meta": {
+        "trackCount": 9,
+        "primaryGenreName": "オルタナティブ"
+      },
+      "essay": "マイ・ブラッディ・ヴァレンタインの『m b v』は、一九九一年の『Loveless』から二十二年を隔てて、結成時と同じ四人編成のまま発表された。ギターの歪みを幾重にも重ね、輪郭を溶かしたまま音場を満たすウォール・オブ・サウンドの手法は変わらず、しかし音像の質感は当時より粗く、速度のある曲ほど輪郭が崩れて聴こえる。大音量のスピーカーで、他の作業をせずに聴くことでしか、この崩れの手触りは立ち上がってこない——ヘッドフォンでの鑑賞や作業中のBGMとしての聴取では、この感触は伝わりにくい。二十二年という空白は、代役や新編成によってではなく、同じ四人がそのまま埋めた。空白の長さそのものが、帰還の規模を物語る一点として、この号の冒頭に置く。",
+      "image": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f9/7e/6b/f97e6b94-f307-ae7f-e94c-d74860a44350/887830016094.png/600x600bb.jpg",
+        "source": "itunes"
+      },
+      "links": [
+        {
+          "label": "Apple Musicで見る",
+          "url": "https://music.apple.com/jp/album/m-b-v/1556924265?uo=4",
+          "sponsored": false
+        }
+      ]
+    },
+    {
+      "genre": "restaurant",
+      "cand_id": "res-01",
+      "sentei_riyu": "発注は『一度閉店・休業したのち、同じ屋号・同じ場所で営業を再開した老舗』を求めている。res-05(蓮玉庵)は現所在地がビルの一室であり、発注の要件である『同じ場所』を番地レベルで確認できないため避ける。res-02・03・04も条件に合うが、改装・建替えという明確な理由による休業からの再開であることがresearcher_noteで最も簡潔に確認できる神谷バーを選ぶ。音楽(mus-03)が二十二年という最長の空白を扱うのに対し、約一年半という最短級の空白を置くことで、空白の長さに関わらず『同じ場所へそのまま戻る』型が成り立つことを示す対になる一点として、号の末尾(order3)に置く。",
+      "title": "神谷バー",
+      "creator": "",
+      "year": null,
+      "publisher": "",
+      "meta": {
+        "address": "日本、〒111-0032 東京都台東区浅草１丁目１−１ 神谷ビル",
+        "primary_type": "バー"
+      },
+      "essay": "浅草の神谷バーは、改装のため一時休業したのち、同じ神谷ビルの中、同じ屋号で営業を再開した。移転や代替わりではなく、同じ住所・同じ建物のうちで中断と再開が完結している点が、この号の軸である本人の帰還型と重なる。看板を掛け替えることも、場所を移すこともなく、休業という空白を挟んでそのまま戻ってきたという事実だけが、この店の時間の質をつくっている。中断を経た時間は、途切れなく続いてきた老舗の時間とは質が異なる——一度閉じた場所に戻るという運動そのものが、空白の形を記憶として刻み込む。十六年の空白を同じ椅子へ戻ることで埋めた政治の運動と、一時休業という空白を同じ建物へ戻ることで埋めた酒場の運動は、規模こそ違え同じ型を描く。音楽の二十二年という空白と、酒場の一時休業——長さの多寡によらず、型の同一性だけが際立つ。",
+      "image": {
+        "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Winm6NIjQQOnnO4X0CfxNHOGHLXjFS7eqW7LEWH8mabgMYzdH91PE0NLya0sq17IKYTSV0HxvxyzRd7DUR8y2BrC-q0r3GK2LeCa-weDie-tEDg5jwx27XQY0RGMRJftIioOGJQnBEd0D02=s4800-w1200",
+        "source": "google-places",
+        "attributions": [
+          {
+            "name": "M's T AKA",
+            "uri": "https://maps.google.com/maps/contrib/109705408966871375438"
+          }
+        ]
+      },
+      "links": [
+        {
+          "label": "Google Mapsで見る",
+          "url": "https://maps.google.com/?cid=12205978299747555914&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+          "sponsored": false
+        }
+      ]
+    }
+  ],
+  "colophon": {
+    "note": "poetryは02_kouho.jsonのng欄の通りNDLサーチopensearchのAPI障害(HTTP 503連続再現)で候補収集自体が不能だったため、このジャンルを落として2件で構成した。本号の主題(本人復帰/本人不在の継承という二つの型)のうち継承側の実例が欠けるが、FLOW.mdの部分成功規定に従い成功分のみで続行する。"
+  },
+  "decorated_at": "2026-12-28"
+}
