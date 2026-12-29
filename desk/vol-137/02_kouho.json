@@ -1,0 +1,400 @@
+{
+  "vol": 137,
+  "genres": [
+    {
+      "genre": "architecture",
+      "candidates": [
+        {
+          "cand_id": "arc-01",
+          "source_api": "google_places",
+          "source_id": "ChIJe4HW8dV5zYgRPpNuZp9oZgo",
+          "title": "アメリカ大使館(ハバナ)",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "55 Calzada, La Habana, キューバ",
+            "primary_type": "大使館",
+            "background_note": "1961年の米国・キューバ国交断絶に伴い閉鎖。2015年の国交回復まで同建物に大使館機能は置かれなかったが、建物自体は断交期間を通じて現地に残り続けたとされる(断絶・再開の時期詳細は要確認)。"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wicv9_qiyyV2oruU1bb1eIQN6WTlA57Ad-U4fHXmCle3UOq4ZnWtU5-9iPTz72wln2u745x-S4XGWj6yyrWueaCa2oBWhDkB6pMN6gRxSthBCFKHip56ljCkee9uVHXntcL6VM=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "Sterba", "uri": "https://maps.google.com/maps/contrib/108202375161374310999" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=749401421831377726&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-29T00:08:09+00:00" },
+          "researcher_note": "発注の「断交後も建物が残った大使館」に直接合致する候補。断交・国交回復の正確な経緯はkoetsu工程での裏取りが必要。"
+        },
+        {
+          "cand_id": "arc-02",
+          "source_api": "google_places",
+          "source_id": "ChIJOdzGyXsBjj8RpuCYflB3pec",
+          "title": "旧アメリカ合衆国大使館(テヘラン)",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "Tehran Province, Tehran, District 6, Taleqani St, No. 1727 イラン",
+            "primary_type": "博物館",
+            "background_note": "1979-80年の在テヘラン米国大使館人質事件を経て米国・イランが国交を断絶。建物は現存し、現在は博物館として公開されているとされる(通称「スパイの巣」。詳細な沿革は要確認)。"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh9X8eyvV_Cp1AhWa8_4hPsA9PnzKhGboeKAzNKCZyhov7KSeNTUmvV1_L5BUNOSXkpRXAHyHwyqBL5bYLKtaLih-rB3NIq_MfaAdaR74IetUWDpbfM2bFJ2_bJBS3xLjDqDKLOhw=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "Miki Tsuda", "uri": "https://maps.google.com/maps/contrib/111783943590499071213" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=16691878781523648678&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-29T00:08:09+00:00" },
+          "researcher_note": "断交後の建物転用例として発注に強く合致。博物館化の経緯の裏取りはkoetsu工程で。"
+        },
+        {
+          "cand_id": "arc-03",
+          "source_api": "google_places",
+          "source_id": "ChIJSzooAZbERT4REjPRRmbsj84",
+          "title": "サウジアラビア大使館(ドーハ)",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "Diplomatic Area, Diplomatic St, Doha, カタール",
+            "primary_type": "",
+            "background_note": "2017年のカタール外交危機でサウジアラビアがカタールと国交を断絶した際に閉鎖(2021年に関係修復)。断絶期間中も建物自体は現地に残ったとされる。一時的な断絶である点は発注の『不可逆な断絶』の趣旨と距離があるかもしれない。"
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=14884375217501713170&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-29T00:08:09+00:00" },
+          "researcher_note": "画像なし(写真クレジット無し)。2021年に国交回復済みのため恒久的な断絶例ではない点に留意。"
+        },
+        {
+          "cand_id": "arc-04",
+          "source_api": "google_places",
+          "source_id": "ChIJ4wgJ-4TFRT4RoGi0Bt__QjE",
+          "title": "アラブ首長国連邦大使館(ドーハ)",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "North Beach, Doha, カタール",
+            "primary_type": "政府機関",
+            "background_note": "2017年のカタール外交危機でUAEがカタールと国交を断絶した際に閉鎖(2021年に関係修復)。arc-03と同じ事案の別事例。"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh8_FqCEjo7NnFSno831wgSYEY0P3yarZMSgAdpF0vv3sjI5GvSKnf9FBkV6zEojJuKT5Rxd2PsPko0-e2xe6H1ZAiod9ero6LU3vGpnDgOQgIxi2KYxpyvB1KeD6MiXGKZt6g=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "Pedro Alejandro Cervantes Porcel", "uri": "https://maps.google.com/maps/contrib/107026351141789010105" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=3549680789676648608&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-29T00:08:09+00:00" },
+          "researcher_note": "arc-03と同じく一時的断絶の事例。"
+        },
+        {
+          "cand_id": "arc-05",
+          "source_api": "google_places",
+          "source_id": "ChIJwRziA1PDRT4RW7vJ2s1mTvo",
+          "title": "エジプト大使館(ドーハ)",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "New Onzia, Doha, カタール",
+            "primary_type": "大使館",
+            "background_note": "2017年のカタール外交危機でエジプトがカタールと国交を断絶した際に閉鎖(2021年に関係修復)。arc-03/arc-04と同じ事案の別事例。"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiMVAPOYiot3VwWmSu1KiGTQEk6TzacsZ1DwJ0TEge33717vBxsB4m5I4f_rC8S0wWZ4PYb3ielvRUnt5aTBiErh-GD6S3Kbeohu-vA6ALFhc449li-ZATcgSrIW4gKWZMqEEDxKQ=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "mahmoud reda", "uri": "https://maps.google.com/maps/contrib/110258778334539759773" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=18036466591990397787&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-29T00:08:09+00:00" },
+          "researcher_note": "arc-03/arc-04と同じく一時的断絶の事例。"
+        }
+      ]
+    },
+    {
+      "genre": "music",
+      "candidates": [
+        {
+          "cand_id": "mus-01",
+          "source_api": "itunes",
+          "source_id": "1452235823",
+          "title": "H.M.S. Pinafore",
+          "creator": "Gilbert & Sullivan(ドイリー・カート・オペラ・カンパニー)",
+          "year": 1959,
+          "publisher": "Decca Music Group Limited",
+          "meta": {
+            "trackCount": 25,
+            "collectionViewUrl": "https://music.apple.com/jp/album/gilbert-sullivan-h-m-s-pinafore/1452235823?uo=4",
+            "background_note": "作詞ギルバートと作曲サリヴァンは1890年の『絨毯の諍い』と呼ばれる契約・報酬をめぐる訴訟で絶縁状態となったが、それ以前の共作歌劇は現在まで『Gilbert & Sullivan』の共同名義のまま流通し続けている。"
+          },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/3e/04/fa/3e04fa6d-f150-37a0-87ef-bc65ce3095bb/00028947363828.rgb.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [
+            { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/gilbert-sullivan-h-m-s-pinafore/1452235823?uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-29T00:08:13+00:00" },
+          "researcher_note": "のちに絶縁した共作者名義がそのまま流通する発注趣旨に合致する一例。絶縁の経緯の裏取りはkoetsu工程で。"
+        },
+        {
+          "cand_id": "mus-02",
+          "source_api": "itunes",
+          "source_id": "1452574330",
+          "title": "The Mikado",
+          "creator": "Gilbert & Sullivan(ドイリー・カート・オペラ・カンパニー, ロイヤル・フィルハーモニー管弦楽団)",
+          "year": 1973,
+          "publisher": "Decca Music Group Limited",
+          "meta": {
+            "trackCount": 37,
+            "collectionViewUrl": "https://music.apple.com/jp/album/gilbert-sullivan-the-mikado/1452574330?uo=4",
+            "background_note": "mus-01と同じギルバート&サリヴァンの共作歌劇。1890年の絶縁後も同名義での上演・録音が継続している。"
+          },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/83/c3/6b/83c36b94-33bb-2610-3cd4-cbe6f3b51fb0/00028947364429.rgb.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [
+            { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/gilbert-sullivan-the-mikado/1452574330?uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-29T00:08:13+00:00" },
+          "researcher_note": "mus-01の代替候補。"
+        },
+        {
+          "cand_id": "mus-03",
+          "source_api": "itunes",
+          "source_id": "1452240882",
+          "title": "The Pirates of Penzance",
+          "creator": "Gilbert & Sullivan(ドイリー・カート・オペラ・カンパニー, イシドール・ゴッドフリー, ロイヤル・フィルハーモニー管弦楽団)",
+          "year": 1968,
+          "publisher": "Decca Music Group Limited",
+          "meta": {
+            "trackCount": 40,
+            "collectionViewUrl": "https://music.apple.com/jp/album/gilbert-sullivan-the-pirates-of-penzance/1452240882?uo=4",
+            "background_note": "mus-01/mus-02と同じギルバート&サリヴァンの共作歌劇。"
+          },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/01/6f/86/016f867d-25dd-ad82-482b-b775cccbdaa3/00028947365020.rgb.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [
+            { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/gilbert-sullivan-the-pirates-of-penzance/1452240882?uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-29T00:08:13+00:00" },
+          "researcher_note": "mus-01の代替候補。"
+        },
+        {
+          "cand_id": "mus-04",
+          "source_api": "itunes",
+          "source_id": "1441164426",
+          "title": "Abbey Road (Remastered)",
+          "creator": "ビートルズ(Lennon-McCartney)",
+          "year": 1969,
+          "publisher": "Calderstone Productions Limited / Apple Corps Limited",
+          "meta": {
+            "trackCount": 19,
+            "collectionViewUrl": "https://music.apple.com/jp/album/abbey-road-remastered/1441164426?uo=4",
+            "background_note": "1970年にマッカートニーがアップル・コア社の解消を求めて提訴し、ビートルズは正式に契約関係を解消したが、収録曲は現在も『Lennon-McCartney』共同名義のまま流通し続けている。"
+          },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/df/db/61/dfdb615d-47f8-06e9-9533-b96daccc029f/18UMGIM31076.rgb.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [
+            { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/abbey-road-remastered/1441164426?uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-29T00:08:13+00:00" },
+          "researcher_note": "契約解消後も共同名義が残る発注趣旨に合致する一例。訴訟の経緯の裏取りはkoetsu工程で。"
+        },
+        {
+          "cand_id": "mus-05",
+          "source_api": "itunes",
+          "source_id": "1441164495",
+          "title": "Let It Be",
+          "creator": "ビートルズ(Lennon-McCartney)",
+          "year": 1970,
+          "publisher": "Calderstone Productions Limited / Apple Corps Ltd.",
+          "meta": {
+            "trackCount": 14,
+            "collectionViewUrl": "https://music.apple.com/jp/album/let-it-be/1441164495?uo=4",
+            "background_note": "mus-04と同じくビートルズ解散直後にリリースされたアルバム。解散・契約解消後も『Lennon-McCartney』名義のまま流通している。"
+          },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ae/98/4c/ae984c7a-cd06-a7cd-e8bf-32cb15ba698d/00602567705475.rgb.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [
+            { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/let-it-be/1441164495?uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-29T00:08:13+00:00" },
+          "researcher_note": "mus-04の代替候補。解散発表とほぼ同時期のリリースである点で発注に近い。"
+        }
+      ]
+    },
+    {
+      "genre": "restaurant",
+      "candidates": [
+        {
+          "cand_id": "rst-01",
+          "source_api": "google_places",
+          "source_id": "ChIJdZFNUxPnAGARewk2xIG6bR0",
+          "title": "551蓬莱 本店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "大阪府大阪市中央区難波３丁目６−３",
+            "primary_type": "中華料理店",
+            "background_note": "1945年創業の『蓬莱』は1965年の経営権をめぐる争いを経て『551蓬莱』と『蓬莱本館』(rst-02)の別法人に分裂したとされる。両社は現在も隣接地で豚まんを商うが法人としては無関係(詳細な経緯は要確認)。"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiwtjITgvt0cGqNZMTG1ktqoASsOTtDupZLyl3j7qv-zC7mvhtUYBH6rIKOpQ9kuv4DDbdbGM7m11vnmUW7_7vbEZzqFpp7RbfeiY9xDX-SoYC9fube71Poav4DmkkNM9I61ppI7Z6UuaQD=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "Yang T.C.", "uri": "https://maps.google.com/maps/contrib/105235040510465711825" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=2120556066066794875&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-29T00:08:11+00:00" },
+          "researcher_note": "rst-02と対で、分裂後も同じ技術(豚まん)の痕跡が残る実例として提示。本家/分家どちらに当たるかは要確認。"
+        },
+        {
+          "cand_id": "rst-02",
+          "source_api": "google_places",
+          "source_id": "ChIJZVoAUxPnAGARGOoFxqmeIvI",
+          "title": "蓬莱本館",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "大阪府大阪市中央区難波３丁目６−１",
+            "primary_type": "中華料理店",
+            "background_note": "rst-01と同じ『蓬莱』の1965年分裂による別法人。隣接する立地で現在も営業を続けているとされる(詳細な経緯は要確認)。"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhvfdqA-_dDIkXFahvbTEwijS5lERa5wgSRb7e5A_hOVkcU1GlXEaV87LZBQkrjHP8wxuGUi03CgU38HnwFb2a2rb099wLOsryl-TzoxCzfOBaASWoDfG-FG9n7x1Dk5ZQiUjEt=s4800-w605",
+            "source": "google-places",
+            "attributions": [
+              { "name": "蓬莱本館", "uri": "https://maps.google.com/maps/contrib/103831870224738526250" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=17447682358395660824&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-29T00:08:11+00:00" },
+          "researcher_note": "rst-01の対。発注の『本家と縁を切った店』に該当しうる候補。"
+        },
+        {
+          "cand_id": "rst-03",
+          "source_api": "google_places",
+          "source_id": "ChIJjVFBw76QGGAR0UrweCqF6aM",
+          "title": "珍来総本店直営 八潮ドライブイン店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "埼玉県八潮市八條１５１２−１",
+            "primary_type": "中華料理店",
+            "background_note": "『珍来』は戦前の千葉で始まったのれん分けの屋号。『総本店直営』を名乗るこの店は本部直営の店舗であり、rst-04のような独立経営店と対になる(店舗ごとの契約形態の詳細は要確認)。"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whx-mwCMMMRY_3w7oHwULPI2_i3eVcjFEvMQcWNrlBhyvUIExoIkKTb99L0Mfv4Z66cauDwKhxxFe33uUyfTdkbfw0RfCmVU7a1NPMdZT49X0JEbSknrtVVfIDiy04r_OPuygsy=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "Masaki de L", "uri": "https://maps.google.com/maps/contrib/109822065502614260302" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=11811117915219970769&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-29T00:08:11+00:00" },
+          "researcher_note": "rst-04との対比用。直営店そのものは発注の『縁を切った店』には該当しない可能性がある。"
+        },
+        {
+          "cand_id": "rst-04",
+          "source_api": "google_places",
+          "source_id": "ChIJUdf1VfODGGAR3NrHlrCtqlQ",
+          "title": "珍来 紙敷店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "千葉県松戸市紙敷１１９",
+            "primary_type": "中華料理店",
+            "background_note": "『総本店直営』を名乗らない独立経営の『珍来』店舗。のれん分けにより屋号と製法を継承しつつ、現在は本部と資本・契約関係を持たない独立店とされる(経緯の詳細は要確認)。"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wikx8V7crRoBFM_wI4pYRayjAPwa0uiOs_9aSWop-xCDQTxJSBfABJSTPN7Jf1Ch8bD8tlSnsl6G-wEG0_l3BpSj2XJOX2M7uIXWA0sE2fJrD8zLqkECQDATsSYKhTDHGqhiJMKog=s4800-w960",
+            "source": "google-places",
+            "attributions": [
+              { "name": "珍来 紙敷店", "uri": "https://maps.google.com/maps/contrib/114176185311537512955" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=6100879619182287580&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-29T00:08:11+00:00" },
+          "researcher_note": "のれん分け後に本部との契約関係を持たず屋号・技術のみ継承する発注趣旨に合致しうる候補。"
+        },
+        {
+          "cand_id": "rst-05",
+          "source_api": "google_places",
+          "source_id": "ChIJ_WHclQeMGGAREzQD2s27dvg",
+          "title": "札幌ラーメン どさん子 大手町店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "東京都千代田区大手町１丁目６−１ 大手町ビルヂング 階２４３区 B２",
+            "primary_type": "ラーメン屋",
+            "background_note": "『どさん子』は1965年札幌発祥ののれん分けチェーン。かつての本部会社の経営状況変化を経て、各店が独立採算で屋号・製法を継続使用しているとされる(本部との契約関係の現状は店舗ごとに異なり要確認)。"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgKpefFSrUWS7533NoCtbJ0gstA9NQ31wvsGzPzpupABwO7df5Gx6tTWWzeUmHabggBzBsN32Q7O2uy3tLXWY2N3gkVJJ8MfszeTwIeK61thry3202AYWB3WwEJKRVDnH2YtdU9=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "札幌ラーメン どさん子 大手町店", "uri": "https://maps.google.com/maps/contrib/111758946419704420044" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=17903703861458318355&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-29T00:08:11+00:00" },
+          "researcher_note": "rst-06の代替候補。個別店舗の契約沿革は別途確認が必要。"
+        },
+        {
+          "cand_id": "rst-06",
+          "source_api": "google_places",
+          "source_id": "ChIJi-vLAy-BImARSOv6Jm8qRdA",
+          "title": "どさん子ラーメン 八千代台店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "千葉県八千代市八千代台東１丁目５−３",
+            "primary_type": "ラーメン屋",
+            "background_note": "rst-05と同じ『どさん子』のれん分けチェーンの一店舗。"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiGmuNjM-WI8k8XbQJDxDudClCDpQ5YbRVqtd1wrrhoZ0MlbDptafEDxx8RfoifAOoL1C0BUFqoxod9frrave1jpGOw2tX9OPO_NMIRijoIJSyVbv8folBTp831Kl6qsIzwako=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "Megumi SANADA", "uri": "https://maps.google.com/maps/contrib/117513157787879201885" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=15007447990165760840&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-29T00:08:11+00:00" },
+          "researcher_note": "rst-05の代替候補。"
+        }
+      ]
+    }
+  ],
+  "ng": []
+}
