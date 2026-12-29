@@ -1,0 +1,203 @@
+{
+  "vol": 138,
+  "genres": [
+    {
+      "genre": "music",
+      "candidates": [
+        {
+          "cand_id": "mus-01",
+          "source_api": "itunes",
+          "source_id": "1444329500",
+          "title": "Beethoven: Symphony No. 9",
+          "creator": "小澤征爾, 三宅理恵, 藤村実穂子, 福井敬, マルクス・エイヒェ, 東京オペラシンガーズ & 水戸室内管弦楽団",
+          "year": 2018,
+          "publisher": "Decca Music Group Limited",
+          "meta": { "trackCount": 11, "primaryGenreName": "クラシック" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/17/b6/07/17b6078b-24f4-25e5-8a4a-3b9d67471435/18UMGIM46090.rgb.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/beethoven-symphony-no-9/1444329500?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-29T21:44:01+00:00" },
+          "researcher_note": "小澤征爾指揮、日本の楽団・歌手による第九の録音。歳末恒例の第九演奏という発注の型に合う。"
+        },
+        {
+          "cand_id": "mus-02",
+          "source_api": "itunes",
+          "source_id": "1440743071",
+          "title": "Beethoven: Symphony No. 9",
+          "creator": "ベルリン・フィルハーモニー管弦楽団 & ヘルベルト・フォン・カラヤン",
+          "year": 1984,
+          "publisher": "Deutsche Grammophon GmbH, Berlin",
+          "meta": { "trackCount": 5, "primaryGenreName": "クラシック" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ce/c6/9e/cec69efe-daa4-b308-905d-ec43844202e4/00028943900621.rgb.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/beethoven-symphony-no-9/1440743071?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-29T21:44:01+00:00" },
+          "researcher_note": "カラヤン&ベルリン・フィルによる第九の定番録音。年末演奏の基準盤として比較対象になりうる。"
+        },
+        {
+          "cand_id": "mus-03",
+          "source_api": "itunes",
+          "source_id": "1161363876",
+          "title": "Beethoven: Symphony No. 9",
+          "creator": "アンドレア・バッティストーニ & 東京フィルハーモニー交響楽団",
+          "year": 2016,
+          "publisher": "Nippon Columbia Co., Ltd. / NIPPONOPHONE",
+          "meta": { "trackCount": 4, "primaryGenreName": "クラシック" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ac/58/d2/ac58d210-8fbe-c88c-7757-8498b48f424f/COGQ-96.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/beethoven-symphony-no-9/1161363876?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-29T21:44:01+00:00" },
+          "researcher_note": "東京フィルハーモニー交響楽団という国内オーケストラによる第九。年末恒例演奏の担い手として近い。"
+        },
+        {
+          "cand_id": "mus-04",
+          "source_api": "itunes",
+          "source_id": "1452263302",
+          "title": "Beethoven: Symphony No. 9 \"Choral\"",
+          "creator": "サイトウ・キネン・オーケストラ & 小澤征爾",
+          "year": 2002,
+          "publisher": "Decca Music Group Limited",
+          "meta": { "trackCount": 8, "primaryGenreName": "クラシック" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/81/07/d2/8107d2f4-47ce-dc1b-ed50-6d78fe7e9457/00028948222544.rgb.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/beethoven-symphony-no-9-choral/1452263302?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-29T21:44:01+00:00" },
+          "researcher_note": "小澤征爾指揮、サイトウ・キネン・オーケストラによる第九。国内楽団の年末演奏の型に合う一枚。"
+        },
+        {
+          "cand_id": "mus-05",
+          "source_api": "itunes",
+          "source_id": "396063547",
+          "title": "ベートーヴェン: 交響曲第9番",
+          "creator": "小林研一郎 & 日本フィルハーモニー交響楽団",
+          "year": 2000,
+          "publisher": "Octavia Records Inc.",
+          "meta": { "trackCount": 4, "primaryGenreName": "クラシック" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3b/a9/9b/3ba99bf8-7f8d-f0d9-d586-1abd7f531314/4526977000141.png/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/%E3%83%99%E3%83%BC%E3%83%88%E3%83%BC%E3%83%B4%E3%82%A7%E3%83%B3-%E4%BA%A4%E9%9F%BF%E6%9B%B2%E7%AC%AC9%E7%95%AA/396063547?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-29T21:44:34+00:00" },
+          "researcher_note": "小林研一郎指揮、日本フィルハーモニー交響楽団による第九。国内楽団の歳末演奏の代表例になりうる。"
+        },
+        {
+          "cand_id": "mus-06",
+          "source_api": "itunes",
+          "source_id": "206122074",
+          "title": "Beethoven: Symphony No. 9",
+          "creator": "バイロイト祝祭合唱団, バイロイト祝祭管弦楽団, エリザベート・ヘンゲン, エリザベート・シュワルツコップ, ハンス・ホップ, オットー・エーデルマン & ヴィルヘルム・フルトヴェングラー",
+          "year": 2006,
+          "publisher": "Naxos",
+          "meta": { "trackCount": 11, "primaryGenreName": "クラシック" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/39/56/06/395606f9-1b79-15ae-5f03-f733b236a170/mzi.ljfknnhz.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/beethoven-symphony-no-9/206122074?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-29T21:44:34+00:00" },
+          "researcher_note": "フルトヴェングラー指揮の歴史的録音(1951年、再発2006年)。年末第九の由来を遡る比較対象として挙げる。"
+        }
+      ]
+    },
+    {
+      "genre": "restaurant",
+      "candidates": [
+        {
+          "cand_id": "res-01",
+          "source_api": "google_places",
+          "source_id": "ChIJQ3MESwOMGGARX99d47o0V6k",
+          "title": "神田まつや 本店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒101-0041 東京都千代田区神田須田町１丁目１３", "primary_type": "レストラン" },
+          "image": { "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi5dwkuky1df6TRyklgkUOJ5frkKTCA0dajrEpI-Gjxc1bvVzXJPBDrsYQ9zbrarEeazoz1C3LosshcDZ-U-u0IgQzjYLgMNnY2UCcE11PI37fzf8r4O5eI_Dmfca_oNDSZvJXF=s4800-w1200", "source": "google-places", "attributions": [ { "name": "日光キスゲ", "uri": "https://maps.google.com/maps/contrib/105453631387866813192" } ] },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=12202279692666789727&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-29T21:44:43+00:00" },
+          "researcher_note": "神田須田町の老舗蕎麦屋。所在地・実在はPlacesで確認済みだが、ツケ払い継続の有無はPlacesデータにはなく未確認。"
+        },
+        {
+          "cand_id": "res-02",
+          "source_api": "google_places",
+          "source_id": "ChIJLdahUAKMGGARGvh2ZkEcx8c",
+          "title": "神田 尾張屋 本店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒101-0041 東京都千代田区神田須田町１丁目２４−７", "primary_type": "レストラン" },
+          "image": { "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiMkuWlyYxe6Bt-2X61x7VoBpPRxz_ZjNljGtizJja4nfF_o7SMfQazpFQZ-YUqXu6xqNGw2VYjCIHWXBMz__oIrOpEWVrUn7rYjRsNDUHyjAgrj6z1HwJ31JgaIMgpsVr6M7q-=s4800-w1200", "source": "google-places", "attributions": [ { "name": "Shigeko ISHIHARA", "uri": "https://maps.google.com/maps/contrib/116910741957027177816" } ] },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=14395505801130604570&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-29T21:44:43+00:00" },
+          "researcher_note": "神田須田町の老舗蕎麦屋。所在地・実在はPlacesで確認済みだが、ツケ払い継続の有無はPlacesデータにはなく未確認。"
+        },
+        {
+          "cand_id": "res-03",
+          "source_api": "google_places",
+          "source_id": "ChIJLy_B0U-JGGARz9GeTk7MajA",
+          "title": "人形町今半 人形町本店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒103-0013 東京都中央区日本橋人形町２丁目９−１２", "primary_type": "和食店" },
+          "image": { "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiNosJCTaObjgpw2FI_92cBdvAfK8njqaxeRNBZ4EuzM86qeCWKYkYpTSodoF5PPl2lfF4Qe4BGTv1LAh6viRgxtMYN9ya6rZ73uSuJigFFc1HkT-HIlGvmWCske5fLpRx-I9IqH4YewRk=s4800-w1200", "source": "google-places", "attributions": [ { "name": "人形町今半 人形町本店", "uri": "https://maps.google.com/maps/contrib/117902896536346256085" } ] },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=3488825498050417103&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-29T21:44:43+00:00" },
+          "researcher_note": "日本橋人形町のすき焼き老舗。所在地・実在はPlacesで確認済みだが、ツケ払い継続の有無はPlacesデータにはなく未確認。"
+        },
+        {
+          "cand_id": "res-04",
+          "source_api": "google_places",
+          "source_id": "ChIJiduS1U-JGGARr0XI-XOSodw",
+          "title": "すき焼割烹 日山",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒103-0013 東京都中央区日本橋人形町２丁目５−１", "primary_type": "レストラン" },
+          "image": { "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjXKwwOsci9HEghoML6awmfPRMG4hiAkaGvI8ohRVB2KuoLmlHBopU8cqfiMLgt3pCQCr6SJHHO1-DWcoibL7jIaIm7uydP1uGF7_jgA2OGQkbf4myE5FER6gECx8nGCic5DFL_cbaAEBtI=s4800-w1200", "source": "google-places", "attributions": [ { "name": "すき焼割烹 日山", "uri": "https://maps.google.com/maps/contrib/100554925144867297066" } ] },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=15898149186404107695&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-29T21:44:43+00:00" },
+          "researcher_note": "日本橋人形町のすき焼き割烹。所在地・実在はPlacesで確認済みだが、ツケ払い継続の有無はPlacesデータにはなく未確認。"
+        },
+        {
+          "cand_id": "res-05",
+          "source_api": "google_places",
+          "source_id": "ChIJZZRwk-2OGGARX2mMuPGhmPc",
+          "title": "土手の伊勢屋",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒111-0021 東京都台東区日本堤１丁目９−２", "primary_type": "和食店" },
+          "image": { "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgKF223-h-aNBDQAu9puY_NGmbd6rKGtrFopdIGdZ5kaQLS5qAWeWGPNft7xbgFMUr6uL_8K_Ivydxg3lU3km6yGtP3w3ubyD_MjsY-voLJ15etbqqvf0tcWvqZl2Mw9Km9W0rHxQ=s4800-w1200", "source": "google-places", "attributions": [ { "name": "土手の伊勢屋", "uri": "https://maps.google.com/maps/contrib/118314769634586915497" } ] },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=17841187983383619935&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-29T21:44:43+00:00" },
+          "researcher_note": "台東区日本堤(吉原大門前)の老舗天ぷら屋。所在地・実在はPlacesで確認済みだが、ツケ払い継続の有無はPlacesデータにはなく未確認。"
+        },
+        {
+          "cand_id": "res-06",
+          "source_api": "google_places",
+          "source_id": "ChIJr3knVhCMGGARzV5mJJqG8_c",
+          "title": "天麩羅 はちまき",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒101-0051 東京都千代田区神田神保町１丁目１９", "primary_type": "和食店" },
+          "image": { "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiyGocE6ukLRbhWN7MoZ1OqmgEEnE0DP4PL9FuyzApkD-S3xd31FTQ7-tO558mnREDCuNbcIEbhif5fhTtN6FBfR5N5IwvN4Vfskp3PqVpB8xtcz1E909d-pzIwjTRIEtTd7GKwuba_GqzH=s4800-w1200", "source": "google-places", "attributions": [ { "name": "梅", "uri": "https://maps.google.com/maps/contrib/116895550169341939027" } ] },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=17866772143302663885&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-29T21:44:43+00:00" },
+          "researcher_note": "神保町の老舗天ぷら屋。所在地・実在はPlacesで確認済みだが、ツケ払い継続の有無はPlacesデータにはなく未確認。"
+        },
+        {
+          "cand_id": "res-07",
+          "source_api": "google_places",
+          "source_id": "ChIJdWW3d0aJGGARlixSShBWQyA",
+          "title": "浜町かねこ",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒103-0007 東京都中央区日本橋浜町３丁目７−３", "primary_type": "レストラン" },
+          "image": { "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi_OKq2PInQ6gfUw3jslawzj-BwQpBNFP5sKOZjjKstCCXgLit-aJkUUO3mln4jKaWNP8jkhB9dOPgn8dhxQXrThn4T-UbxUsgg-a0dRwPytXf3H1U224iZXKTfCk_uQnRkLfnR=s4800-w1200", "source": "google-places", "attributions": [ { "name": "sashie veltrie", "uri": "https://maps.google.com/maps/contrib/105547243876262648882" } ] },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=2324796460619672726&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-29T21:44:43+00:00" },
+          "researcher_note": "日本橋浜町の老舗飲食店。所在地・実在はPlacesで確認済みだが、ツケ払い継続の有無はPlacesデータにはなく未確認。"
+        }
+      ]
+    }
+  ],
+  "ng": [
+    {
+      "hacchu": "大晦日の掛取りを題材にした古典落語(『掛取万歳』など)の全集・文庫本から一点選び、一括清算という深刻な行為が滑稽噺に仕立てられる側面を書いてほしい。",
+      "reason": "API障害: NDLサーチ(https://ndlsearch.ndl.go.jp/api/opensearch)が終始HTTP 503 Service Temporarily Unavailableを返し続け(クエリ『掛取万歳』『古典落語』『落語』『落語全集』で複数回リトライしたが全て503)、候補のISBNを得られずopenBD照合に進めなかった。"
+    }
+  ]
+}

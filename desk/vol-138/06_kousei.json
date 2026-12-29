@@ -1,0 +1,38 @@
+{
+  "vol": 138,
+  "machine": {
+    "genko_match": true,
+    "links_ok": true,
+    "html_ok": true,
+    "pr_labels_ok": true,
+    "okuzuke_ok": true,
+    "url_status": [
+      {
+        "url": "https://music.apple.com/jp/album/beethoven-symphony-no-9/1444329500?uo=4",
+        "status": 200
+      },
+      {
+        "url": "https://maps.google.com/?cid=12202279692666789727&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+        "status": 200
+      }
+    ]
+  },
+  "shiteki": [
+    {
+      "id": "P-01",
+      "location": "items[1](神田まつや 本店): h2・DATA欄「題名」vs 本文essay",
+      "severity": "minor",
+      "type": "表記統一",
+      "genzai": "h2・DATA欄「題名」は「神田まつや 本店」(まつやと本店の間にスペースあり)だが、essay本文では「角地に建つ神田まつや本店は、」(スペースなし)と表記されている",
+      "teisei": "見出し・DATA欄とessay本文のスペース有無を統一する(例: 本文側も「神田まつや 本店」とする)"
+    },
+    {
+      "id": "P-02",
+      "location": "奥付(okuzuke) colophon注記「book(落語全集)は…」の段落",
+      "severity": "minor",
+      "type": "表記統一",
+      "genzai": "「企画時の3ジャンルから本稿は2ジャンル(music・restaurant)で構成する。」(算用数字)",
+      "teisei": "「企画時の三ジャンルから本稿は二ジャンル(music・restaurant)で構成する。」(本文の数量は漢数字のため)"
+    }
+  ]
+}
