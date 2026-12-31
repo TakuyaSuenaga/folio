@@ -1,0 +1,275 @@
+{
+  "vol": 140,
+  "genres": [
+    {
+      "genre": "architecture",
+      "candidates": [
+        {
+          "cand_id": "arc-01",
+          "source_api": "google_places",
+          "source_id": "ChIJvYKiUgAr918RXHwpTGV3aOk",
+          "title": "復興公営住宅きらりうわの",
+          "creator": null,
+          "year": null,
+          "publisher": null,
+          "meta": {
+            "address": "日本、〒927-0054 石川県鳳珠郡穴水町上野イ−２３",
+            "primary_type": "集合住宅"
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=16818824085368306780&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-31T21:12:53+00:00" },
+          "researcher_note": "名称に「復興公営住宅」を含み、発注の恒久的災害公営住宅に近いPlaces登録。写真なし。竣工年・規模はレスポンスに無く不明"
+        },
+        {
+          "cand_id": "arc-02",
+          "source_api": "google_places",
+          "source_id": "ChIJO97_agAr918RXG1b4HAeHLs",
+          "title": "キラリうわの",
+          "creator": null,
+          "year": null,
+          "publisher": null,
+          "meta": {
+            "address": "日本、〒927-0054 石川県鳳珠郡穴水町上野い−１２",
+            "primary_type": "団地/共同住宅"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WidHgJBsWNsh-sdmyNe0L4e3z3XGg5zAyxF-9XxdHcoGI9i4h3Wf_gcLAJST423HNglLPIm7YmM_3fvizqDpz3gnyb86usIQm43pgZwVdYxGOqzpoE0YQkutqvsEbI9P3pqD2MFAwNMXfry=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "富士進", "uri": "https://maps.google.com/maps/contrib/106145019556694794635" } ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=13482684854589680988&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-31T21:12:53+00:00" },
+          "researcher_note": "arc-01と同じ穴水町上野地区・近接住所の別Places登録(place_id相違、番地表記が「イ−２３」対「い−１２」)。同一団地内の別棟または登録重複の可能性があり、エディターの確認が要る。写真・クレジットあり"
+        },
+        {
+          "cand_id": "arc-03",
+          "source_api": "google_places",
+          "source_id": "ChIJR_xXTAAv8V8R1xyN9F6bOt0",
+          "title": "輪島市応急仮設住宅(健康ふれあい広場)",
+          "creator": null,
+          "year": null,
+          "publisher": null,
+          "meta": {
+            "address": "日本、〒928-0001 石川県輪島市河井町１６−１ １",
+            "primary_type": "団地/共同住宅",
+            "housing_type": "応急仮設住宅(恒久ではない)"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgbRfH17V2QEN7yMMIMJPlnyBYG5fSVImmxTpk3V2IjofrQh3XKa9ZgMDnc84mmG81OQbG-tFRSqRT7OYVVOPgzerUNNGejcjh20vuQ_24LSw1jVRZTEvDUbK8KT6mqb2dbhFfI=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "chan masa", "uri": "https://maps.google.com/maps/contrib/108611997548144773178" } ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=15941224663163411671&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-31T21:12:53+00:00" },
+          "researcher_note": "名称が応急仮設住宅であり発注の『恒久的』要件を満たさない。仮設との対比材料として参考収集"
+        },
+        {
+          "cand_id": "arc-04",
+          "source_api": "google_places",
+          "source_id": "ChIJJaUwMwC19l8RCWLQMjPRaMY",
+          "title": "珠洲市応急仮設住宅(正院団地跡地)",
+          "creator": null,
+          "year": null,
+          "publisher": null,
+          "meta": {
+            "address": "日本、〒927-1206 石川県珠洲市正院町正院１８−８８−１",
+            "primary_type": "住宅団地",
+            "housing_type": "応急仮設住宅(恒久ではない)"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjJioNM7jKwqu81cCy8uxdIyQ0SJ4l39M_HBYe2AF9xO0B8_Im4J5qVWJV1iD2JmqTPiaWh8RcrZK-oVPgl0_ITOXVkJaYWFBu5mlahICi_it2Em6_HVw3uRx4lPrU9Bp84gAQ=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "Warot an (わろたん)", "uri": "https://maps.google.com/maps/contrib/101442649445247954778" } ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=14296907034913694217&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-31T21:12:53+00:00" },
+          "researcher_note": "名称が応急仮設住宅であり発注の『恒久的』要件を満たさない。仮設との対比材料として参考収集"
+        },
+        {
+          "cand_id": "arc-05",
+          "source_api": "google_places",
+          "source_id": "ChIJf2AaIgA9918R3rrwGdvjZQw",
+          "title": "七尾市応急仮設住宅(万行第１団地)",
+          "creator": null,
+          "year": null,
+          "publisher": null,
+          "meta": {
+            "address": "日本、〒926-0017 石川県七尾市万行２丁目１９２",
+            "primary_type": "団地/共同住宅",
+            "housing_type": "応急仮設住宅(恒久ではない)"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg4hbGfWVMa7Q0EqYR0EKkZFvYo7zy8vSsmZNKMWUfD7326WBlwOYmdxbA5pQN2TaOrZ4JG0SvsbNWM3uErvNn7NfIx4vFts2oz_iYsTjV0KvsqYKk221C1f86svraM1PYHNHNj=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "入江沢", "uri": "https://maps.google.com/maps/contrib/112890867889077515120" } ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=893370631275461342&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-31T21:12:53+00:00" },
+          "researcher_note": "名称が応急仮設住宅であり発注の『恒久的』要件を満たさない。仮設との対比材料として参考収集"
+        },
+        {
+          "cand_id": "arc-06",
+          "source_api": "google_places",
+          "source_id": "ChIJ-Q_PKQAv8V8R801Rs8emc8o",
+          "title": "輪島市応急仮設住宅 山岸町第2・3団地(市⽴輪島病院南側広⼤農地)",
+          "creator": null,
+          "year": null,
+          "publisher": null,
+          "meta": {
+            "address": "日本、〒928-0024 石川県輪島市山岸町に−３７",
+            "primary_type": "団地/共同住宅",
+            "housing_type": "応急仮設住宅(恒久ではない)"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WguzLas2u_tWC4fi89VcTfkPAKjyZTGbn4r18lI_1-52w5OV9T3RbWjKF3kqotOK50_2xnHsymb6eqRwo0HENQg1Jo4HbD03yLx1rd6qVN4dT28sJf1-Ti55a5McvL9npwpDF0=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "池田勇也", "uri": "https://maps.google.com/maps/contrib/100059617387995737514" } ]
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=14588186994620321267&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-31T21:12:53+00:00" },
+          "researcher_note": "名称が応急仮設住宅であり発注の『恒久的』要件を満たさない。仮設との対比材料として参考収集"
+        },
+        {
+          "cand_id": "arc-07",
+          "source_api": "google_places",
+          "source_id": "ChIJ6w_KIwAz918RDoL0iZnkAx8",
+          "title": "志賀町応急仮設住宅とぎ第6団地(領家町所有地)",
+          "creator": null,
+          "year": null,
+          "publisher": null,
+          "meta": {
+            "address": "日本、〒925-0447 石川県羽咋郡志賀町富来領家町甲２９",
+            "primary_type": "団地/共同住宅",
+            "housing_type": "応急仮設住宅(恒久ではない)"
+          },
+          "links": [
+            { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=2234881188201529870&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-31T21:12:53+00:00" },
+          "researcher_note": "名称が応急仮設住宅であり発注の『恒久的』要件を満たさない。写真なし。仮設との対比材料として参考収集"
+        }
+      ]
+    },
+    {
+      "genre": "music",
+      "candidates": [
+        {
+          "cand_id": "mus-01",
+          "source_api": "itunes",
+          "source_id": "1452585129",
+          "title": "Mozart: Requiem, Coronation Mass",
+          "creator": "アグネス・バルツァ, ベルリン・フィルハーモニー管弦楽団, ヘルベルト・フォン・カラヤン & ヴェルナー・クレン",
+          "year": 2007,
+          "publisher": "Deutsche Grammophon",
+          "meta": { "primaryGenreName": "クラシック", "trackCount": 21 },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/39/ad/00/39ad002f-9af3-802a-0df1-030df29a6135/00028947771647.rgb.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/mozart-requiem-coronation-mass/1452585129?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-31T21:13:17+00:00" },
+          "researcher_note": "モーツァルト「レクイエム」。喪の典礼のために書かれた鎮魂曲の代表作"
+        },
+        {
+          "cand_id": "mus-02",
+          "source_api": "itunes",
+          "source_id": "1440771795",
+          "title": "Mozart: Requiem",
+          "creator": "ヘルベルト・フォン・カラヤン & ウィーン・フィルハーモニー管弦楽団",
+          "year": 1987,
+          "publisher": "Deutsche Grammophon",
+          "meta": { "primaryGenreName": "クラシック", "trackCount": 14 },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/a9/a8/da/a9a8da6b-39e9-3c91-19b1-e397f0c466aa/00028943902328.rgb.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/mozart-requiem/1440771795?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-31T21:13:17+00:00" },
+          "researcher_note": "モーツァルト「レクイエム」。カラヤン&ウィーン・フィル盤"
+        },
+        {
+          "cand_id": "mus-03",
+          "source_api": "itunes",
+          "source_id": "1440758295",
+          "title": "Mozart: Requiem",
+          "creator": "スウェーデン放送合唱団, ベルリン・フィルハーモニー管弦楽団 & クラウディオ・アバド",
+          "year": 1999,
+          "publisher": "Deutsche Grammophon",
+          "meta": { "primaryGenreName": "クラシック", "trackCount": 16 },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ab/e6/b4/abe6b45f-990d-3a50-ead7-29fdd854fcfe/06UMGIM36351.rgb.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/mozart-requiem/1440758295?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-31T21:13:17+00:00" },
+          "researcher_note": "モーツァルト「レクイエム」。アバド&ベルリン・フィル盤"
+        },
+        {
+          "cand_id": "mus-04",
+          "source_api": "itunes",
+          "source_id": "1440767515",
+          "title": "Mozart: Requiem",
+          "creator": "エディット・マティス, ユリア・ハマリ, カール・ベーム, カール・リーダーブッシュ, ウィーン国立歌劇場合唱連盟, ヴィエスワフ・オフマン & ウィーン・フィルハーモニー管弦楽団",
+          "year": 1971,
+          "publisher": "Deutsche Grammophon",
+          "meta": { "primaryGenreName": "クラシック", "trackCount": 12 },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/44/e1/a3/44e1a318-6bd1-59b0-55b6-74699ef15b9a/00028941355324.rgb.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/mozart-requiem/1440767515?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-31T21:13:17+00:00" },
+          "researcher_note": "モーツァルト「レクイエム」。ベーム&ウィーン・フィル盤"
+        },
+        {
+          "cand_id": "mus-05",
+          "source_api": "itunes",
+          "source_id": "734511819",
+          "title": "Verdi: Requiem",
+          "creator": "アントニオ・パッパーノ & サンタ・チェチーリア国立アカデミー管弦楽団",
+          "year": 2009,
+          "publisher": "EMI Records",
+          "meta": { "primaryGenreName": "クラシック", "trackCount": 22 },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/b0/ad/99/b0ad9957-990b-abd9-671e-93bbb5f8933f/5099969893650_1417x1417_300dpi.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/verdi-requiem/734511819?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-31T21:13:17+00:00" },
+          "researcher_note": "ヴェルディ「レクイエム」。作家マンゾーニの追悼のために書かれた鎮魂曲"
+        },
+        {
+          "cand_id": "mus-06",
+          "source_api": "itunes",
+          "source_id": "693717370",
+          "title": "Fauré: Requiem, Cantique de Jean Racine",
+          "creator": "パリ管弦楽団合唱団, パリ管弦楽団 & パーヴォ・ヤルヴィ",
+          "year": 2011,
+          "publisher": "Erato/Warner Classics",
+          "meta": { "primaryGenreName": "クラシック", "trackCount": 11 },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bf/60/e8/bf60e8e4-45d0-2515-f018-9c48ddcc1171/5099907092152_1425x1425_300dpi.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/faur%C3%A9-requiem-cantique-de-jean-racine/693717370?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-31T21:13:29+00:00" },
+          "researcher_note": "フォーレ「レクイエム」。死を穏やかな安息として描く鎮魂曲として知られる"
+        },
+        {
+          "cand_id": "mus-07",
+          "source_api": "itunes",
+          "source_id": "499204084",
+          "title": "フォーレ:レクイエム、他",
+          "creator": "国立リヨン管弦楽団 & エマニュエル・クリヴィヌ",
+          "year": 2010,
+          "publisher": "Nippon Columbia",
+          "meta": { "primaryGenreName": "クラシック", "trackCount": 12 },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/18/10/bf/mzi.yrkstpuc.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/%E3%83%95%E3%82%A9%E3%83%BC%E3%83%AC-%E3%83%AC%E3%82%AF%E3%82%A4%E3%82%A8%E3%83%A0-%E4%BB%96/499204084?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-31T21:13:29+00:00" },
+          "researcher_note": "フォーレ「レクイエム」。クリヴィヌ&リヨン国立管弦楽団盤"
+        }
+      ]
+    }
+  ],
+  "ng": [
+    {
+      "hacchu": "book: 能登半島地震から三年の時間経過を記録・検証するノンフィクションまたは手記を一件選ぶ",
+      "reason": "API障害。NDLサーチ(ndlsearch.ndl.go.jp)がopensearchエンドポイントで一貫してHTTP 503 Service Temporarily Unavailableを返した。クエリを変えた複数回の試行(「能登半島地震」「能登 復興」「能登 手記」単独クエリ含む)、および約90秒の間隔を空けた5回のリトライでも解消せず、API全体が応答不能だった"
+    }
+  ]
+}

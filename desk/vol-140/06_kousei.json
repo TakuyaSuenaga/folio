@@ -1,0 +1,46 @@
+{
+  "vol": 140,
+  "machine": {
+    "genko_match": true,
+    "genko_detail": {
+      "lead": true,
+      "items[0].essay": true,
+      "items[1].essay": true
+    },
+    "links_ok": true,
+    "links_detail": {
+      "present": {
+        "https://maps.google.com/?cid=16818824085368306780&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA": true,
+        "https://music.apple.com/jp/album/faur%C3%A9-requiem-cantique-de-jean-racine/693717370?uo=4": true
+      },
+      "unknown_external": [],
+      "unsafe_schemes": [],
+      "event_handlers": [],
+      "meta_refresh": false,
+      "css_external": []
+    },
+    "pr_labels_ok": true,
+    "html_ok": true,
+    "okuzuke_ok": true,
+    "url_status": [
+      {
+        "url": "https://maps.google.com/?cid=16818824085368306780&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+        "status": 200
+      },
+      {
+        "url": "https://music.apple.com/jp/album/faur%C3%A9-requiem-cantique-de-jean-racine/693717370?uo=4",
+        "status": 200
+      }
+    ]
+  },
+  "shiteki": [
+    {
+      "id": "P-01",
+      "location": "lead-wrap内「この三年目という閾値を、建築・音楽・書物の三点から読む特集。」",
+      "severity": "minor",
+      "type": "内容不一致",
+      "genzai": "この三年目という閾値を、建築・音楽・書物の三点から読む特集。",
+      "teisei": "書物ジャンルはNDLサーチAPI障害により候補ゼロで落稿し(colophon参照)、本号はarchitecture・musicの二点構成である。leadは三年前に企画した三点構成のまま未更新で、実際に存在しない『書物』と『三点』を読者に予告している。過去の部分成功号(vol-089「建築・音楽の二点から読む特集」等、確認した全20例)はいずれも落稿ジャンルをleadから外し件数も実数に揃えており、本号もそれに倣い『この三年目という閾値を、建築・音楽の二点から読む特集。』等、二点・落稿ジャンル名除去の表現に改めるべき"
+    }
+  ]
+}
