@@ -1,0 +1,34 @@
+{
+  "vol": 139,
+  "machine": {
+    "genko_match": true,
+    "links_ok": true,
+    "html_ok": true,
+    "pr_labels_ok": true,
+    "okuzuke_ok": true,
+    "url_status": [
+      {
+        "url": "https://maps.google.com/?cid=4821045585460678923&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+        "status": 200
+      },
+      {
+        "url": "https://music.apple.com/jp/album/beethoven-symphony-no-9/1444329500?uo=4",
+        "status": 200
+      },
+      {
+        "url": "https://maps.google.com/?cid=4799624521792605391&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+        "status": 200
+      }
+    ]
+  },
+  "shiteki": [
+    {
+      "id": "P-01",
+      "location": "items[2](総本家更科堀井 本店) DATA欄「address」行",
+      "severity": "minor",
+      "type": "表記統一",
+      "genzai": "東京都港区元麻布３丁目１１−４(全角数字・全角マイナス記号)",
+      "teisei": "東京都港区元麻布3丁目11-4(同項目内の〒106-0046は半角のため、丁目・番地も半角算用数字とハイフンに統一する)"
+    }
+  ]
+}

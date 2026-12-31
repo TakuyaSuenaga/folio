@@ -1,0 +1,492 @@
+{
+  "vol": 139,
+  "genres": [
+    {
+      "genre": "architecture",
+      "candidates": [
+        {
+          "cand_id": "arc-01",
+          "source_api": "google_places",
+          "source_id": "ChIJOZIpo5YJAWARC1FZv2rL50I",
+          "title": "大鐘楼",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒605-0062 京都府京都市東山区林下町",
+            "primary_type": "仏教寺院"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WimxO3h14uV351bHTJWwCUjZ6CZW5lSuAg_mcJBz55GcvoGy95-KiwyxpX4TAy8yyfirD8bMeV14sRjeSqCuAfzjhmoXp_UCkbMJe15RCmGf2QvhOS75BgbR3mP-gePuIln55E14vYcPwXN=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "AN*HF", "uri": "https://maps.google.com/maps/contrib/106646379471621882378" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=4821045585460678923&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-30T23:46:17+00:00" },
+          "researcher_note": "知恩院の鐘楼。検索語「鐘楼 除夜の鐘」でヒット。日本三大梵鐘の一つとされる大鐘を擁する。"
+        },
+        {
+          "cand_id": "arc-02",
+          "source_api": "google_places",
+          "source_id": "ChIJm4pNApo5AWARGFqHvtxevaE",
+          "title": "東大寺鐘楼",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒630-8211 奈良県奈良市雑司町４０６−１",
+            "primary_type": "仏教寺院"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgsRfZOlFQy_geRShMDjF5qH2zCi9ljFDGaoHc5TDkVW7ybNyhe3fA4hAeyai44hsnGS0fp0Md2AdCtwQPJOL_BcYSlDW8eKRqxxeF3vlKq0P0doJ-fzcVv-Uw5kjhkoO_OA0NSv2f8Z0Q=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "Patrick Chang", "uri": "https://maps.google.com/maps/contrib/112362538694231664162" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=11654575712887069208&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-30T23:46:17+00:00" },
+          "researcher_note": "東大寺の鐘楼(国宝)。検索語「東大寺 鐘楼」でヒット。"
+        },
+        {
+          "cand_id": "arc-03",
+          "source_api": "google_places",
+          "source_id": "ChIJD6-zCQCPGGAR7A92r07C3CI",
+          "title": "時の鐘",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒111-0032 東京都台東区浅草２丁目３−１",
+            "primary_type": "仏教寺院"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whsp7Qzgm8OHpXxIoX3umGPEEl1VchJU9_YwIJdzoLzurAq4DwfiAbF6SY3JH2p-jIeM9_TvMxAH7HmFwwyWjIrZRlOAaflhEGKJxLjYHPwJ4J-DHsEmO2fPQEPheZnLRelGgRoXcc3_KYP=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "AN*HF", "uri": "https://maps.google.com/maps/contrib/106646379471621882378" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=2512096335372881900&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-30T23:46:17+00:00" },
+          "researcher_note": "浅草寺境内の時の鐘。検索語「浅草寺 鐘楼」でヒット。"
+        },
+        {
+          "cand_id": "arc-04",
+          "source_api": "google_places",
+          "source_id": "ChIJu9Nd576LGGARDhvthtHe-5M",
+          "title": "鐘楼堂",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒105-0011 東京都港区芝公園４丁目７",
+            "primary_type": "仏教寺院"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhUYQUPvtYWdd3zaN-BqWOiJMaHMqAacykT-LRncpLEr8tVRxx4DdUBTicsuzwA_N13azisl9uC3_m7RlHD4cxMSZNMtG0NQ0zooL_h0tTnWnfPbMhdtCRvh_fK3BCu_Zu2Ajdl=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "メダマオヤジ", "uri": "https://maps.google.com/maps/contrib/101570625537930000662" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=10663361534222998286&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-30T23:46:17+00:00" },
+          "researcher_note": "増上寺の鐘楼堂。検索語「増上寺 鐘楼」でヒット。"
+        },
+        {
+          "cand_id": "arc-05",
+          "source_api": "google_places",
+          "source_id": "ChIJCRtIurtFGGARSSi5AjMp-0A",
+          "title": "梵鐘",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒247-0062 神奈川県鎌倉市山ノ内８",
+            "primary_type": "仏教寺院"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi1YWYxmneasEkOcNgFbj1xzIyUMHbglLDKF8QIWYMaW7qHvOQMKvpQtnh3u8CDe4IlCkR8ShV4Vcs8vXPPQiX34GCpLWsYFFGz3aJ-YuO6Bg-MU99RNqjvAMG_uDLs6EtHIwuFN2-LmSH5=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "AN*HF", "uri": "https://maps.google.com/maps/contrib/106646379471621882378" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=4682381536647522377&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-30T23:46:17+00:00" },
+          "researcher_note": "建長寺の梵鐘(国宝)。検索語「建長寺 鐘楼」でヒット。"
+        },
+        {
+          "cand_id": "arc-06",
+          "source_api": "google_places",
+          "source_id": "ChIJ6cS5UKGLImARArrMbSRYc9s",
+          "title": "鐘楼",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒286-0023 千葉県成田市田町３１６−３",
+            "primary_type": "仏教寺院"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhrJas4DEJEqVQG6HztNenXXIFbBfVrwc-_lglMI6A0vPPdZPPdKT5WNAfvRlNvkr_fgQXijpPh7geAO7B4ADyJskSN0RLWfPqGCepvhQ5-qVr0Xkz3Ab5QxDZFwEt4_oUt5v7g=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "直樹", "uri": "https://maps.google.com/maps/contrib/107697095161508357751" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=15813079630112143874&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-30T23:46:17+00:00" },
+          "researcher_note": "成田山新勝寺の鐘楼。検索語「成田山新勝寺 鐘楼」でヒット。"
+        },
+        {
+          "cand_id": "arc-07",
+          "source_api": "google_places",
+          "source_id": "ChIJG4v3UKuOGGARWfQ97VLIqfE",
+          "title": "石町の時の鐘",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒103-0001 東京都中央区日本橋小伝馬町５−１９",
+            "primary_type": "史跡"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgDFEWBQY4I0BcmifAMTFIaWNdGOn2Zh3EG-lKPoKN8SN0TH8Lt13KqfwnL_lk1O6eQ1V_7SdcUqvDTyTMNSDEucDCMZnBsVEzcCgsLK_h2s6nvxZiqYBvZhL0EsBLCMtZqP6Yi=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "よしのたつや", "uri": "https://maps.google.com/maps/contrib/100473650365238018440" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=17413669692697867353&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-30T23:46:17+00:00" },
+          "researcher_note": "江戸城下に時刻を知らせた時の鐘の一つ、現存する史跡。検索語「寛永寺 鐘楼」でヒット。primary_typeは寺院ではなく史跡。"
+        },
+        {
+          "cand_id": "arc-08",
+          "source_api": "google_places",
+          "source_id": "ChIJrbCsQWHaGGARYf8yVWFvO7k",
+          "title": "時の鐘",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒350-0063 埼玉県川越市幸町１５−７",
+            "primary_type": "史跡"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh3uErqKOsqQPPh-NjkpHpeBhdaytiX3Q3lol-u1mZ0o8k0muewduBPfvwfdpy4l9vejUF75rGfE5OFee2mv_BfaFqRhnJJm_Q04Irjiz_HIgmuuYeScIO00O1h3P5vres_Lc48=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "Sky", "uri": "https://maps.google.com/maps/contrib/113386286168320293832" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=13347384384474513249&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-30T23:46:17+00:00" },
+          "researcher_note": "川越のシンボル、時の鐘。検索語「寛永寺 鐘楼」でヒット。寺院ではなく独立した時計塔状の史跡。"
+        }
+      ]
+    },
+    {
+      "genre": "music",
+      "candidates": [
+        {
+          "cand_id": "mus-01",
+          "source_api": "itunes",
+          "source_id": "1444329500",
+          "title": "Beethoven: Symphony No. 9",
+          "creator": "小澤征爾, 三宅理恵, 藤村実穂子, 福井敬, マルクス・エイヒェ, 東京オペラシンガーズ & 水戸室内管弦楽団",
+          "year": 2018,
+          "publisher": "Decca Music Group Limited",
+          "meta": { "trackCount": 11, "primaryGenreName": "クラシック" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/17/b6/07/17b6078b-24f4-25e5-8a4a-3b9d67471435/18UMGIM46090.rgb.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [
+            { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/beethoven-symphony-no-9/1444329500?uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-30T23:46:54+00:00" },
+          "researcher_note": "検索語「第九 ベートーヴェン」でヒット。日本では年末に第九を演奏する習慣があり、小澤征爾指揮の録音。"
+        },
+        {
+          "cand_id": "mus-02",
+          "source_api": "itunes",
+          "source_id": "1440743071",
+          "title": "Beethoven: Symphony No. 9",
+          "creator": "ベルリン・フィルハーモニー管弦楽団 & ヘルベルト・フォン・カラヤン",
+          "year": 1984,
+          "publisher": "Deutsche Grammophon GmbH, Berlin",
+          "meta": { "trackCount": 5, "primaryGenreName": "クラシック" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ce/c6/9e/cec69efe-daa4-b308-905d-ec43844202e4/00028943900621.rgb.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [
+            { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/beethoven-symphony-no-9/1440743071?uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-30T23:46:54+00:00" },
+          "researcher_note": "検索語「第九 ベートーヴェン」でヒット。カラヤン指揮ベルリン・フィルの録音。"
+        },
+        {
+          "cand_id": "mus-03",
+          "source_api": "itunes",
+          "source_id": "1452263302",
+          "title": "Beethoven: Symphony No. 9 \"Choral\"",
+          "creator": "サイトウ・キネン・オーケストラ & 小澤征爾",
+          "year": 2002,
+          "publisher": "Decca Music Group Limited",
+          "meta": { "trackCount": 8, "primaryGenreName": "クラシック" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/81/07/d2/8107d2f4-47ce-dc1b-ed50-6d78fe7e9457/00028948222544.rgb.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [
+            { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/beethoven-symphony-no-9-choral/1452263302?uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-30T23:46:54+00:00" },
+          "researcher_note": "検索語「第九 ベートーヴェン」でヒット。サイトウ・キネン・オーケストラの録音。"
+        },
+        {
+          "cand_id": "mus-04",
+          "source_api": "itunes",
+          "source_id": "1161363876",
+          "title": "Beethoven: Symphony No. 9",
+          "creator": "アンドレア・バッティストーニ & 東京フィルハーモニー交響楽団",
+          "year": 2016,
+          "publisher": "Nippon Columbia Co., Ltd. / NIPPONOPHONE",
+          "meta": { "trackCount": 4, "primaryGenreName": "クラシック" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ac/58/d2/ac58d210-8fbe-c88c-7757-8498b48f424f/COGQ-96.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [
+            { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/beethoven-symphony-no-9/1161363876?uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-30T23:46:54+00:00" },
+          "researcher_note": "検索語「第九 ベートーヴェン」でヒット。東京フィルハーモニー交響楽団の録音。"
+        },
+        {
+          "cand_id": "mus-05",
+          "source_api": "itunes",
+          "source_id": "1743975340",
+          "title": "Beethoven: Symphony No. 9",
+          "creator": "ベルリン・フィルハーモニー管弦楽団 & サイモン・ラトル",
+          "year": 2024,
+          "publisher": "Berlin Phil Media GmbH",
+          "meta": { "trackCount": 6, "primaryGenreName": "クラシック" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a4/ae/91/a4ae9136-058b-95d5-f1a8-f028bc330469/4260716430836_cover.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [
+            { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/beethoven-symphony-no-9/1743975340?uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-30T23:46:54+00:00" },
+          "researcher_note": "検索語「第九 ベートーヴェン」でヒット。サイモン・ラトル指揮の録音。"
+        },
+        {
+          "cand_id": "mus-06",
+          "source_api": "itunes",
+          "source_id": "1478228364",
+          "title": "Daiku",
+          "creator": "GReeeeN",
+          "year": 2019,
+          "publisher": "UNIVERSAL MUSIC LLC",
+          "meta": { "trackCount": 14, "primaryGenreName": "J-Pop" },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/2c/cd/cb/2ccdcb02-d425-e73c-cb7a-bec2954aadcf/19UMGIM76801.rgb.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [
+            { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/daiku/1478228364?uo=4", "kind": "stream" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-30T23:46:54+00:00" },
+          "researcher_note": "検索語「第九 ベートーヴェン」でヒット。J-Popグループによる『第九』と題するアルバム。ベートーヴェンの第九そのものではない。"
+        }
+      ]
+    },
+    {
+      "genre": "restaurant",
+      "candidates": [
+        {
+          "cand_id": "res-01",
+          "source_api": "google_places",
+          "source_id": "ChIJQ3MESwOMGGARX99d47o0V6k",
+          "title": "神田まつや 本店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒101-0041 東京都千代田区神田須田町１丁目１３",
+            "primary_type": "レストラン"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhaCtD1N57JP3Avt5BMaLo-nVcR0XcL_6G0swMtXNs0UaHZmI8YY8cDy2-_ItxHDeenoodqInStqaZdQHO5OIwncleTQxvprng4ezMUfxNKNLhmz8_TNBN9rjqMRe-Z32TTaQCQ=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "日光キスゲ", "uri": "https://maps.google.com/maps/contrib/105453631387866813192" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=12202279692666789727&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-30T23:46:46+00:00" },
+          "researcher_note": "検索語「年越しそば 老舗」でヒット。明治末創業とされる神田の老舗そば店。"
+        },
+        {
+          "cand_id": "res-02",
+          "source_api": "google_places",
+          "source_id": "ChIJOVajM56LGGARz8yztBKxm0I",
+          "title": "総本家更科堀井 本店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒106-0046 東京都港区元麻布３丁目１１−４",
+            "primary_type": "レストラン"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjlcjcT15Uz_3g_gvEa9meiODBnNvseiGCYA715xAWVzdUzErAW6ciQA05KyhbqObGaTUX_Zj9uw9vTb1hvaPGf9PWsuooPYlbC2_DOAinZzKxvzgz9ik0myzrUQa-yzAVxz1DZUQ=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "T T (大豆島)", "uri": "https://maps.google.com/maps/contrib/112891089681718005322" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=4799624521792605391&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-30T23:46:46+00:00" },
+          "researcher_note": "検索語「蕎麦 老舗 創業 東京」でヒット。江戸時代創業とされる更科そばの本家筋。"
+        },
+        {
+          "cand_id": "res-03",
+          "source_api": "google_places",
+          "source_id": "ChIJn2mJTp-LGGARFXypO7Kz9Z0",
+          "title": "麻布永坂 更科本店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒106-0045 東京都港区麻布十番１丁目２−７",
+            "primary_type": "レストラン"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjRNzQXQuotwaamzcAvOa_p1u6VHlXcx3whL2G3oE8C1t-sNfdm_mEzX4omeuqvfjxHkyz9gTvCvaCUnEJIjRy6c5384Es5AenQ8rPHO2xwZhbw1tE-qom0JotJH2wzKxYZ3DtvFgqmOTOV=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "心を燃やせ", "uri": "https://maps.google.com/maps/contrib/106526947337785292088" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=11382201211335310357&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-30T23:46:46+00:00" },
+          "researcher_note": "検索語「更科そば 老舗」でヒット。麻布十番の更科系老舗。res-02・res-04と並ぶ更科屋号の別店舗。"
+        },
+        {
+          "cand_id": "res-04",
+          "source_api": "google_places",
+          "source_id": "ChIJZz5_XZ-LGGARAgtUEa3O7Cg",
+          "title": "永坂更科 布屋太兵衛 麻布総本店",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒106-0045 東京都港区麻布十番１丁目８−７ 麻布十番第三小林ビル",
+            "primary_type": "レストラン"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgNDiYj5hMT7kw1Fb3j55mQi_qxq0eRY0qbKLnxgx4mnMYch-LjK4xhGULbYehIpvcE8jIgyqye9eP93QxNE_I-6YhZ7DyPNbhNOni_gV7Km_N_iaW-2NQ90VYT6NuLuPulKxZ7PGWnNKEX=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "かずよし", "uri": "https://maps.google.com/maps/contrib/112508218675275751490" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=2948959098736216834&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-30T23:46:46+00:00" },
+          "researcher_note": "検索語「更科そば 老舗」でヒット。江戸時代創業の布屋太兵衛を名乗る永坂更科の麻布総本店。"
+        },
+        {
+          "cand_id": "res-05",
+          "source_api": "google_places",
+          "source_id": "ChIJr6mDFQCMGGAR0LnXVSGiG48",
+          "title": "室町 砂場",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒103-0022 東京都中央区日本橋室町４丁目１−１３",
+            "primary_type": "レストラン"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiIXCclyGvUghzsiduIu5PhBN7d2Fwbs2__XJZGCRn0_2kuSE9y3pEYZQLLy3fL8cMTsNayLelqnNN-UfoTsoQaR4DwFKBbVqMUCTbf9gvyMtTG0waqa8RRxkjZTfsLWpmexooSN7mmUsgC=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "Yasu T", "uri": "https://maps.google.com/maps/contrib/115261676262804719075" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=10312014035852704208&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-30T23:46:46+00:00" },
+          "researcher_note": "検索語「砂場 そば 老舗」でヒット。更科・藪と並ぶ江戸三大そば系統の一つ、砂場の老舗。"
+        },
+        {
+          "cand_id": "res-06",
+          "source_api": "google_places",
+          "source_id": "ChIJ7csWMKyLGGARuVlEhKhdTtc",
+          "title": "虎ノ門 大坂屋 砂場",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒105-0001 東京都港区虎ノ門１丁目１０−６",
+            "primary_type": "レストラン"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjiYQ92SXiWHh-ZG6CV7drGEX3CvX78ZPsume4Bpb53obnIU0rlhICzjGWMMncGBLbBl1xhXR7TIozxg6vd5hlLyklLKGgL6bpuv_NTLftUe0GC3nyHTb5t6E-tiyYDjgqZjHU6_w=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "h m (mizcat)", "uri": "https://maps.google.com/maps/contrib/110745802400157994443" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=15514440744692898233&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-30T23:46:46+00:00" },
+          "researcher_note": "検索語「砂場 そば 老舗」でヒット。江戸時代創業とされる虎ノ門の砂場系老舗。"
+        },
+        {
+          "cand_id": "res-07",
+          "source_api": "google_places",
+          "source_id": "ChIJjx2wspoIAWARu-8QicWRReU",
+          "title": "三條 尾張屋",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": {
+            "address": "日本、〒604-8135 京都府京都市中京区三文字町２１６−１",
+            "primary_type": "レストラン"
+          },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgYlBhGKW_TBWDJp7XpINZIEXzm1dRuno1Q-_rrnG126aNa536tW6e4yGPS0dAgQs4sDdviXZLWgB5fwPqC2PJlWmzbkiT_k-tLPDuVEGQyFrGfcITs3K29lX2rn37powZfZ48=s4800-w1200",
+            "source": "google-places",
+            "attributions": [
+              { "name": "rei kato", "uri": "https://maps.google.com/maps/contrib/116630546209368130484" }
+            ]
+          },
+          "links": [
+            { "label": "Google マップで見る", "url": "https://maps.google.com/?cid=16520771085672705979&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" }
+          ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2026-12-30T23:46:46+00:00" },
+          "researcher_note": "検索語「本家尾張屋 そば 京都」でヒット。屋号は尾張屋だが、応仁の乱以前創業と伝わる本家尾張屋(車屋町)とは別店舗である可能性があり、同一店舗と断定しない。"
+        }
+      ]
+    }
+  ],
+  "ng": []
+}
