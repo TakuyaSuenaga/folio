@@ -1,0 +1,245 @@
+{
+  "vol": 141,
+  "genres": [
+    {
+      "genre": "architecture",
+      "candidates": [
+        {
+          "cand_id": "arc-01",
+          "source_api": "google_places",
+          "source_id": "ChIJoTZs7LVmGWARcAVDfcGorLQ",
+          "title": "富士吉田市立 富士山レーダードーム館",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒403-0006 山梨県富士吉田市新屋３丁目７−２", "primary_type": "博物館" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WivGiOvEjmHFX2pJuAUmZZqix-gYOmlg3RV2ZshOPBSKLBoRf3N62qvk07rYbM2PqXDgMp5I2F73UTXIMk--eh4kmDCIokJWysYb31CKAazh3E1rv8kTvr1lCoD-mL7lXXzqt7sZ5H7Qpo3=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "Kosuke Sometani", "uri": "https://maps.google.com/maps/contrib/113552982736825337584" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=13018966171804960112&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2027-01-01T21:35:22+00:00" },
+          "researcher_note": "旧富士山測候所の気象レーダードームを移設・保存する館。視界ゼロの山頂で機能した実機レーダードームそのものを常設展示する。"
+        },
+        {
+          "cand_id": "arc-02",
+          "source_api": "google_places",
+          "source_id": "ChIJRzOGQf-3AGARIZT4RccQoE0",
+          "title": "航空保安大学校",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒598-0047 大阪府泉佐野市りんくう往来南３−１１", "primary_type": "教育機関" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjQHvE-a1Xbno99OSmTst0lj88cnH3fpb95lIQBJV4xhIdJAQN614tzbCT9hja2flwSL2HxqcGEYvHphOu14wmtoceAzFWde2wO8u2vCtXr69xQJF7eyE3aV71pknpYDxkXiIM=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "Shin K-_-", "uri": "https://maps.google.com/maps/contrib/101682319066964123099" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=5593489185252611105&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2027-01-01T21:35:22+00:00" },
+          "researcher_note": "航空管制官・保安職員を養成する国交省施設。発注の『航空保安施設』本体ではなく養成機関である点で距離がある。"
+        },
+        {
+          "cand_id": "arc-03",
+          "source_api": "google_places",
+          "source_id": "ChIJM1m_60pTHGARJs24a1-6Mcw",
+          "title": "車山気象レーダー観測所",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒392-0008 長野県諏訪市四賀霧ケ峰", "primary_type": "官公庁" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi1k80Tb0mQMTxNc9-pOv3yXltBxxD6yWzfiDdN8EzXRLWBUNjem7lPUJQGtxCXeYLeivJSxED0KcO8NmOJP6MFlF_Gt5YGC4DhB354FQd5mvVDSV-N6rDzZNiwcYWQyVNfj8ME=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "279ふどうさん", "uri": "https://maps.google.com/maps/contrib/106788824798091114205" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=14713746376588053798&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2027-01-01T21:35:22+00:00" },
+          "researcher_note": "霧ケ峰に立つ気象庁のレーダー観測所。霧そのものの名を持つ峰に建つが、航空保安施設ではなく気象観測用である。"
+        },
+        {
+          "cand_id": "arc-04",
+          "source_api": "google_places",
+          "source_id": "ChIJIcdoXBZm5TQRiFmK-3Af6K0",
+          "title": "航空自衛隊 与座岳分屯基地",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒901-0322 沖縄県糸満市与座１７８０", "primary_type": "運輸サービス" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhSJE09D4c6Z7bLcno96LgJB-CoDxy8zYr4hMknhou4N7sXFPHjCaMrn7m4kewqkvetJWSvRWLZTBZMmZY6ka9MrB7SuWsFWJKmwkeQJx2Iu7FsCZA_Fb8ouvNcjIzYzY7kLR7zoUEEo79J=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "Tetsushi Okawa", "uri": "https://maps.google.com/maps/contrib/103907446521414095918" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=12531300533275351432&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2027-01-01T21:35:22+00:00" },
+          "researcher_note": "航空自衛隊の警戒管制レーダー基地。球形レドームで常時周辺空域を監視する実在施設。"
+        },
+        {
+          "cand_id": "arc-05",
+          "source_api": "google_places",
+          "source_id": "ChIJNdicsVwI_18RcUraEjq-8uU",
+          "title": "航空自衛隊 経ヶ岬分屯基地",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒627-0245 京都府京丹後市丹後町袖志無番地", "primary_type": "運輸サービス" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjkKy2RQQok0uDD6ikeCyDnCL2BSsyEHL4KVMjoHrlmrEpMQAEQmNpZ8687dKC5_jJUOvDRaALMIpQXdk_0APGocw4YQxdOIjsfuBBNJ0eYHfL5YMXLkRjib4cY1VQe7g44OtCk4Q=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "軒下工房", "uri": "https://maps.google.com/maps/contrib/109677201304962548960" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=16569515135683152497&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2027-01-01T21:35:22+00:00" },
+          "researcher_note": "丹後半島の岬に立つ航空自衛隊のレーダー基地。複数のレドームが尾根上に並ぶ実在施設。"
+        },
+        {
+          "cand_id": "arc-06",
+          "source_api": "google_places",
+          "source_id": "ChIJU5NdmGX2IGAR3-5Ekcsa7KM",
+          "title": "航空自衛隊 大滝根山分屯基地",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒979-1201 福島県双葉郡川内村上川内花ノ内６", "primary_type": "運輸サービス" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiszXdGzKRyfYwCBn2aX3KyaAKlltKFtaPo-U0SIFeJddcHuIlgQhOncqJ7gLLcuYclDsUTBB5HPDhtrjiJ_hC8WwSlj8LeeQsIfxEO95yqUZ4mOxr69wDVq0KJq_7k6xYvNcuidOjY7jQ=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "井上純志", "uri": "https://maps.google.com/maps/contrib/118055099765206088697" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=11811845384303865567&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2027-01-01T21:35:22+00:00" },
+          "researcher_note": "阿武隈高地の山頂に立つ航空自衛隊のレーダー基地。山頂の濃霧下でも稼働を続ける警戒管制施設。"
+        },
+        {
+          "cand_id": "arc-07",
+          "source_api": "google_places",
+          "source_id": "ChIJYc3mL1tTm18RLB4II0Wo6q0",
+          "title": "東京航空局 八戸航空路監視レーダー事務局",
+          "creator": "",
+          "year": null,
+          "publisher": "",
+          "meta": { "address": "日本、〒031-0841 青森県八戸市鮫町高森３０", "primary_type": "政府機関" },
+          "image": {
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgtKxSxzYiVmLgPR6jjR5UhwZ9DXTo-MgLz7Ssb2MY_x75K47v5TDEeHPwfIYkOMl-PbM-nX5-U3nqV2qmPE9OnPfMdpGo80na_H-Sf9ps9QbILyyv9EtQ7GZo9iEd3_Mj0Xc8H_Q=s4800-w1200",
+            "source": "google-places",
+            "attributions": [ { "name": "Masakatsu Yanagimachi", "uri": "https://maps.google.com/maps/contrib/112992398389567559824" } ]
+          },
+          "links": [ { "label": "Googleマップで見る", "url": "https://maps.google.com/?cid=12532013928005770796&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA", "kind": "map" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2027-01-01T21:35:22+00:00" },
+          "researcher_note": "国交省が運用する民間航空路監視レーダーの事務局施設。肉眼に代わり航空機を捕捉し続ける民間航空保安の施設。"
+        }
+      ]
+    },
+    {
+      "genre": "music",
+      "candidates": [
+        {
+          "cand_id": "mus-01",
+          "source_api": "itunes",
+          "source_id": "1846924378",
+          "title": "Debussy: Préludes, Livre 2, L. 123: No. 1, Brouillards - Single",
+          "creator": "Carmen Stefanescu",
+          "year": 2026,
+          "publisher": "Prospero Classical",
+          "meta": { "primaryGenreName": "クラシック", "trackCount": 1 },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/43/fb/ac/43fbac1e-1ebe-d2be-eb08-dc2a1adec456/199538976649.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/debussy-pr%C3%A9ludes-livre-2-l-123-no-1-brouillards-single/1846924378?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2027-01-01T21:35:17+00:00" },
+          "researcher_note": "発注例示の《前奏曲集第2巻》『霧』そのものの単独録音。"
+        },
+        {
+          "cand_id": "mus-02",
+          "source_api": "itunes",
+          "source_id": "1819405448",
+          "title": "オール・ドビュッシー・リサイタル 丸尾祐嗣ピアノリサイタル (LIVE)",
+          "creator": "丸尾 祐嗣",
+          "year": 2025,
+          "publisher": "丸尾 祐嗣",
+          "meta": { "primaryGenreName": "インストゥルメンタル", "trackCount": 18 },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/64/c3/99/64c399df-a190-55b6-68d5-65f4745673a1/bigup14091264.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/%E3%82%AA%E3%83%BC%E3%83%AB-%E3%83%89%E3%83%93%E3%83%A5%E3%83%83%E3%82%B7%E3%83%BC-%E3%83%AA%E3%82%B5%E3%82%A4%E3%82%BF%E3%83%AB-%E4%B8%B8%E5%B0%BE%E7%A5%90%E5%97%A3%E3%83%94%E3%82%A2%E3%83%8E%E3%83%AA%E3%82%B5%E3%82%A4%E3%82%BF%E3%83%AB-live/1819405448?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2027-01-01T21:35:17+00:00" },
+          "researcher_note": "ドビュッシー全曲リサイタル録音。『霧』を含む全曲収録のライブ盤。"
+        },
+        {
+          "cand_id": "mus-03",
+          "source_api": "itunes",
+          "source_id": "1639326691",
+          "title": "Préludes (Deuxième livre), CD 131: 1. ...Brouillards - Single",
+          "creator": "Natalia Williams-Wandoch",
+          "year": 2022,
+          "publisher": "Natalia Williams-Wandoch",
+          "meta": { "primaryGenreName": "印象派", "trackCount": 1 },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/82/d8/e7/82d8e776-c95a-e36c-910e-4b8145a67e66/cover_4099885145179.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/pr%C3%A9ludes-deuxi%C3%A8me-livre-cd-131-1-brouillards-single/1639326691?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2027-01-01T21:35:17+00:00" },
+          "researcher_note": "『霧』単独録音の別演奏。"
+        },
+        {
+          "cand_id": "mus-04",
+          "source_api": "itunes",
+          "source_id": "1452156896",
+          "title": "Debussy: Préludes",
+          "creator": "クリスチャン・ツィメルマン",
+          "year": 1994,
+          "publisher": "Deutsche Grammophon GmbH, Berlin",
+          "meta": { "primaryGenreName": "クラシック", "trackCount": 24 },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/65/c1/40/65c140d7-7b8d-d406-ff7a-5b4a920c0686/00028943577328.rgb.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/debussy-pr%C3%A9ludes/1452156896?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2027-01-01T21:35:17+00:00" },
+          "researcher_note": "前奏曲集全2巻を収める定番全曲盤。『霧』を含む。"
+        },
+        {
+          "cand_id": "mus-05",
+          "source_api": "itunes",
+          "source_id": "1637053993",
+          "title": "Debussy: Préludes",
+          "creator": "ウラディーミル・アシュケナージ",
+          "year": 2018,
+          "publisher": "paladino music",
+          "meta": { "primaryGenreName": "クラシック", "trackCount": 25 },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/2b/33/56/2b3356dd-9766-d664-981a-01c057f3e995/cover.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/debussy-pr%C3%A9ludes/1637053993?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2027-01-01T21:35:17+00:00" },
+          "researcher_note": "前奏曲集全曲盤の別演奏。『霧』を含む。"
+        },
+        {
+          "cand_id": "mus-06",
+          "source_api": "itunes",
+          "source_id": "1736551505",
+          "title": "Nebel - Single",
+          "creator": "Jonas Gewald",
+          "year": 2024,
+          "publisher": "Bigo and Twigetti",
+          "meta": { "primaryGenreName": "クラシック・クロスオーバー", "trackCount": 1 },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/33/8e/b4/338eb4ed-eb27-9391-c478-9357c42097d4/cover.jpg/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/nebel-single/1736551505?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2027-01-01T21:35:17+00:00" },
+          "researcher_note": "ドイツ語で『霧』を意味する曲名のクラシック・クロスオーバー楽曲。ドビュッシー以外の視界不良主題の例。"
+        },
+        {
+          "cand_id": "mus-07",
+          "source_api": "itunes",
+          "source_id": "1825038301",
+          "title": "映画『霧笛が俺を呼んでいる』オリジナル・サウンドトラック",
+          "creator": "山本直純",
+          "year": 1960,
+          "publisher": "Nikkatsu Corporation",
+          "meta": { "primaryGenreName": "サウンドトラック", "trackCount": 32 },
+          "image": { "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ec/94/0c/ec940ceb-4c41-d926-e06e-3594c49f36f8/4580789722226.png/600x600bb.jpg", "source": "itunes" },
+          "links": [ { "label": "Apple Musicで見る", "url": "https://music.apple.com/jp/album/%E6%98%A0%E7%94%BB-%E9%9C%A7%E7%AC%9B%E3%81%8C%E4%BF%BA%E3%82%92%E5%91%BC%E3%82%93%E3%81%A7%E3%81%84%E3%82%8B-%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB-%E3%82%B5%E3%82%A6%E3%83%B3%E3%83%89%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF/1825038301?uo=4", "kind": "stream" } ],
+          "verify": { "id_confirmed": true, "url_status": 200, "checked_at": "2027-01-01T21:35:17+00:00" },
+          "researcher_note": "霧笛(視界ゼロの海上で音により位置を知らせる装置)を題材とする映画の劇伴。視覚の代替としての音という観点で距離がある近接候補。"
+        }
+      ]
+    }
+  ],
+  "ng": [
+    {
+      "hacchu": "poetry: 歳時記・俳句アンソロジーなどから『吹雪』『霧』『朧』のように視界不良そのものを詠んだ実在の季語・句を収めた一件。",
+      "reason": "API障害: NDLサーチ(ndlsearch.ndl.go.jp/api/opensearch)が『歳時記』『東京』等、クエリ内容によらず一貫してHTTP 503を返し続けた(2027-01-01T21:35前後に約5回、初回から最大30秒間隔で再試行したが復旧せず)。NDLから書誌・ISBNを取得できないため、openBDでの照合にも進めなかった。"
+    }
+  ]
+}
